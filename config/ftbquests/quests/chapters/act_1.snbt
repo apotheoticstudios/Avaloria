@@ -69,9 +69,9 @@
 		{
 			dependencies: ["5AAFD59DF249101E"]
 			description: [
-				"With Bad Omen active after defeating the Guzzler, it can be summoned in:"
+				"Defeat the Guzzler, then take an Ink Membrane to a jungle. Use it in a clearing and wait for the ambush. Look above the canopy for Skyvern."
 				""
-				"Bamboo Jungle, Fantasy Jungle,"
+				"Jungle, Sparse Jungle, Bamboo Jungle, Fantasy Jungle,"
 				"Bamboo Blossom Forest, Tropics, and Storm Jungle."
 			]
 			entity_vis_size: 1.0f
@@ -542,9 +542,9 @@
 			dependencies: ["47E8009EB42D5D94"]
 			description: [
 				"Gives access to the &6AMBUSH&r system!"
-				"Consume some ink to gain &5Bad Omen.&r"
-				"Journey to the correct &2Biome&r and wait..."
-				"Twice a day, the targeted beast will &6Ambush&r you!"
+				"Take an Ink Membrane to the beast's biome and use it away from your base."
+				"While &5Bad Omen&r is active, the game checks for ambushes every two minutes."
+				"Each successful ambush clears Bad Omen. Use another membrane when you're ready for the next fight."
 			]
 			entity_vis_size: 1.0f
 			id: "6F6891222288503F"
