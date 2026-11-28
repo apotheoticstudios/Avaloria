@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "rpgbackpacks:leather_backpack",
-    "rpgbackpacks:iron_backpack",
-    "rpgbackpacks:golden_backpack",
-    "rpgbackpacks:diamond_backpack",
-    "rpgbackpacks:netherite_backpack"
+    {"id": "rpgbackpacks:leather_backpack", "required": false},
+    {"id": "rpgbackpacks:iron_backpack", "required": false},
+    {"id": "rpgbackpacks:golden_backpack", "required": false},
+    {"id": "rpgbackpacks:diamond_backpack", "required": false},
+    {"id": "rpgbackpacks:netherite_backpack", "required": false}
   ]
 }

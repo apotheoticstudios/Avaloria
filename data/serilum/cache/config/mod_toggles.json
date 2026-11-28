@@ -1,0 +1,18 @@
+{
+	"doubledoors": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"enchantmentlevelcapindicator": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"realisticbees": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"starterkit": {
+		"collective_list": true,
+		"mod_config": true
+	}
+}

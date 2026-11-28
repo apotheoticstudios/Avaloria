@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Avaloria client asset fixes for Minecraft 1.20.1"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "small_end_features",
+        "path": "models/custom/(bloquepastodelnidomodelo(prueba)?|huevosdecristalmodelo[23])\\.json"
+      },
+      {
+        "namespace": "serene_shrubbery",
+        "path": "models/custom/(fireweedd|fireweedredone2?|newfireweed|redonefireweed|stupidfireweedwork)\\.json"
+      }
+    ]
+  }
+}

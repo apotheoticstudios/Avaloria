@@ -1,0 +1,18 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Avaloria compatibility fixes for Minecraft 1.20.1"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "legionary",
+        "path": "remolders/advancement/adventure/kill_(a_mob|all_mobs)\\.json"
+      },
+      {
+        "namespace": "legionary",
+        "path": "(recipes|advancements/recipes/misc|loot_tables/blocks)/golden_cupric_lantern\\.json"
+      }
+    ]
+  }
+}
