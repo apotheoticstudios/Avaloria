@@ -47,28 +47,21 @@
 				"626A672E61E386F0"
 				"6A9FD62C54B153E8"
 			]
-			description: ["His temple can be found in the nether..."]
+			description: [
+				"Find Azazel's temple in the Nether. Leave the ring of fire quickly during his Midas attack to protect your gear."
+				"After the fight, collect the Staff of Manipulation from the reward barrel."
+			]
 			entity_vis_size: 1.0f
+			icon: "netherman:azazel_spawn_egg"
 			icon_scale: 2.0d
 			id: "1E1E6B87BFCF546F"
 			shape: "none"
 			size: 3.0d
 			subtitle: "A beast that has plagued the nether for aeons. Kill him."
 			tasks: [{
-				entity: "netherman:azazel"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "netherman:kill_azazel"
 				id: "583DD16C2E24486E"
-				type: "kill"
-				value: 1L
+				type: "advancement"
 			}]
 			x: 3.0d
 			y: 0.0d
@@ -88,6 +81,7 @@
 		}
 		{
 			dependencies: ["56685780E084C557"]
+			description: ["Follow an Eye of Ender from the Overworld to reach the portal stronghold. If you use an Explorer's Compass, select the minecraft:stronghold entry."]
 			entity_vis_size: 1.0f
 			id: "5311E7F9F2571F11"
 			tasks: [{

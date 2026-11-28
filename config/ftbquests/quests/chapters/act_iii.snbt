@@ -47,13 +47,20 @@
 		}
 		{
 			dependencies: ["629A2B4DE686BF86"]
+			description: ["Find the Stellar Lighter in the upstairs item frame. You can claim a spare here if the frame is missing."]
 			entity_vis_size: 1.0f
 			id: "532D91FBFE0D64E6"
+			rewards: [{
+				id: "15FF94971CF8941C"
+				item: "foolish:stellar_hollow"
+				type: "item"
+			}]
 			tasks: [{
 				id: "7C46CC83235E9AD9"
-				structure: "foolish:explorers_house"
+				structure: "#kubejs:explorers_houses"
 				type: "structure"
 			}]
+			title: "Explore an Explorer's House"
 			x: 0.0d
 			y: -1.5d
 		}
@@ -100,16 +107,11 @@
 			]
 			entity_vis_size: 1.0f
 			id: "16CD578BDF31BC4B"
+			description: ["Use a Stellar Lighter on the portal frame. You can also craft a replacement from Stardust and a Hollowstone Rod."]
 			subtitle: "Light the portal!"
 			tasks: [{
 				id: "1E3162DFB6AC67EB"
-				item: {
-					Count: 1
-					id: "foolish:stellar_hollow"
-					tag: {
-						Damage: 0
-					}
-				}
+				item: "foolish:stellar_hollow"
 				type: "item"
 			}]
 			x: 1.5d
@@ -169,6 +171,10 @@
 			entity_vis_size: 1.0f
 			hide_dependent_lines: true
 			id: "3B06890258D9B8CC"
+			description: [
+				"Keep one Stellar Stone or boss weapon from each of the Hollow's eight boss regions for the Starforge."
+				"The forge keeps those items intact, so you can reuse them after making your Stellar Catalyst. Repair the broken forge with a Star Shard."
+			]
 			tasks: [{
 				dimension: "foolish:stellar_hollow"
 				id: "7362BC105837E197"

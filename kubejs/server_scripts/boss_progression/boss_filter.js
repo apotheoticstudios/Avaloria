@@ -1,6 +1,8 @@
 // List of all boss IDs to restrict. 
 const BossMob = Java.loadClass('net.minecraft.world.entity.Mob');
 const BossSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType');
+const BossHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types');
+const BossEffects = Java.loadClass('net.minecraft.world.effect.MobEffects');
 
 const BANNED_BOSSES = [
     "bbv:the_ender_dragonoverworld",
@@ -16,6 +18,7 @@ const RITUAL_ONLY_BOSSES = [
 const AMBUSH_CHECK_COOLDOWN = 2400; // 2 minutes in ticks (20 ticks = 1 second)
 const WARNING_COUNTDOWN_TIME = 5; // 5 seconds warning structure countdown
 const BOSSBAR_DESPAWN_DISTANCE = 64; // Distance at which boss bar disappears if player runs away
+const AMBUSH_OMEN_DURATION = 7200; // 6 minutes
 const LATEST_UNLOCKED_BOSS_CHANCE = 0.90; // Strongly prefer the newest undefeated progression stage
 
 // Bosses that should replace natural spawns with a 5-second countdown warning structure
@@ -121,6 +124,22 @@ function isLuminousUnlocked(server, level, x, y, z, mobId) {
     return false;
 }
 
+function getAmbushSpawnPosition(player, bossId) {
+    const pos = player.blockPosition();
+    let y = pos.getY();
+
+    if (bossId === 'opposing_force:skyvern') {
+        const level = player.level;
+        const canopy = level.getHeight(BossHeightmap.MOTION_BLOCKING, pos.getX(), pos.getZ());
+        const ceiling = level.getMaxBuildHeight() - 8;
+        // Use the top of the canopy even when the player is deep below it.
+        y = Math.min(ceiling, Math.max(canopy + 12, y + 24));
+        if (y < canopy + 4) return null;
+    }
+
+    return { x: pos.getX() + 0.5, y: y, z: pos.getZ() + 0.5 };
+}
+
 // 1. Mark explicit creative/admin spawns before the join filter runs. This keeps
 // natural Grid Boss spawns progression-locked without breaking eggs or /summon.
 EntityEvents.checkSpawn(event => {
@@ -204,42 +223,13 @@ EntityEvents.death(event => {
 // 4. Ambush Warning Countdown Initialization
 ServerEvents.tick(event => {
     const server = event.server;
-    
-    if (!global.activeCountdowns) {
-        global.activeCountdowns = [];
-    }
-
-    // Process countdown warning bar visibility & cleanup every second
-    if (server.tickCount % 20 === 0) {
-        for (let i = global.activeCountdowns.length - 1; i >= 0; i--) {
-            let warn = global.activeCountdowns[i];
-            let player = server.getPlayer(warn.playerUUID);
-            let shouldRemove = false;
-
-            if (!player) {
-                shouldRemove = true;
-            } else {
-                let pPos = player.block;
-                let distSqr = ((pPos.x - warn.x) * (pPos.x - warn.x)) + ((pPos.z - warn.z) * (pPos.z - warn.z));
-                if (distSqr > (BOSSBAR_DESPAWN_DISTANCE * BOSSBAR_DESPAWN_DISTANCE)) {
-                    shouldRemove = true;
-                    console.log(`[BossSystem] Warning Bar Cleanup: Player ${player.username} escaped the countdown zone.`);
-                }
-            }
-
-            if (shouldRemove) {
-                server.runCommandSilent(`bossbar remove ${warn.bossBarId}`);
-                global.activeCountdowns.splice(i, 1);
-            }
-        }
-    }
 
     // Core 2-minute ambush trigger check
     if (server.tickCount % AMBUSH_CHECK_COOLDOWN !== 0) return;
 
     server.players.forEach(player => {
         // Do no biome or progression work unless this player can trigger an ambush.
-        if (!player.hasEffect('minecraft:bad_omen')) return;
+        if (!player.isAlive() || player.isSpectator() || !player.hasEffect('minecraft:bad_omen')) return;
 
         let level = player.level;
         let pUUID = player.uuid.toString();
@@ -335,14 +325,15 @@ ServerEvents.tick(event => {
             selectedPool = olderBosses;
         }
         let selected = selectedPool[Math.floor(Math.random() * selectedPool.length)];
-        let targetX = player.block.x;
-        let targetY = player.block.y;
-        let targetZ = player.block.z;
-
-        // Skyvern is an aerial multipart boss; ground-level spawning embeds it in terrain.
-        if (selected.boss === 'opposing_force:skyvern') {
-            targetY = Math.min(level.getMaxBuildHeight() - 16, Math.floor(player.y) + 32);
+        const target = getAmbushSpawnPosition(player, selected.boss);
+        if (!target) {
+            player.tell(Text.yellow('Skyvern needs room above the canopy. Move to a lower clearing and try again.'));
+            return;
         }
+        const targetX = target.x;
+        const targetY = target.y;
+        const targetZ = target.z;
+        const dimension = level.dimension.toString();
 
         console.log(`[BossSystem] AMBUSH TRIGGERED: Player ${player.username} matches conditions for ${selected.boss} via matching rule "${selected.biome}". Starting 5s countdown sequence...`);
 
@@ -355,45 +346,35 @@ ServerEvents.tick(event => {
         server.runCommandSilent(`bossbar set ${barId} color ${selected.color.toLowerCase()}`);
         server.runCommandSilent(`bossbar set ${barId} players ${player.username}`);
 
-        let countdownData = {
-            playerUUID: player.uuid,
-            bossBarId: barId,
-            x: targetX,
-            z: targetZ
-        };
-        global.activeCountdowns.push(countdownData);
-
         player.tell(Text.red(`Something ancient stirs in the area... Spawning in ${WARNING_COUNTDOWN_TIME} seconds!`));
 
-        let countdownCount = 0;
-        event.server.scheduleRepeatingInTicks(20, callback => {
-            countdownCount++;
-            let remaining = WARNING_COUNTDOWN_TIME - countdownCount;
-
-            let checkActive = global.activeCountdowns.find(a => a.bossBarId === barId);
-            if (!checkActive) {
+        const playerUUID = player.uuid;
+        let remaining = WARNING_COUNTDOWN_TIME;
+        server.scheduleRepeatingInTicks(20, callback => {
+            const currentPlayer = server.getPlayer(playerUUID);
+            if (!currentPlayer || !currentPlayer.isAlive() || currentPlayer.isSpectator() ||
+                !currentPlayer.hasEffect('minecraft:bad_omen') ||
+                currentPlayer.level.dimension.toString() !== dimension ||
+                Math.hypot(currentPlayer.x - targetX, currentPlayer.z - targetZ) > BOSSBAR_DESPAWN_DISTANCE) {
+                server.runCommandSilent(`bossbar remove ${barId}`);
                 callback.clear();
                 return;
             }
 
+            remaining--;
             if (remaining > 0) {
                 server.runCommandSilent(`bossbar set ${barId} value ${remaining}`);
-                player.tell(Text.yellow(`Spawning in ${remaining}...`));
+                currentPlayer.tell(Text.yellow(`Spawning in ${remaining}...`));
             } else {
+                callback.clear();
                 server.runCommandSilent(`bossbar remove ${barId}`);
-                global.activeCountdowns = global.activeCountdowns.filter(a => a.bossBarId !== barId);
 
-                let currentLevel = server.getLevel(level.dimension);
-                
-                let lightning = currentLevel.createEntity('minecraft:lightning_bolt');
-                if (lightning) {
-                    lightning.setPosition(targetX, targetY, targetZ);
-                    lightning.spawn();
-                }
-                server.runCommandSilent(`execute in ${level.dimension.toString()} at ${targetX} ${targetY} ${targetZ} run playsound minecraft:entity.wither.spawn host @a ~ ~ ~ 1.0 1.0`);
-
+                const currentLevel = currentPlayer.level;
                 let spawned = global.spawnCustomBoss(currentLevel, selected.boss, targetX, targetY, targetZ);
                 if (spawned) {
+                    currentPlayer.removeEffect(BossEffects.BAD_OMEN);
+                    currentLevel.spawnLightning(targetX, targetY, targetZ, true);
+                    server.runCommandSilent(`execute in ${dimension} positioned ${targetX} ${targetY} ${targetZ} run playsound minecraft:entity.wither.spawn hostile @a[distance=..64] ~ ~ ~ 1.0 1.0`);
                     let bossBarId = `grid_bar_${spawned.uuid.toString().replace(/-/g, '_')}`;
                     let maxHp = Math.ceil(spawned.maxHealth);
 
@@ -411,9 +392,9 @@ ServerEvents.tick(event => {
 
                     console.log(`[BossSystem] Spawner Success: ${selected.boss} spawned. Bossbar tracking active: ${bossBarId}`);
                 } else {
+                    currentPlayer.tell(Text.yellow('The ambush failed to start. Bad Omen is still active.'));
                     console.error(`[BossSystem] Spawner Error: Failed to summon ${selected.boss}.`);
                 }
-                callback.clear();
             }
         });
     });
@@ -452,24 +433,15 @@ ItemEvents.rightClicked(event => {
     // Only intercept if the player right-clicks with the specific membrane item
     if (item.id !== 'theinkarena:ink_membrane') return;
     
-    const server = event.server;
-    const level = event.level;
+    if (player.hasEffect('minecraft:bad_omen')) {
+        player.tell(Text.yellow('Bad Omen is already active. Save this membrane for the next ambush.'));
+        event.success();
+        return;
+    }
 
-    // 6 minutes = 6 * 60 seconds = 360 seconds * 20 ticks = 7200ticks
-    // Effect parameters: (ID, Duration in ticks, Amplifier, Ambient particles hidden?, Show particles?)
-    player.potionEffects.add('minecraft:bad_omen', 7200, 0, false, true);
-
-    // Run the clear command silently to consume exactly 1 instance of the item from this player
-    server.runCommandSilent(`clear ${player.username} theinkarena:ink_membrane 1`);
-
-    // Play a thematic sound effect at the player's position
-    server.runCommandSilent(`execute in ${level.dimension.toString()} at ${player.x} ${player.y} ${player.z} run playsound minecraft:entity.evoker.prepare_wololo player @a ~ ~ ~ 1.0 0.6`);
-
-    // Send a message to the player confirming the action
+    player.potionEffects.add(BossEffects.BAD_OMEN, AMBUSH_OMEN_DURATION, 0, false, true);
+    if (!player.isCreative()) item.shrink(1);
+    player.playSound('minecraft:entity.evoker.prepare_wololo', 1.0, 0.6);
     player.tell(Text.darkRed("The membrane dissolves... A terrible curse settles over you."));
-
-    console.log(`[BossSystem] Item Action: Player ${player.username} consumed 'theinkarena:ink_membrane' and received 20 minutes of Bad Omen.`);
-    
-    // Prevent standard right-click actions from overriding this logic
     event.success();
 });
