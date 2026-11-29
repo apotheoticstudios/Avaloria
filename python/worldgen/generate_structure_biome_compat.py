@@ -443,7 +443,7 @@ def main() -> None:
     parser.add_argument(
         "--instance",
         type=Path,
-        default=Path(__file__).resolve().parents[1],
+        default=Path(__file__).resolve().parents[2],
         help="Minecraft instance root (defaults to this repository)",
     )
     args = parser.parse_args()
