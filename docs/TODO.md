@@ -1,0 +1,14 @@
+# TODO
+
+Open multi-step work. One row per todo; details live in its file under [todo/](todo/). How to add, update and close todos: [todo/README.md](todo/README.md).
+
+Progress = done steps / total steps in the todo file (rough).
+
+| Todo | Added | Progress | File |
+| --- | --- | --- | --- |
+| Replace Paxi with packfinder; move in-house packs to `datapacks/` and `resourcepacks/` | 2026-11-28 | 0/11 | [todo/packfinder-migrate-from-paxi.md](todo/packfinder-migrate-from-paxi.md) |
+
+<!--
+Row template (copy below the header row):
+| <one-line summary> | YYYY-MM-DD | 0/N | [todo/<feature-name>-<slug>.md](todo/<feature-name>-<slug>.md) |
+-->
