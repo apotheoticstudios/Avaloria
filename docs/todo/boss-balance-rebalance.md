@@ -29,12 +29,12 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 ## Stat targets
 
-Draft starting values, not play-tested. Strongest hit is damage before the player's armor (20 is a full health bar); a boss's other attacks scale by the same ratio. Normal and rare Luminous variants use the same row. The Blot sits between stages 1 and 2, following [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md).
+Draft starting values, not play-tested. Strongest hit is damage before the player's armor (20 is a full health bar); a boss's other attacks scale by the same ratio. Normal and rare Luminous variants use the same row. The Blot is the stage 1 boss, following [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md), and the Ink Titan is its miniboss.
 
 | Stage | Bosses | Health | Armor | Strongest hit |
 | --- | --- | --- | --- | --- |
-| 1 | Ink Titan | 100 | 2 | 8 |
-| 1–2 | Blot | 125 | 3 | 9 |
+| 1 minor | Ink Titan | 60 | 2 | 6 |
+| 1 | Blot | 100 | 2 | 8 |
 | 2 | Guzzler, Skyvern | 150 | 4 | 10 |
 | 3 minor | Act I Luminous beasts | 150 | 4 | 10 |
 | 3 | Volitans | 250 | 6 | 12 |
@@ -113,3 +113,4 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - 2026-11-29: Damage tuning: chose per-attack values for every boss over adding a single multiplier for `netherman` and `saintsdragons` bosses. More work, but finer control.
 - 2026-11-29: Attack matching: chose rules plus a few mixins over rules alone (identical attacks can't be separated) and a mixin for every attack (very large and fragile). The mods contain about 550 damage calls, including those of non-boss mobs.
 - 2026-11-29: Blot stats changed from stage 3 to between stages 1 and 2, because it is now required before the Guzzler.
+- 2026-11-29: The Ink Titan became a miniboss (60 health, 2 armor, hit 6) and the Blot took the stage 1 values (100 health, 2 armor, hit 8).

@@ -16,7 +16,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Blot credit | Every player with the advancement `theinkarena:blot_defeated` (given to players who hurt the Blot) counts as having beaten it for the ambush prerequisite, instead of only the killer. |
 | Failed attempts | Test dying, leaving and restarting during the Ink Horde. Add a core mod reset only if the arena can end up unfinishable. |
 | Act III unlock | `31301B881C4337EB`, `532D91FBFE0D64E6` and `16CD578BDF31BC4B` depend on the Ignathos quest `6B278F815CFC604B` instead of the Blot quest. |
-| Difficulty | The Blot gets 125 health, 3 armor and a strongest hit of 9, between stages 1 and 2 of the curve in [boss-balance-rebalance](boss-balance-rebalance.md), where it is tuned. |
+| Difficulty | On the curve in [boss-balance-rebalance](boss-balance-rebalance.md), where both are tuned: the Blot is the stage 1 boss (100 health, 2 armor, strongest hit 8) and the Ink Titan is a miniboss (60 health, 2 armor, strongest hit 6). |
 | Location | Act I, in a row: find the arena, Ink Titan, Blot, then Ink Membrane, leading into the Guzzler. |
 | Existing worlds | Players who beat only the Ink Titan lose ambush access until they beat the Blot. No migration. |
 | Stellar Hollow lock | The core mod cancels travel into the `foolish:stellar_hollow` dimension for players who haven't beaten Ignathos, and says why. `blot_thing.js` and its Stellar Lighter lock are deleted. |
@@ -52,3 +52,4 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-11-29: Stellar Hollow lock: the Blot is now beaten too early to guard it. Chose Ignathos over adding an Ignathos material to the lighter recipe (lit portals stay open) and Raevyx or Varasuchus (opens before Act III).
 - 2026-11-29: Lock method: chose blocking travel in the core mod over keeping the lighter lock (lit portals stay open) and doing both (two checks that could disagree).
 - 2026-11-29: Ignathos credit: chose everyone who damaged it, matching the Blot rule, over the team's quest completion (teammates get in without fighting) and only the killer (teammates stranded).
+- 2026-11-29: Difficulty changed: the Blot moved to the stage 1 values and the Ink Titan became a miniboss.
