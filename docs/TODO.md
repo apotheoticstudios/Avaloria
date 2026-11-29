@@ -18,6 +18,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Cheaper potions, explained earlier | 2026-11-28 | 0/6 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 | JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 0/4 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |
 | Progression-gate the Nether (method undecided) | 2026-11-28 | 0/6 | [todo/nether-gate-progression.md](todo/nether-gate-progression.md) |
+| Villager trade rerolling, transport and persistent zombie villagers | 2026-11-28 | 0/5 | [todo/villager-qol-trading-and-transport.md](todo/villager-qol-trading-and-transport.md) |
 
 <!--
 Row template (copy below the header row):
