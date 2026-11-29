@@ -8,6 +8,7 @@ Progress = done steps / total steps in the todo file (rough).
 | --- | --- | --- | --- |
 | Replace Paxi with packfinder; move in-house packs to `datapacks/` and `resourcepacks/` | 2026-11-28 | 0/11 | [todo/packfinder-migrate-from-paxi.md](todo/packfinder-migrate-from-paxi.md) |
 | Move armor scrapping to the core mod and make it net-negative | 2026-11-28 | 0/9 | [todo/scrapping-rebalance.md](todo/scrapping-rebalance.md) |
+| Remove gotcha boss immunities and damage caps; normalize boss health and damage | 2026-11-28 | 0/9 | [todo/boss-balance-rebalance.md](todo/boss-balance-rebalance.md) |
 
 <!--
 Row template (copy below the header row):
