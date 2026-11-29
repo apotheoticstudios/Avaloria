@@ -7,5 +7,7 @@
   "showSummaryOnDebugScreen": true,
   "memoryUsageWarningPercentage": 90,
   "debugThreadsStuck": false,
-  "skipMods": ["entity_model_features"]
+  "skipMods": [
+    "entity_model_features"
+  ]
 }
