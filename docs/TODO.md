@@ -17,6 +17,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Title popups saying what to do after a boss dies | 2026-11-28 | 0/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
 | Cheaper potions, explained earlier | 2026-11-28 | 0/6 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 | JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 0/4 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |
+| Progression-gate the Nether (method undecided) | 2026-11-28 | 0/6 | [todo/nether-gate-progression.md](todo/nether-gate-progression.md) |
 
 <!--
 Row template (copy below the header row):
