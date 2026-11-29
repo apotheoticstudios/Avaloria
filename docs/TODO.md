@@ -21,6 +21,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Villager trade rerolling, transport and persistent zombie villagers | 2026-11-28 | 0/5 | [todo/villager-qol-trading-and-transport.md](todo/villager-qol-trading-and-transport.md) |
 | Remove armorer villagers so traded armor can't be scrapped for profit | 2026-11-28 | 0/5 | [todo/scrapping-remove-armorer-villagers.md](todo/scrapping-remove-armorer-villagers.md) |
 | Credit teammates for every boss kill | 2026-11-29 | 0/6 | [todo/boss-credit-teammates.md](todo/boss-credit-teammates.md) |
+| Move the boss filter, ambush and beast summoning scripts into the core mod | 2026-11-29 | 0/8 | [todo/boss-progression-port-to-core.md](todo/boss-progression-port-to-core.md) |
 
 <!--
 Row template (copy below the header row):
