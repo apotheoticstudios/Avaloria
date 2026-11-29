@@ -1,0 +1,35 @@
+# kubejs
+
+KubeJS scripts and data that predate the template layout: recipes, armor and potion tuning, boss progression, worldgen tags and biome modifiers. Under the template rules, new logic goes in the core mod ([core](core.md)) and new data in a datapack ([paxi](paxi.md)); this folder is kept as-is until its contents are moved.
+
+## Files
+
+- `kubejs/startup_scripts/potion_stacking.js`: makes potions stackable.
+- `kubejs/startup_scripts/scrapping.js`: registers `kubejs:custom_scrap_box` and the scrap items.
+- `kubejs/server_scripts/armor.js`, `kubejs/server_scripts/armor_helper.js`: armor tier system (`SYSTEM_CONFIG`).
+- `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`: potion recipes (`POTION_CONFIG`) and their list.
+- `kubejs/server_scripts/misc_recipes.js`, `kubejs/server_scripts/MultiMachineRecipe.js`: recipe additions and changes.
+- `kubejs/server_scripts/durability_fix.js`: durability handling on entity death.
+- `kubejs/server_scripts/boss_progression/`: boss summoning, crafting, filtering and the ending (`beast_summoning.js`, `blot_thing.js`, `boss_crafting.js`, `boss_filter.js`, `ending.js`).
+- `kubejs/client_scripts/RemoveCratesJEI.js`: hides items from JEI. `kubejs/client_scripts/example.js`: KubeJS's example.
+- `kubejs/config/`: KubeJS settings.
+- `kubejs/assets/minecraft/textures/models/armor/`: leather armor texture overrides.
+- `kubejs/data/`: datapack data. Biome modifiers (`kubejs/data/kubejs/forge/biome_modifier/`), spawn biome tags (`kubejs/data/kubejs/tags/worldgen/biome/`), structure biome tags for several mods, placed features for `goblins`, `kobolds`, `ogres`, `trolls`, `foolish` structures, `grim_kingdoms` structure set and pool, `stellarity` functions, Curios slots. Some of the tag files are generated ([structure-biome-compat](structure-biome-compat.md)).
+- `kubejs/README.txt`: KubeJS's own folder guide.
+
+## How it works
+
+Startup scripts run once at game load; server scripts on every `/reload`; client scripts on F3+T. `kubejs/data/` and `kubejs/assets/` load as a datapack and a resource pack. Details per script are not documented yet.
+
+## Config / tunables
+
+The tunables are constants at the top of the scripts (`SYSTEM_CONFIG` in `armor.js`, `POTION_CONFIG` in `potions.js`).
+
+## Changes
+
+- 2026-11-28: Documented when the repo moved to the modpack template layout. No files changed.
+
+## Gotchas
+
+- Startup script changes need a restart; `/kubejs reload_startup_scripts` is unreliable.
+- Files listed in `kubejs/structure_biome_compat_manifest.json` are generated. Edit the generator instead ([structure-biome-compat](structure-biome-compat.md)).

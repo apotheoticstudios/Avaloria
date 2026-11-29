@@ -1,0 +1,2638 @@
+{
+  "mods": [
+    {
+      "file": "alltheleaks-1.1.6-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "e61dfd54696a2feaa836c14cb4f523b5d227d3d1",
+      "size": 1274425,
+      "url": "https://edge.forgecdn.net/files/9640/602/alltheleaks-1.1.6-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/alltheleaks/files/9640602",
+      "projectId": 1091339,
+      "fileId": 9640602
+    },
+    {
+      "file": "almanac-1.20.x-forge-1.0.2.jar",
+      "source": "curseforge",
+      "sha1": "f0b711df59cd589b088e536ca4134c5e6e73fd58",
+      "size": 15906,
+      "url": "https://edge.forgecdn.net/files/5803/518/almanac-1.20.x-forge-1.0.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/almanac-lib/files/5803518",
+      "projectId": 1115285,
+      "fileId": 5803518
+    },
+    {
+      "file": "almostunified-forge-1.20.1-0.11.0.jar",
+      "source": "curseforge",
+      "sha1": "24943e5efe95c10367259a7bbd13874ca56ebf0a",
+      "size": 218740,
+      "url": "https://edge.forgecdn.net/files/7430/993/almostunified-forge-1.20.1-0.11.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/almostunified/files/7430993",
+      "projectId": 633823,
+      "fileId": 7430993
+    },
+    {
+      "file": "AmbientEnvironment-forge-1.20.1-11.0.0.1.jar",
+      "source": "curseforge",
+      "sha1": "03c839b24e5a19f8225400be354f8ffd9572e47f",
+      "size": 7336,
+      "url": "https://edge.forgecdn.net/files/4598/390/AmbientEnvironment-forge-1.20.1-11.0.0.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ambient-environment/files/4598390",
+      "projectId": 320163,
+      "fileId": 4598390
+    },
+    {
+      "file": "AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "87ea0cd8ec56763185ee0db09eec7c676969e4da",
+      "size": 53429226,
+      "url": "https://edge.forgecdn.net/files/8042/994/AmbientSounds_FORGE_v6.3.8_mc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ambientsounds/files/8042994",
+      "projectId": 254284,
+      "fileId": 8042994
+    },
+    {
+      "file": "amendments-1.20-2.2.5.jar",
+      "source": "curseforge",
+      "sha1": "5d5a1d7d2d2dd37c578fdea2495757baaa624092",
+      "size": 1301022,
+      "url": "https://edge.forgecdn.net/files/7470/401/amendments-1.20-2.2.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/7470401",
+      "projectId": 896746,
+      "fileId": 7470401
+    },
+    {
+      "file": "Amplified_Nether_26.1_v1.2.14.jar",
+      "source": "curseforge",
+      "sha1": "cf78213066fbe4a121d8ad1320386b09a69eaa9a",
+      "size": 108425,
+      "url": "https://edge.forgecdn.net/files/7842/279/Amplified_Nether_26.1_v1.2.14.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/amplified-nether/files/7842279",
+      "projectId": 552176,
+      "fileId": 7842279
+    },
+    {
+      "file": "ancientstructures-forge-1.20.1-0.0.14.jar",
+      "source": "modrinth",
+      "sha1": "27261b900b01acd080b37230120e3f4ef4be3a7e",
+      "size": 536460,
+      "url": "https://cdn.modrinth.com/data/gZp8ofn3/versions/3z4jdRLE/ancientstructures-forge-1.20.1-0.0.14.jar",
+      "page": "https://modrinth.com/mod/gZp8ofn3/version/3z4jdRLE",
+      "projectId": 1300212,
+      "fileId": 7747114
+    },
+    {
+      "file": "ancore-4.0.1-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "787a8482dadcc9d3257efd5860ed22f6b797e7b3",
+      "size": 3706,
+      "url": "https://edge.forgecdn.net/files/6749/663/ancore-4.0.1-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ancore/files/6749663",
+      "projectId": 1083162,
+      "fileId": 6749663
+    },
+    {
+      "file": "AnvilNeverTooExpensive-1.20.1-1.1.jar",
+      "source": "curseforge",
+      "sha1": "099ac070195ec98a5bf2c7c5aef88f00a9fd2c12",
+      "size": 7903,
+      "url": "https://edge.forgecdn.net/files/4681/380/AnvilNeverTooExpensive-1.20.1-1.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/anvil-never-too-expensive/files/4681380",
+      "projectId": 670282,
+      "fileId": 4681380
+    },
+    {
+      "file": "appleskin-forge-mc1.20.1-2.5.1.jar",
+      "source": "curseforge",
+      "sha1": "81919356f84eab14258db98924b66c3c38e372b1",
+      "size": 47428,
+      "url": "https://edge.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/appleskin/files/4770828",
+      "projectId": 248787,
+      "fileId": 4770828
+    },
+    {
+      "file": "architectury-9.2.14-forge.jar",
+      "source": "curseforge",
+      "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+      "size": 580602,
+      "url": "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/5137938",
+      "projectId": 419699,
+      "fileId": 5137938
+    },
+    {
+      "file": "Armor of the Ages-forge-1.20.1-1.3.15.jar",
+      "source": "modrinth",
+      "sha1": "bb0bb4263a43b99216b2193500a6ab7ac439763a",
+      "size": 528949,
+      "url": "https://cdn.modrinth.com/data/vEgtiJIY/versions/UudIo7ec/Armor%20of%20the%20Ages-forge-1.20.1-1.3.15.jar",
+      "page": "https://modrinth.com/mod/vEgtiJIY/version/UudIo7ec",
+      "projectId": 975288,
+      "fileId": 8075290
+    },
+    {
+      "file": "async-locator-forge-1.20-1.3.0.jar",
+      "source": "curseforge",
+      "sha1": "fa8e3d65644e5bf1ea62f1ba3c94b0982dfb7357",
+      "size": 264951,
+      "url": "https://edge.forgecdn.net/files/4603/343/async-locator-forge-1.20-1.3.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/async-locator/files/4603343",
+      "projectId": 625069,
+      "fileId": 4603343
+    },
+    {
+      "file": "asynclogger-2.2.2+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "284e4b35c312e1cbfc3838404ce66c72e4e6b95f",
+      "size": 1238651,
+      "url": "https://edge.forgecdn.net/files/8631/9/asynclogger-2.2.2%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/asynclogger/files/8631009",
+      "projectId": 1491426,
+      "fileId": 8631009
+    },
+    {
+      "file": "AsyncParticles-20.1.4.8-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "8a1894867309b940d5b13ff49fb7eb21c450af49",
+      "size": 2030837,
+      "url": "https://edge.forgecdn.net/files/9771/446/AsyncParticles-20.1.4.8-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/asyncparticles/files/9771446",
+      "projectId": 1215753,
+      "fileId": 9771446
+    },
+    {
+      "file": "AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "source": "curseforge",
+      "sha1": "76d6b2d0f2a3c9842587ad20666ba419cd8c1efa",
+      "size": 19499,
+      "url": "https://edge.forgecdn.net/files/7612/291/AttributeFix-Forge-1.20.1-21.0.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix/files/7612291",
+      "projectId": 280510,
+      "fileId": 7612291
+    },
+    {
+      "file": "avaloria-1.0.0.jar",
+      "source": "repo"
+    },
+    {
+      "file": "BadMobs-1.20.1-19.0.4.jar",
+      "source": "curseforge",
+      "sha1": "100f29f6c425688bcbd77d1a3b99b12e18f019cd",
+      "size": 10425,
+      "url": "https://edge.forgecdn.net/files/5086/469/BadMobs-1.20.1-19.0.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/bad-mobs/files/5086469",
+      "projectId": 233258,
+      "fileId": 5086469
+    },
+    {
+      "file": "BadOptimizations-2.4.1-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f",
+      "size": 460234,
+      "url": "https://edge.forgecdn.net/files/7338/200/BadOptimizations-2.4.1-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/badoptimizations/files/7338200",
+      "projectId": 949555,
+      "fileId": 7338200
+    },
+    {
+      "file": "badpackets-forge-0.4.3.jar",
+      "source": "curseforge",
+      "sha1": "34b4ae0b51fe8bb55529dd20968bf58e20b4a21e",
+      "size": 27919,
+      "url": "https://edge.forgecdn.net/files/4784/395/badpackets-forge-0.4.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/badpackets/files/4784395",
+      "projectId": 615134,
+      "fileId": 4784395
+    },
+    {
+      "file": "baguettelib-1.20.1-Forge-2.0.5.jar",
+      "source": "curseforge",
+      "sha1": "1e9e700ac26d6c6e2070a2ae64aacbdc19cd0fd0",
+      "size": 63106,
+      "url": "https://edge.forgecdn.net/files/8755/289/baguettelib-1.20.1-Forge-2.0.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/baguettelib/files/8755289",
+      "projectId": 1264423,
+      "fileId": 8755289
+    },
+    {
+      "file": "balm-forge-1.20.1-7.3.38-all.jar",
+      "source": "curseforge",
+      "sha1": "515905f87268f1eb5af2a9878a84914517efe552",
+      "size": 591397,
+      "url": "https://edge.forgecdn.net/files/7420/617/balm-forge-1.20.1-7.3.38-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/balm/files/7420617",
+      "projectId": 531761,
+      "fileId": 7420617
+    },
+    {
+      "file": "bbv-2.03-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "35d063524d6fbc9c440ad1a2052a5544d2058d57",
+      "size": 10250459,
+      "url": "https://edge.forgecdn.net/files/8066/298/bbv-2.03-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/beyond-bosses-2/files/8066298",
+      "projectId": 1534152,
+      "fileId": 8066298
+    },
+    {
+      "file": "BetterThirdPerson-Forge-1.20-1.9.0.jar",
+      "source": "curseforge",
+      "sha1": "0b0a3ff3b244fa191b3f9580547071dee46f7276",
+      "size": 61525,
+      "url": "https://edge.forgecdn.net/files/4596/768/BetterThirdPerson-Forge-1.20-1.9.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/better-third-person/files/4596768",
+      "projectId": 435044,
+      "fileId": 4596768
+    },
+    {
+      "file": "BiomeParticleWeather-v4.1.0-1.20.1-Forge.jar",
+      "source": "modrinth",
+      "sha1": "52a1bba94f9bf32ebcdf244da7f8676b4dc0bc2b",
+      "size": 175070,
+      "url": "https://cdn.modrinth.com/data/XH09j5fH/versions/SQygau5I/BiomeParticleWeather-v4.1.0-1.20.1-Forge.jar",
+      "page": "https://modrinth.com/mod/XH09j5fH/version/SQygau5I",
+      "projectId": 575109,
+      "fileId": 4788905
+    },
+    {
+      "file": "biomereplacer-2.1-hippo-forge.jar",
+      "source": "curseforge",
+      "sha1": "382cb16421baa0a4f1e02bb44e64d1a0f4d40e0e",
+      "size": 396898,
+      "url": "https://edge.forgecdn.net/files/6807/124/biomereplacer-2.1-hippo-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/biome-replacer/files/6807124",
+      "projectId": 910274,
+      "fileId": 6807124
+    },
+    {
+      "file": "biomespy-1.3.3-all.jar",
+      "source": "curseforge",
+      "sha1": "7cec406c736997eea5c7be0e88f625d64313e362",
+      "size": 231424,
+      "url": "https://edge.forgecdn.net/files/7488/30/biomespy-1.3.3-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/biomespy/files/7488030",
+      "projectId": 1376024,
+      "fileId": 7488030
+    },
+    {
+      "file": "blessfulled-0.6.jar",
+      "source": "curseforge",
+      "sha1": "a8a3ad55d993eea95ba4b4edbe0a7dafce897b39",
+      "size": 94474,
+      "url": "https://edge.forgecdn.net/files/6624/691/blessfulled-0.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/blessfulled/files/6624691",
+      "projectId": 1182590,
+      "fileId": 6624691
+    },
+    {
+      "file": "blueprint-1.20.1-7.1.5.jar",
+      "source": "curseforge",
+      "sha1": "78d5ce605ee1c19396fa59c45f541b99e1086768",
+      "size": 1160817,
+      "url": "https://edge.forgecdn.net/files/8827/9/blueprint-1.20.1-7.1.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/blueprint/files/8827009",
+      "projectId": 382216,
+      "fileId": 8827009
+    },
+    {
+      "file": "bobo_lib-1.1-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "d9f762b50dd5373ea2d6bb13b1b27c64388eae69",
+      "size": 240987,
+      "url": "https://edge.forgecdn.net/files/8259/690/bobo_lib-1.1-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/bobo-lib/files/8259690",
+      "projectId": 1514973,
+      "fileId": 8259690
+    },
+    {
+      "file": "Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "source": "curseforge",
+      "sha1": "9df4908f606c6dc62a358b3e04e3fdedba59a12c",
+      "size": 343925,
+      "url": "https://edge.forgecdn.net/files/7612/389/Bookshelf-Forge-1.20.1-20.2.15.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/bookshelf/files/7612389",
+      "projectId": 228525,
+      "fileId": 7612389
+    },
+    {
+      "file": "chat_heads-0.15.7-forge-1.20.jar",
+      "source": "curseforge",
+      "sha1": "80582e413216eb014d83252b05c731a4a151fe9b",
+      "size": 724902,
+      "url": "https://edge.forgecdn.net/files/8642/487/chat_heads-0.15.7-forge-1.20.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/chat-heads/files/8642487",
+      "projectId": 407206,
+      "fileId": 8642487
+    },
+    {
+      "file": "chunksending-1.20.1-4.1.jar",
+      "source": "curseforge",
+      "sha1": "a7d156ac54f32938376205683bb9cd3f32970a36",
+      "size": 30073,
+      "url": "https://edge.forgecdn.net/files/9051/333/chunksending-1.20.1-4.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/chunk-sending-forge-fabric/files/9051333",
+      "projectId": 831663,
+      "fileId": 9051333
+    },
+    {
+      "file": "Chunky-1.3.146.jar",
+      "source": "curseforge",
+      "sha1": "0b782d12b4ac3b03a94c28f32e9b2d5587d1dd50",
+      "size": 341451,
+      "url": "https://edge.forgecdn.net/files/5320/28/Chunky-1.3.146.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge/files/5320028",
+      "projectId": 485681,
+      "fileId": 5320028
+    },
+    {
+      "file": "citresewn-1.20.1-5.jar",
+      "source": "curseforge",
+      "sha1": "496393d1fc170bafccd6016cd5d93ab52b4a101c",
+      "size": 188383,
+      "url": "https://edge.forgecdn.net/files/4774/651/citresewn-1.20.1-5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/forge-cit/files/4774651",
+      "projectId": 912099,
+      "fileId": 4774651
+    },
+    {
+      "file": "cleanswing-1.20-1.8.jar",
+      "source": "curseforge",
+      "sha1": "c128e24c47ab4a389b3868ff6913ee0631f254e8",
+      "size": 8305,
+      "url": "https://edge.forgecdn.net/files/5962/530/cleanswing-1.20-1.8.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass/files/5962530",
+      "projectId": 915308,
+      "fileId": 5962530
+    },
+    {
+      "file": "clientcrafting-1.20.1-2.1.jar",
+      "source": "curseforge",
+      "sha1": "8305d002730b5a68364a3daa41d5a33bc7adb02d",
+      "size": 7726,
+      "url": "https://edge.forgecdn.net/files/7920/135/clientcrafting-1.20.1-2.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/client-crafting/files/7920135",
+      "projectId": 888790,
+      "fileId": 7920135
+    },
+    {
+      "file": "ClimateRivers-v20.1.0-1.20.1-Forge.jar",
+      "source": "curseforge",
+      "sha1": "2e7a9b02a1dfdc4279330ae5c4ff8c4c269bd27d",
+      "size": 52731,
+      "url": "https://edge.forgecdn.net/files/6490/317/ClimateRivers-v20.1.0-1.20.1-Forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/climate-rivers/files/6490317",
+      "projectId": 1255421,
+      "fileId": 6490317
+    },
+    {
+      "file": "cloth-config-11.1.136-forge.jar",
+      "source": "curseforge",
+      "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+      "size": 1181413,
+      "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/5729105",
+      "projectId": 348521,
+      "fileId": 5729105
+    },
+    {
+      "file": "Clothing_Of_The_Lowlands-1.0.8-forge-1.20.1.jar",
+      "source": "manual",
+      "sha1": "53be09625256bd7cb7ac5920eeb02a41b88a4dfe",
+      "size": 820819,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/clothing-of-the-lowlands/files/7880640",
+      "projectId": 1249421,
+      "fileId": 7880640
+    },
+    {
+      "file": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "source": "curseforge",
+      "sha1": "97cc669f68dbe812cb77cc3631339334fc28b877",
+      "size": 20299,
+      "url": "https://edge.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/clumps/files/5278538",
+      "projectId": 256717,
+      "fileId": 5278538
+    },
+    {
+      "file": "collective-1.20.1-8.88.jar",
+      "source": "curseforge",
+      "sha1": "8f67948eaed0744bbc3731fab8d024c0445dc2d1",
+      "size": 1131599,
+      "url": "https://edge.forgecdn.net/files/9754/850/collective-1.20.1-8.88.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/collective/files/9754850",
+      "projectId": 342584,
+      "fileId": 9754850
+    },
+    {
+      "file": "configured-forge-1.20.1-2.2.3.jar",
+      "source": "curseforge",
+      "sha1": "065c2d287a52f52fc8d33d780192325ee6f4b6ae",
+      "size": 418929,
+      "url": "https://edge.forgecdn.net/files/5180/900/configured-forge-1.20.1-2.2.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/configured/files/5180900",
+      "projectId": 457570,
+      "fileId": 5180900
+    },
+    {
+      "file": "connectivity-1.20.1-7.7.jar",
+      "source": "curseforge",
+      "sha1": "e9426c921b5c3c43ed90bf1d8faea8a307c0bc8d",
+      "size": 122337,
+      "url": "https://edge.forgecdn.net/files/8957/366/connectivity-1.20.1-7.7.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/connectivity/files/8957366",
+      "projectId": 470193,
+      "fileId": 8957366
+    },
+    {
+      "file": "Controlling-forge-1.20.1-12.0.2.jar",
+      "source": "curseforge",
+      "sha1": "f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd",
+      "size": 115280,
+      "url": "https://edge.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/controlling/files/4646682",
+      "projectId": 250398,
+      "fileId": 4646682
+    },
+    {
+      "file": "Corgilib-Forge-1.20.1-4.0.3.4.jar",
+      "source": "curseforge",
+      "sha1": "4b08e5f8f2580842eacd5388458a0b52411a9fb2",
+      "size": 360700,
+      "url": "https://edge.forgecdn.net/files/6616/784/Corgilib-Forge-1.20.1-4.0.3.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/corgilib/files/6616784",
+      "projectId": 693313,
+      "fileId": 6616784
+    },
+    {
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "source": "curseforge",
+      "sha1": "7f5f0b62a638b6053c95919cbe8c2bea2e0c93d0",
+      "size": 64187,
+      "url": "https://edge.forgecdn.net/files/5096/38/coroutil-forge-1.20.1-1.3.7.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/coroutil/files/5096038",
+      "projectId": 237749,
+      "fileId": 5096038
+    },
+    {
+      "file": "corpse-forge-1.20.1-1.0.23.jar",
+      "source": "curseforge",
+      "sha1": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd",
+      "size": 245644,
+      "url": "https://edge.forgecdn.net/files/7018/272/corpse-forge-1.20.1-1.0.23.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/corpse/files/7018272",
+      "projectId": 316582,
+      "fileId": 7018272
+    },
+    {
+      "file": "corpsecurioscompat-1.20.1-Forge-3.1.3.jar",
+      "source": "curseforge",
+      "sha1": "3b36538ca8c6cc16982788c8e058cb726357a90c",
+      "size": 23655,
+      "url": "https://edge.forgecdn.net/files/7088/113/corpsecurioscompat-1.20.1-Forge-3.1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/corpse-x-curios-api-compat/files/7088113",
+      "projectId": 1138130,
+      "fileId": 7088113
+    },
+    {
+      "file": "cosycritters-0.3.3+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "26db309a19862fd1923288392973f3a893afe1b3",
+      "size": 733891,
+      "url": "https://edge.forgecdn.net/files/8390/90/cosycritters-0.3.3%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cosy-critters/files/8390090",
+      "projectId": 1182393,
+      "fileId": 8390090
+    },
+    {
+      "file": "CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "source": "curseforge",
+      "sha1": "b309bd4803d5fcf27397b5ea60bbe4bb332bc809",
+      "size": 3503813,
+      "url": "https://edge.forgecdn.net/files/8636/649/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/crash-assistant/files/8636649",
+      "projectId": 1154099,
+      "fileId": 8636649
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "aef9a8ebdf0be50b6bd8da8ab4153f5085f71a80",
+      "size": 1144128,
+      "url": "https://edge.forgecdn.net/files/8304/882/CreativeCore_FORGE_v2.12.39_mc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/creativecore/files/8304882",
+      "projectId": 257814,
+      "fileId": 8304882
+    },
+    {
+      "file": "cullleaves-forge-4.1.1+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "610b92837c4233c5c1f22ed495728c5ad0c78050",
+      "size": 97480,
+      "url": "https://edge.forgecdn.net/files/7324/169/cullleaves-forge-4.1.1%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cull-leaves/files/7324169",
+      "projectId": 423254,
+      "fileId": 7324169
+    },
+    {
+      "file": "cultofazazelforge-1.1.4.12.jar",
+      "source": "curseforge",
+      "sha1": "2c21ceefe222246999ba9c1f3fa328e5a7f6ec44",
+      "size": 10909359,
+      "url": "https://edge.forgecdn.net/files/8655/335/cultofazazelforge-1.1.4.12.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cult-of-azazel/files/8655335",
+      "projectId": 1571005,
+      "fileId": 8655335
+    },
+    {
+      "file": "cupboard-1.20.1-3.7.jar",
+      "source": "curseforge",
+      "sha1": "18be26e340ca77a05ee925fdb51400138b8c6539",
+      "size": 31643,
+      "url": "https://edge.forgecdn.net/files/7905/744/cupboard-1.20.1-3.7.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/cupboard/files/7905744",
+      "projectId": 326652,
+      "fileId": 7905744
+    },
+    {
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+      "size": 398066,
+      "url": "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/curios/files/6418456",
+      "projectId": 309927,
+      "fileId": 6418456
+    },
+    {
+      "file": "dawnoftimebuilder-forge-1.20.1-1.5.51.jar",
+      "source": "modrinth",
+      "sha1": "0e4a2e181653a02e5ab71d7e6a673e8e2e4e5dbe",
+      "size": 3213226,
+      "url": "https://cdn.modrinth.com/data/RgWXq0La/versions/UQu2noeL/dawnoftimebuilder-forge-1.20.1-1.5.51.jar",
+      "page": "https://modrinth.com/mod/RgWXq0La/version/UQu2noeL",
+      "projectId": 312359,
+      "fileId": 8044579
+    },
+    {
+      "file": "defaultoptions-forge-1.20.1-18.0.5.jar",
+      "source": "curseforge",
+      "sha1": "dddab6a5ff092b4535e9fdfb01e1e011afb90e57",
+      "size": 101393,
+      "url": "https://edge.forgecdn.net/files/8286/304/defaultoptions-forge-1.20.1-18.0.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/default-options/files/8286304",
+      "projectId": 232131,
+      "fileId": 8286304
+    },
+    {
+      "file": "Disenchanting-forge-1.20.1-2.2.4.jar",
+      "source": "curseforge",
+      "sha1": "cacd9bb861428421687d1061e383368f2e11a105",
+      "size": 81717,
+      "url": "https://edge.forgecdn.net/files/4605/985/Disenchanting-forge-1.20.1-2.2.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/disenchantingforge/files/4605985",
+      "projectId": 358578,
+      "fileId": 4605985
+    },
+    {
+      "file": "doubledoors-1.20.1-7.5.jar",
+      "source": "curseforge",
+      "sha1": "22f8460831cc245abdd3ae32004c266f14410e64",
+      "size": 51871,
+      "url": "https://edge.forgecdn.net/files/9255/517/doubledoors-1.20.1-7.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/double-doors/files/9255517",
+      "projectId": 348831,
+      "fileId": 9255517
+    },
+    {
+      "file": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "a33d48809db8a2f1eb3667fe140d7a4104d80dca",
+      "size": 281881,
+      "url": "https://edge.forgecdn.net/files/8552/902/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/drippy-loading-screen/files/8552902",
+      "projectId": 511770,
+      "fileId": 8552902
+    },
+    {
+      "file": "dummmmmmy-1.20-2.0.12-forge.jar",
+      "source": "curseforge",
+      "sha1": "3b6da54436955ea2ca6e8891ef69d0f6621ab878",
+      "size": 839685,
+      "url": "https://edge.forgecdn.net/files/7963/208/dummmmmmy-1.20-2.0.12-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm/files/7963208",
+      "projectId": 225738,
+      "fileId": 7963208
+    },
+    {
+      "file": "dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "source": "curseforge",
+      "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2",
+      "size": 402345,
+      "url": "https://edge.forgecdn.net/files/7546/908/dynamic-fps-3.11.4%2bminecraft-1.20.0-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamic-fps/files/7546908",
+      "projectId": 335493,
+      "fileId": 7546908
+    },
+    {
+      "file": "eatinganimation-1.20.1-5.1.0.jar",
+      "source": "curseforge",
+      "sha1": "d80502ca23195814f245bb8a4bffcb778ea4c02a",
+      "size": 294792,
+      "url": "https://edge.forgecdn.net/files/5567/578/eatinganimation-1.20.1-5.1.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge/files/5567578",
+      "projectId": 570544,
+      "fileId": 5567578
+    },
+    {
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+      "size": 1320675,
+      "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2bmc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/embeddium/files/5681725",
+      "projectId": 908741,
+      "fileId": 5681725
+    },
+    {
+      "file": "EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "source": "curseforge",
+      "sha1": "0328a8350cf0a6d1c44265367a077649088b354b",
+      "size": 66883,
+      "url": "https://edge.forgecdn.net/files/7612/607/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions/files/7612607",
+      "projectId": 250419,
+      "fileId": 7612607
+    },
+    {
+      "file": "enchantmentlevelcapindicator-1.20.1-1.3.jar",
+      "source": "curseforge",
+      "sha1": "d75f50125855ddae3f89f0c4af938a06319518de",
+      "size": 29596,
+      "url": "https://edge.forgecdn.net/files/9034/350/enchantmentlevelcapindicator-1.20.1-1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-level-cap-indicator/files/9034350",
+      "projectId": 1204463,
+      "fileId": 9034350
+    },
+    {
+      "file": "entity_model_features-3.2.4-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "535a94543d295f9609808a7e3e205d17547570bc",
+      "size": 752458,
+      "url": "https://edge.forgecdn.net/files/8063/556/entity_model_features-3.2.4-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/8063556",
+      "projectId": 844662,
+      "fileId": 8063556
+    },
+    {
+      "file": "entity_texture_features_1.20.1-forge-7.1.jar",
+      "source": "curseforge",
+      "sha1": "e13ba95a0388d7d5b1f479e5bd7e2df78e4c4a23",
+      "size": 944851,
+      "url": "https://edge.forgecdn.net/files/7930/617/entity_texture_features_1.20.1-forge-7.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric/files/7930617",
+      "projectId": 568563,
+      "fileId": 7930617
+    },
+    {
+      "file": "entityculling-forge-1.12.2-mc1.20.1.jar",
+      "source": "modrinth",
+      "sha1": "f8f6564ad5a3861fbf6751438e8fd830c3da88d9",
+      "size": 1529393,
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar",
+      "page": "https://modrinth.com/mod/NNAgCjsB/version/emm9vBGn",
+      "projectId": 448233,
+      "fileId": 9752253
+    },
+    {
+      "file": "Epic Villages 1.3.3.jar",
+      "source": "curseforge",
+      "sha1": "47d33c83c0aae927e4e649b2fb197609b7678f41",
+      "size": 6219781,
+      "url": "https://edge.forgecdn.net/files/8611/817/Epic%20Villages%201.3.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/epic-villages/files/8611817",
+      "projectId": 1308486,
+      "fileId": 8611817
+    },
+    {
+      "file": "Epic Witch Huts v1.3.1.jar",
+      "source": "curseforge",
+      "sha1": "265d377147deea2416e29de88ae506d3a3c06467",
+      "size": 2200720,
+      "url": "https://edge.forgecdn.net/files/8383/193/Epic%20Witch%20Huts%20v1.3.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/epic-structures-witch-huts/files/8383193",
+      "projectId": 1335768,
+      "fileId": 8383193
+    },
+    {
+      "file": "epic-structures-dungeons-1.2.5.jar",
+      "source": "curseforge",
+      "sha1": "ab762dcaf04fcdb036b698039d7fac12df2773eb",
+      "size": 17378734,
+      "url": "https://edge.forgecdn.net/files/8837/503/epic-structures-dungeons-1.2.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/epic-structures-dungeons/files/8837503",
+      "projectId": 1501318,
+      "fileId": 8837503
+    },
+    {
+      "file": "EuphoriaPatcher-1.11.2-r5.10-forge.jar",
+      "source": "curseforge",
+      "sha1": "72d8b68374f102859f3188cbebe7bb3d283cdccc",
+      "size": 5367276,
+      "url": "https://edge.forgecdn.net/files/9708/42/EuphoriaPatcher-1.11.2-r5.10-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/9708042",
+      "projectId": 915902,
+      "fileId": 9708042
+    },
+    {
+      "file": "ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "source": "curseforge",
+      "sha1": "23b7544ab3ebd1ab9c88255434ff9dc7f217766b",
+      "size": 174387,
+      "url": "https://edge.forgecdn.net/files/7892/927/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass/files/7892927",
+      "projectId": 491794,
+      "fileId": 7892927
+    },
+    {
+      "file": "fabric-api-0.92.6+1.11.15+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "dbf2d4fcc80895e2c3d56d015a806c94fd3910d0",
+      "size": 3065815,
+      "url": "https://edge.forgecdn.net/files/8641/553/fabric-api-0.92.6%2b1.11.15%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/8641553",
+      "projectId": 889079,
+      "fileId": 8641553
+    },
+    {
+      "file": "fallingleaves-1.20.1-2.1.2.jar",
+      "source": "curseforge",
+      "sha1": "b890536f44a5c0a49f2b1f4af91c17d948b4ef4d",
+      "size": 124212,
+      "url": "https://edge.forgecdn.net/files/6241/90/fallingleaves-1.20.1-2.1.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/falling-leaves-forge/files/6241090",
+      "projectId": 463155,
+      "fileId": 6241090
+    },
+    {
+      "file": "fancymenu_forge_3.9.12_MC_1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "d24b7fa62518b2c6346aacdf6be317667b379aac",
+      "size": 26181250,
+      "url": "https://edge.forgecdn.net/files/8752/289/fancymenu_forge_3.9.12_MC_1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fancymenu/files/8752289",
+      "projectId": 367706,
+      "fileId": 8752289
+    },
+    {
+      "file": "fantasy_trees-1.2.0.jar",
+      "source": "curseforge",
+      "sha1": "36d31011f2d5c18c07d5aaa57fb0b0fbf1eb8454",
+      "size": 2448557,
+      "url": "https://edge.forgecdn.net/files/5437/34/fantasy_trees-1.2.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fantasy-trees/files/5437034",
+      "projectId": 871302,
+      "fileId": 5437034
+    },
+    {
+      "file": "FarmersDelight-1.20.1-1.3.4.jar",
+      "source": "curseforge",
+      "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+      "size": 3311051,
+      "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight/files/8765179",
+      "projectId": 398521,
+      "fileId": 8765179
+    },
+    {
+      "file": "fastasyncworldsave-1.20.1-2.6.jar",
+      "source": "curseforge",
+      "sha1": "3a3180f5fc9d1209ca0ad69084afe8ee42ba44d6",
+      "size": 14812,
+      "url": "https://edge.forgecdn.net/files/6935/203/fastasyncworldsave-1.20.1-2.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fast-async-world-save-forge-fabric/files/6935203",
+      "projectId": 951499,
+      "fileId": 6935203
+    },
+    {
+      "file": "fastchunkgen-0.46-all.jar",
+      "source": "curseforge",
+      "sha1": "60b8964bc9c250f10a90c3929bff965f631da45e",
+      "size": 1422706,
+      "url": "https://edge.forgecdn.net/files/9867/245/fastchunkgen-0.46-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fastchunkgen/files/9867245",
+      "projectId": 1628827,
+      "fileId": 9867245
+    },
+    {
+      "file": "FastFurnace-1.20.1-8.0.2.jar",
+      "source": "curseforge",
+      "sha1": "b144b8599acd3fac3f8f9d31fa217a4a5b942f61",
+      "size": 6170,
+      "url": "https://edge.forgecdn.net/files/5181/98/FastFurnace-1.20.1-8.0.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace/files/5181098",
+      "projectId": 299540,
+      "fileId": 5181098
+    },
+    {
+      "file": "FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "source": "curseforge",
+      "sha1": "5ab6e361d3a68159ac0d5d252c6558d355e564af",
+      "size": 99737,
+      "url": "https://edge.forgecdn.net/files/6963/16/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fast-item-frames/files/6963016",
+      "projectId": 1210171,
+      "fileId": 6963016
+    },
+    {
+      "file": "fastpaintings-1.20-1.2.7.jar",
+      "source": "curseforge",
+      "sha1": "036137a54b8f503794cf38296ff4c7fbf2e9d5cc",
+      "size": 309400,
+      "url": "https://edge.forgecdn.net/files/5324/825/fastpaintings-1.20-1.2.7.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fast-paintings/files/5324825",
+      "projectId": 883287,
+      "fileId": 5324825
+    },
+    {
+      "file": "FastSuite-1.20.1-5.1.2.jar",
+      "source": "curseforge",
+      "sha1": "32ea4495b0e646f8f060e4e97d17044dd9fdefbd",
+      "size": 26600,
+      "url": "https://edge.forgecdn.net/files/7527/943/FastSuite-1.20.1-5.1.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fastsuite/files/7527943",
+      "projectId": 475117,
+      "fileId": 7527943
+    },
+    {
+      "file": "FastWorkbench-1.20.1-8.0.4.jar",
+      "source": "curseforge",
+      "sha1": "1a322a85e7c7024b8a0715c12d27b5ed0930d729",
+      "size": 28188,
+      "url": "https://edge.forgecdn.net/files/5101/229/FastWorkbench-1.20.1-8.0.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench/files/5101229",
+      "projectId": 288885,
+      "fileId": 5101229
+    },
+    {
+      "file": "Feature-Recycler-forge-1.0.1.jar",
+      "source": "curseforge",
+      "sha1": "09cc3ac393731861427da593a54fe5628d44eab7",
+      "size": 10082,
+      "url": "https://edge.forgecdn.net/files/5610/347/Feature-Recycler-forge-1.0.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/feature-recycler/files/5610347",
+      "projectId": 1077985,
+      "fileId": 5610347
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+      "size": 123034,
+      "url": "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ferritecore/files/4810975",
+      "projectId": 429235,
+      "fileId": 4810975
+    },
+    {
+      "file": "feur_extension_fossil-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "30924088094cecbc8837a8c21f3c55fedcd63450",
+      "size": 420363,
+      "url": "https://edge.forgecdn.net/files/7232/476/feur_extension_fossil-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/feur-extension-fossil/files/7232476",
+      "projectId": 1117070,
+      "fileId": 7232476
+    },
+    {
+      "file": "feur_extension_jungle-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "2e58432ff0376fc9b960855ad81a9d15d8ee3abc",
+      "size": 417005,
+      "url": "https://edge.forgecdn.net/files/6680/135/feur_extension_jungle-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/feur-extension-jungle/files/6680135",
+      "projectId": 1114139,
+      "fileId": 6680135
+    },
+    {
+      "file": "flerovium-forge-1.20.1-1.2.19-all.jar",
+      "source": "curseforge",
+      "sha1": "6f1536b97ce65a4a0fba2887aa2b1fa46be252b7",
+      "size": 254081,
+      "url": "https://edge.forgecdn.net/files/8284/677/flerovium-forge-1.20.1-1.2.19-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/flerovium/files/8284677",
+      "projectId": 1142875,
+      "fileId": 8284677
+    },
+    {
+      "file": "foolish-1.2.2.jar",
+      "source": "curseforge",
+      "sha1": "b8e3488ca2463072b633b8cc7d90fe0ba35dcefa",
+      "size": 132085020,
+      "url": "https://edge.forgecdn.net/files/7490/467/foolish-1.2.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/foolish/files/7490467",
+      "projectId": 1114633,
+      "fileId": 7490467
+    },
+    {
+      "file": "foolishfixmod-1.2.0.jar",
+      "source": "curseforge",
+      "sha1": "9234663ca4594cf6dadcf395d492d41b9e7c4c4a",
+      "size": 199712,
+      "url": "https://edge.forgecdn.net/files/8021/54/foolishfixmod-1.2.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/foolish-unofficial-patch/files/8021054",
+      "projectId": 1408462,
+      "fileId": 8021054
+    },
+    {
+      "file": "forgottenruins-forge-1.20.1-0.0.14.jar",
+      "source": "modrinth",
+      "sha1": "89d2e5076d3100c9d9c0f65f4ca50f09e056babc",
+      "size": 371648,
+      "url": "https://cdn.modrinth.com/data/RaZYwYkk/versions/xJbkS53S/forgottenruins-forge-1.20.1-0.0.14.jar",
+      "page": "https://modrinth.com/mod/RaZYwYkk/version/xJbkS53S",
+      "projectId": 1307918,
+      "fileId": 8446315
+    },
+    {
+      "file": "fragmentum-forge-1.20.1-1.3.0.jar",
+      "source": "curseforge",
+      "sha1": "4d3c7ff7d0281713b92506dc4e4a358c549d3cf1",
+      "size": 2733846,
+      "url": "https://edge.forgecdn.net/files/8099/907/fragmentum-forge-1.20.1-1.3.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fragmentum/files/8099907",
+      "projectId": 1123970,
+      "fileId": 8099907
+    },
+    {
+      "file": "ftb-library-forge-2001.2.13.jar",
+      "source": "curseforge",
+      "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+      "size": 780558,
+      "url": "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/8226927",
+      "projectId": 404465,
+      "fileId": 8226927
+    },
+    {
+      "file": "ftb-quests-entity-vis-1.5.0-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "4423b954147050fc3857223aba077ca9f51cc9c4",
+      "size": 122882,
+      "url": "https://edge.forgecdn.net/files/8343/867/ftb-quests-entity-vis-1.5.0-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-entity-visualization/files/8343867",
+      "projectId": 1529246,
+      "fileId": 8343867
+    },
+    {
+      "file": "ftb-quests-forge-2001.4.22.jar",
+      "source": "curseforge",
+      "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+      "size": 1255469,
+      "url": "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/8078538",
+      "projectId": 289412,
+      "fileId": 8078538
+    },
+    {
+      "file": "ftb-teams-forge-2001.3.2.jar",
+      "source": "curseforge",
+      "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+      "size": 252579,
+      "url": "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/7499810",
+      "projectId": 404468,
+      "fileId": 7499810
+    },
+    {
+      "file": "ftb-xmod-compat-forge-2.1.3.jar",
+      "source": "curseforge",
+      "sha1": "0584f628d2bc6a612d79dee368324357ebae1423",
+      "size": 129725,
+      "url": "https://edge.forgecdn.net/files/6402/486/ftb-xmod-compat-forge-2.1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/6402486",
+      "projectId": 889915,
+      "fileId": 6402486
+    },
+    {
+      "file": "functionalarmortrim-1.20.1-6.jar",
+      "source": "curseforge",
+      "sha1": "7a3addd8dfb8c2e961e2a9cd52241c9b756a97f2",
+      "size": 36156,
+      "url": "https://edge.forgecdn.net/files/7564/327/functionalarmortrim-1.20.1-6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/functional-armor-trim/files/7564327",
+      "projectId": 838212,
+      "fileId": 7564327
+    },
+    {
+      "file": "fusion-1.3.5-forge-mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "720910b4f2a66d0056b507ffc7edc1264c9b1ca7",
+      "size": 916275,
+      "url": "https://edge.forgecdn.net/files/8354/922/fusion-1.3.5-forge-mc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures/files/8354922",
+      "projectId": 854949,
+      "fileId": 8354922
+    },
+    {
+      "file": "fzzy_config-0.7.6+1.20.1+forge.jar",
+      "source": "curseforge",
+      "sha1": "2e9ca1c5f028c251e1bc18b9ebaa06d401c8e624",
+      "size": 2374667,
+      "url": "https://edge.forgecdn.net/files/7568/893/fzzy_config-0.7.6%2b1.20.1%2bforge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fzzy-config/files/7568893",
+      "projectId": 1005914,
+      "fileId": 7568893
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.8.4.jar",
+      "source": "curseforge",
+      "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+      "size": 1038209,
+      "url": "https://edge.forgecdn.net/files/8285/794/geckolib-forge-1.20.1-4.8.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/8285794",
+      "projectId": 388172,
+      "fileId": 8285794
+    },
+    {
+      "file": "gml-4.0.11-all.jar",
+      "source": "curseforge",
+      "sha1": "1b8899ea5a9fd45f2adf8bbb25651a0a95dc6020",
+      "size": 11125541,
+      "url": "https://edge.forgecdn.net/files/6434/243/gml-4.0.11-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/gml/files/6434243",
+      "projectId": 661517,
+      "fileId": 6434243
+    },
+    {
+      "file": "gnetum-2.5.0+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "bbee09bbcf6500497eead39c585046a737c1866e",
+      "size": 732296,
+      "url": "https://edge.forgecdn.net/files/8519/281/gnetum-2.5.0%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/gnetum/files/8519281",
+      "projectId": 1220460,
+      "fileId": 8519281
+    },
+    {
+      "file": "goblins-0.9-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "2d7512c469f67144fc1a0302f978a83f51cf3b30",
+      "size": 342347,
+      "url": "https://edge.forgecdn.net/files/5492/966/goblins-0.9-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/goblin-community/files/5492966",
+      "projectId": 558702,
+      "fileId": 5492966
+    },
+    {
+      "file": "gpumemleakfix-1.20.1-1.8.jar",
+      "source": "curseforge",
+      "sha1": "54301c2db5467e0f9f5c504887436f358335331f",
+      "size": 7997,
+      "url": "https://edge.forgecdn.net/files/4884/976/gpumemleakfix-1.20.1-1.8.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/fix-gpu-memory-leak/files/4884976",
+      "projectId": 882495,
+      "fileId": 4884976
+    },
+    {
+      "file": "GPUTape-1.18x-1.21x-1.0.5.1-forge.jar",
+      "source": "modrinth",
+      "sha1": "db4a84db628dd668e08898e42e881615d34f0629",
+      "size": 20295,
+      "url": "https://cdn.modrinth.com/data/5CTSrY8X/versions/mMc55fB1/GPUTape-1.18x-1.21x-1.0.5.1.jar",
+      "page": "https://modrinth.com/mod/5CTSrY8X/version/mMc55fB1",
+      "projectId": 1201803,
+      "fileId": 6200071
+    },
+    {
+      "file": "grim-kingdoms-lost-structures-ruins-v1.0.3 1.20.jar",
+      "source": "curseforge",
+      "sha1": "0cbe5b526eb115e7930688a2f1a649933385e013",
+      "size": 7052281,
+      "url": "https://edge.forgecdn.net/files/7780/570/grim-kingdoms-lost-structures-ruins-v1.0.3%201.20.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/grim-kingdoms/files/7780570",
+      "projectId": 1409762,
+      "fileId": 7780570
+    },
+    {
+      "file": "huge-structure-blocks-forge-1.1.10.jar",
+      "source": "curseforge",
+      "sha1": "a79c4645c1bfda2a18c8a019db1137f4353604af",
+      "size": 102150,
+      "url": "https://edge.forgecdn.net/files/8465/155/huge-structure-blocks-forge-1.1.10.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/huge-structure-blocks/files/8465155",
+      "projectId": 474114,
+      "fileId": 8465155
+    },
+    {
+      "file": "Iceberg-1.20.1-forge-1.1.25.jar",
+      "source": "curseforge",
+      "sha1": "d551ff55814cfb01403b812459ee5a02b020d87b",
+      "size": 134551,
+      "url": "https://edge.forgecdn.net/files/5838/149/Iceberg-1.20.1-forge-1.1.25.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/iceberg/files/5838149",
+      "projectId": 520110,
+      "fileId": 5838149
+    },
+    {
+      "file": "Icterine-forge-1.20.0-1-1.3.0.jar",
+      "source": "curseforge",
+      "sha1": "55fde23d7602924ba4772d441fb5a78d562be238",
+      "size": 38848,
+      "url": "https://edge.forgecdn.net/files/5108/244/Icterine-forge-1.20.0-1-1.3.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/icterine/files/5108244",
+      "projectId": 974774,
+      "fileId": 5108244
+    },
+    {
+      "file": "illagerstructures-forge-1.20.1-0.0.2.jar",
+      "source": "manual",
+      "sha1": "f5ae8dfa1e0dbc565b1918427ca5922d4bc3a23d",
+      "size": 1358264,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/illager-structures/files/8639034",
+      "projectId": 1533966,
+      "fileId": 8639034
+    },
+    {
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "source": "curseforge",
+      "sha1": "9eacd407b7dea636d375dc47335d92f616484ea2",
+      "size": 532063,
+      "url": "https://edge.forgecdn.net/files/8348/481/ImmediatelyFast-Forge-1.5.5%2b1.20.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast/files/8348481",
+      "projectId": 686911,
+      "fileId": 8348481
+    },
+    {
+      "file": "immersive_optimization-forge-1.20.1-0.1.6.jar",
+      "source": "curseforge",
+      "sha1": "ec8fcbf02234751ed64e658e8bad4995cfcd0b11",
+      "size": 55148,
+      "url": "https://edge.forgecdn.net/files/8215/26/immersive_optimization-forge-1.20.1-0.1.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/immersive-optimization/files/8215026",
+      "projectId": 1163206,
+      "fileId": 8215026
+    },
+    {
+      "file": "ItemBorders-1.20.1-forge-1.2.2.jar",
+      "source": "curseforge",
+      "sha1": "cf42466689489348e1e3a5df00d2ce6c65dd978a",
+      "size": 20832,
+      "url": "https://edge.forgecdn.net/files/5903/326/ItemBorders-1.20.1-forge-1.2.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/item-borders/files/5903326",
+      "projectId": 513769,
+      "fileId": 5903326
+    },
+    {
+      "file": "Ixeris-4.6.11-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "a5d41e10dca66e01ca6fcf425b70762ff7f9475b",
+      "size": 1597231,
+      "url": "https://edge.forgecdn.net/files/9381/66/Ixeris-4.6.11-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ixeris/files/9381066",
+      "projectId": 1285307,
+      "fileId": 9381066
+    },
+    {
+      "file": "Jade-1.20.1-Forge-11.13.3.jar",
+      "source": "curseforge",
+      "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384",
+      "size": 553487,
+      "url": "https://edge.forgecdn.net/files/8479/276/Jade-1.20.1-Forge-11.13.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jade/files/8479276",
+      "projectId": 324717,
+      "fileId": 8479276
+    },
+    {
+      "file": "JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "source": "curseforge",
+      "sha1": "c4339eb3ef0c4728cb511efe60726653a35c7a0d",
+      "size": 91754,
+      "url": "https://edge.forgecdn.net/files/8203/724/JadeAddons-1.20.1-Forge-5.5.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jade-addons/files/8203724",
+      "projectId": 583345,
+      "fileId": 8203724
+    },
+    {
+      "file": "jei-1.20.1-forge-15.57.0.208.jar",
+      "source": "curseforge",
+      "sha1": "c8df274f8747f0ff1d7572ef7790982fe4b30bda",
+      "size": 1820418,
+      "url": "https://edge.forgecdn.net/files/8812/887/jei-1.20.1-forge-15.57.0.208.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jei/files/8812887",
+      "projectId": 238222,
+      "fileId": 8812887
+    },
+    {
+      "file": "jeioptimizations-1.0.5-1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "8ae8bcb080c9cf343d98046f7866723f4b2c8f30",
+      "size": 184470,
+      "url": "https://edge.forgecdn.net/files/9672/665/jeioptimizations-1.0.5-1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/jeiemi-optimizations/files/9672665",
+      "projectId": 1755877,
+      "fileId": 9672665
+    },
+    {
+      "file": "JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "source": "curseforge",
+      "sha1": "2747c58f439c37a01139d35cab59ca1a54114009",
+      "size": 276231,
+      "url": "https://edge.forgecdn.net/files/5057/220/JustEnoughResources-1.20.1-1.4.0.247.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer/files/5057220",
+      "projectId": 240630,
+      "fileId": 5057220
+    },
+    {
+      "file": "kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "9f0f94ed3dd661b542e92d10aa40c8426117b36c",
+      "size": 47876,
+      "url": "https://edge.forgecdn.net/files/6475/112/kleiders_custom_renderer-7.4.1-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kleiders-custom-renderer-api/files/6475112",
+      "projectId": 682065,
+      "fileId": 6475112
+    },
+    {
+      "file": "kobolds-0.8-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "108011e2a4d55e4f6c952550fa30525201e8e895",
+      "size": 286256,
+      "url": "https://edge.forgecdn.net/files/5492/982/kobolds-0.8-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kobolds-community/files/5492982",
+      "projectId": 559915,
+      "fileId": 5492982
+    },
+    {
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "2019d821bed9071daabed43979433a5473ceee49",
+      "size": 625185,
+      "url": "https://edge.forgecdn.net/files/5028/413/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/konkrete/files/5028413",
+      "projectId": 410295,
+      "fileId": 5028413
+    },
+    {
+      "file": "kotlinforforge-4.12.0-all.jar",
+      "source": "curseforge",
+      "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
+      "size": 7442998,
+      "url": "https://edge.forgecdn.net/files/7291/67/kotlinforforge-4.12.0-all.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge/files/7291067",
+      "projectId": 351264,
+      "fileId": 7291067
+    },
+    {
+      "file": "Ksyxis-1.4.6.jar",
+      "source": "curseforge",
+      "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+      "size": 23873,
+      "url": "https://edge.forgecdn.net/files/9102/78/Ksyxis-1.4.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ksyxis/files/9102078",
+      "projectId": 537533,
+      "fileId": 9102078
+    },
+    {
+      "file": "kubejs-forge-2001.6.5-build.26.jar",
+      "source": "curseforge",
+      "sha1": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+      "size": 1658792,
+      "url": "https://edge.forgecdn.net/files/8020/595/kubejs-forge-2001.6.5-build.26.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/kubejs/files/8020595",
+      "projectId": 238086,
+      "fileId": 8020595
+    },
+    {
+      "file": "legendarycreatures-1.20.1-1.1.3.2.jar",
+      "source": "curseforge",
+      "sha1": "cc23a21ad3baf218c33b1168b3429f635f1fc57a",
+      "size": 6410418,
+      "url": "https://edge.forgecdn.net/files/8829/116/legendarycreatures-1.20.1-1.1.3.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/legendary-creatures/files/8829116",
+      "projectId": 837157,
+      "fileId": 8829116
+    },
+    {
+      "file": "legionary-1.20.1-1.2.2.jar",
+      "source": "curseforge",
+      "sha1": "0db2460ed9c6ec56b9635f2a6f02b195a91fea6e",
+      "size": 2770960,
+      "url": "https://edge.forgecdn.net/files/9110/13/legionary-1.20.1-1.2.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/legionary/files/9110013",
+      "projectId": 1173228,
+      "fileId": 9110013
+    },
+    {
+      "file": "letmedespawn-1.20.x-forge-1.5.0.jar",
+      "source": "curseforge",
+      "sha1": "878dd35df02e1e17b7eb16113147f964eda8847f",
+      "size": 14789,
+      "url": "https://edge.forgecdn.net/files/6311/230/letmedespawn-1.20.x-forge-1.5.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/let-me-despawn/files/6311230",
+      "projectId": 663477,
+      "fileId": 6311230
+    },
+    {
+      "file": "letsdo-bloomingnature-forge-1.0.12.jar",
+      "source": "curseforge",
+      "sha1": "360727042ae8579f5cdc95650953b39ea30fabfa",
+      "size": 3094193,
+      "url": "https://edge.forgecdn.net/files/6172/650/letsdo-bloomingnature-forge-1.0.12.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lets-do-bloomingnature/files/6172650",
+      "projectId": 962885,
+      "fileId": 6172650
+    },
+    {
+      "file": "Life Steal Enchant 1.0.0 - 1.20.1.jar",
+      "source": "repo"
+    },
+    {
+      "file": "limitedchunks-1.20.1-4.1.jar",
+      "source": "curseforge",
+      "sha1": "c6dae9dcdb46b577aba270d3f951291ea235e334",
+      "size": 16405,
+      "url": "https://edge.forgecdn.net/files/5387/592/limitedchunks-1.20.1-4.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/limited-chunkloading/files/5387592",
+      "projectId": 456640,
+      "fileId": 5387592
+    },
+    {
+      "file": "lmft-1.0.4+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "e44a12eb51813b16faaab89b8073ec63c746c1b0",
+      "size": 178625,
+      "url": "https://edge.forgecdn.net/files/4892/299/lmft-1.0.4%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lmft/files/4892299",
+      "projectId": 656346,
+      "fileId": 4892299
+    },
+    {
+      "file": "loot_journal-forge-1.20.1-6.2.1.jar",
+      "source": "curseforge",
+      "sha1": "7a817be0df116a6a2ff51260e3ba1eecad3eeb8d",
+      "size": 939923,
+      "url": "https://edge.forgecdn.net/files/8145/949/loot_journal-forge-1.20.1-6.2.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/loot-journal/files/8145949",
+      "projectId": 700723,
+      "fileId": 8145949
+    },
+    {
+      "file": "lootjs-forge-1.20.1-2.13.1.jar",
+      "source": "curseforge",
+      "sha1": "804deb0bd34d69cad873170642b9d7e47fa0d6ad",
+      "size": 242267,
+      "url": "https://edge.forgecdn.net/files/7551/186/lootjs-forge-1.20.1-2.13.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lootjs/files/7551186",
+      "projectId": 570630,
+      "fileId": 7551186
+    },
+    {
+      "file": "lootr-forge-1.20-0.7.35.94.jar",
+      "source": "curseforge",
+      "sha1": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+      "size": 463485,
+      "url": "https://edge.forgecdn.net/files/7263/76/lootr-forge-1.20-0.7.35.94.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/lootr/files/7263076",
+      "projectId": 361276,
+      "fileId": 7263076
+    },
+    {
+      "file": "Luminous Beasts V1.2.8 - Forge 1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "1ffd8bd88b0f6a398544e6aa404f9f73a9e4b8af",
+      "size": 32880236,
+      "url": "https://edge.forgecdn.net/files/9250/711/Luminous%20Beasts%20V1.2.8%20-%20Forge%201.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/luminous-beasts/files/9250711",
+      "projectId": 1089627,
+      "fileId": 9250711
+    },
+    {
+      "file": "Luminous Nether V1.3.3 - Forge 1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "4ce55d213729652434f19879e60ecd9fb118440a",
+      "size": 22895042,
+      "url": "https://edge.forgecdn.net/files/8415/580/Luminous%20Nether%20V1.3.3%20-%20Forge%201.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/luminous-nether/files/8415580",
+      "projectId": 1078098,
+      "fileId": 8415580
+    },
+    {
+      "file": "LuminousTag V1.1 - Forge 1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "2b0535b04efef6202368939b3e1db4cd77f7ef35",
+      "size": 194203,
+      "url": "https://edge.forgecdn.net/files/5830/765/LuminousTag%20V1.1%20-%20Forge%201.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/luminous-tag/files/5830765",
+      "projectId": 1078066,
+      "fileId": 5830765
+    },
+    {
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "source": "curseforge",
+      "sha1": "e0942d396a70c09038e6c2e5e1da6505178249b8",
+      "size": 37178,
+      "url": "https://edge.forgecdn.net/files/5109/692/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/melody/files/5109692",
+      "projectId": 938643,
+      "fileId": 5109692
+    },
+    {
+      "file": "MendedMending-1.0.jar",
+      "source": "curseforge",
+      "sha1": "e9aee4cd82eeed60129a5606e19e32cf78e4cdc4",
+      "size": 13440,
+      "url": "https://edge.forgecdn.net/files/5166/264/MendedMending-1.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mended-mending/files/5166264",
+      "projectId": 984274,
+      "fileId": 5166264
+    },
+    {
+      "file": "midnightlib-forge-1.9.2+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "ff01aa718b71249012c41d9926d3fd2982809fdb",
+      "size": 61987,
+      "url": "https://edge.forgecdn.net/files/7318/663/midnightlib-forge-1.9.2%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/midnightlib/files/7318663",
+      "projectId": 488090,
+      "fileId": 7318663
+    },
+    {
+      "file": "MMStorage-2.1-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "ef5d493515f17206e560e8c18acdaa75b036238d",
+      "size": 1789635,
+      "url": "https://edge.forgecdn.net/files/5691/568/MMStorage-2.1-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/multipart-machines-storage/files/5691568",
+      "projectId": 916819,
+      "fileId": 5691568
+    },
+    {
+      "file": "mobtimizations-forge-1.20.1-1.0.1.jar",
+      "source": "curseforge",
+      "sha1": "7a1f74a0cc178013808b09f409341d7277ebb72a",
+      "size": 27943,
+      "url": "https://edge.forgecdn.net/files/7594/372/mobtimizations-forge-1.20.1-1.0.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mobtimizations/files/7594372",
+      "projectId": 974401,
+      "fileId": 7594372
+    },
+    {
+      "file": "modernfix-forge-5.27.83+mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "24109106b51846d387aa00c06d1445c35410c31c",
+      "size": 1003230,
+      "url": "https://edge.forgecdn.net/files/8774/721/modernfix-forge-5.27.83%2bmc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/modernfix/files/8774721",
+      "projectId": 790626,
+      "fileId": 8774721
+    },
+    {
+      "file": "monsterexpansion-1.20.1-v0.7.6.jar",
+      "source": "curseforge",
+      "sha1": "8c28505124423307736cc0a3585034ceb3a8a452",
+      "size": 18448166,
+      "url": "https://edge.forgecdn.net/files/8594/666/monsterexpansion-1.20.1-v0.7.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/monster-expansion/files/8594666",
+      "projectId": 1336105,
+      "fileId": 8594666
+    },
+    {
+      "file": "moonlight-1.20-2.16.35-forge.jar",
+      "source": "curseforge",
+      "sha1": "a7885d318f5a6810b0ef543cd1cce7d4308f10e6",
+      "size": 1425229,
+      "url": "https://edge.forgecdn.net/files/8820/589/moonlight-1.20-2.16.35-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/selene/files/8820589",
+      "projectId": 499980,
+      "fileId": 8820589
+    },
+    {
+      "file": "morejs-forge-1.20.1-0.10.1.jar",
+      "source": "curseforge",
+      "sha1": "c460ca3e95e40894c78fd327c5ba73c7da83f6d3",
+      "size": 173745,
+      "url": "https://edge.forgecdn.net/files/6542/592/morejs-forge-1.20.1-0.10.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/morejs/files/6542592",
+      "projectId": 666198,
+      "fileId": 6542592
+    },
+    {
+      "file": "moremobvariants-forge+1.20.1-1.3.0.1.jar",
+      "source": "curseforge",
+      "sha1": "0fad563c9d66e421b0b0d4541b33d18516446c58",
+      "size": 379988,
+      "url": "https://edge.forgecdn.net/files/5280/609/moremobvariants-forge%2b1.20.1-1.3.0.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/more-mob-variants/files/5280609",
+      "projectId": 695107,
+      "fileId": 5280609
+    },
+    {
+      "file": "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "source": "curseforge",
+      "sha1": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+      "size": 76237,
+      "url": "https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks/files/5338457",
+      "projectId": 60089,
+      "fileId": 5338457
+    },
+    {
+      "file": "mysticsbiomes-1.20.1-3.5.2.jar",
+      "source": "modrinth",
+      "sha1": "8885cd714a5db38afaab7e85c05ca08e7fe30e6a",
+      "size": 1911188,
+      "url": "https://cdn.modrinth.com/data/kUpOjknA/versions/R9rST0Gu/mysticsbiomes-1.20.1-3.5.2.jar",
+      "page": "https://modrinth.com/mod/kUpOjknA/version/R9rST0Gu",
+      "projectId": 397962,
+      "fileId": 7870184
+    },
+    {
+      "file": "NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "source": "curseforge",
+      "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+      "size": 227495,
+      "url": "https://edge.forgecdn.net/files/7892/948/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/natures-compass/files/7892948",
+      "projectId": 252848,
+      "fileId": 7892948
+    },
+    {
+      "file": "Neruina-2.1.2-forge+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "a02a8ccd580ba3c37ba26ff19cf35b221ae2a073",
+      "size": 3086403,
+      "url": "https://edge.forgecdn.net/files/5666/519/Neruina-2.1.2-forge%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/neruina/files/5666519",
+      "projectId": 851046,
+      "fileId": 5666519
+    },
+    {
+      "file": "Nether-Descent-Forge-1.0.6-mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "db72425d6e4c3d9a6d2e53dbc7fdd32330e6fc74",
+      "size": 28876783,
+      "url": "https://edge.forgecdn.net/files/8573/250/Nether-Descent-Forge-1.0.6-mc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/nether-descent/files/8573250",
+      "projectId": 1357097,
+      "fileId": 8573250
+    },
+    {
+      "file": "netherportalfix-forge-1.20-13.0.1.jar",
+      "source": "curseforge",
+      "sha1": "b110e4590177475dcde70dd9dafd5257116ad9f8",
+      "size": 217831,
+      "url": "https://edge.forgecdn.net/files/4939/735/netherportalfix-forge-1.20-13.0.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix/files/4939735",
+      "projectId": 241160,
+      "fileId": 4939735
+    },
+    {
+      "file": "notenoughanimations-forge-1.12.4-mc1.20.1.jar",
+      "source": "modrinth",
+      "sha1": "71484079011f71a37d913b491828412992fd8314",
+      "size": 1944068,
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/buSDqSfQ/notenoughanimations-forge-1.12.4-mc1.20.1.jar",
+      "page": "https://modrinth.com/mod/MPCX6s5C/version/buSDqSfQ",
+      "projectId": 433760,
+      "fileId": 8274895
+    },
+    {
+      "file": "obscure_tooltips-forge-1.20.1-3.10.0.jar",
+      "source": "curseforge",
+      "sha1": "66ff6454b2fb04ee76a76982f87aeea2ffe855dd",
+      "size": 1137730,
+      "url": "https://edge.forgecdn.net/files/7568/506/obscure_tooltips-forge-1.20.1-3.10.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/obscure-tooltips/files/7568506",
+      "projectId": 715660,
+      "fileId": 7568506
+    },
+    {
+      "file": "ocean_lily_pad_village-1.0.1-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "1c15407462e8a8ea6ee1e39cdb0634ccc46f92fc",
+      "size": 496469,
+      "url": "https://edge.forgecdn.net/files/7278/574/ocean_lily_pad_village-1.0.1-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ocean-lily-pad-village/files/7278574",
+      "projectId": 1394882,
+      "fileId": 7278574
+    },
+    {
+      "file": "OctoLib-FORGE-0.5.0.1+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "9eab28baff36942e1c924489e34753df10f40208",
+      "size": 424035,
+      "url": "https://edge.forgecdn.net/files/6274/623/OctoLib-FORGE-0.5.0.1%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib/files/6274623",
+      "projectId": 916747,
+      "fileId": 6274623
+    },
+    {
+      "file": "oculus-mc1.20.1-1.8.0.jar",
+      "source": "curseforge",
+      "sha1": "984f774e71790deaec674c7587bd24e0711871b2",
+      "size": 2851119,
+      "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/oculus/files/6020952",
+      "projectId": 581495,
+      "fileId": 6020952
+    },
+    {
+      "file": "ogres-0.9-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "3347427a05359d72f867ecc026f6052b52e109c6",
+      "size": 151602,
+      "url": "https://edge.forgecdn.net/files/5492/984/ogres-0.9-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ogres-community/files/5492984",
+      "projectId": 559553,
+      "fileId": 5492984
+    },
+    {
+      "file": "Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.0.jar",
+      "source": "curseforge",
+      "sha1": "d110dd6c11216d44e704862db8c107f83eda79fb",
+      "size": 171966,
+      "url": "https://edge.forgecdn.net/files/8282/239/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/oh-the-trees-youll-grow/files/8282239",
+      "projectId": 962544,
+      "fileId": 8282239
+    },
+    {
+      "file": "Opposing-Force-1.20.1-2.0.3.jar",
+      "source": "curseforge",
+      "sha1": "a8e4cd1493699cde7dde4a7e8ed427ca094df469",
+      "size": 7372212,
+      "url": "https://edge.forgecdn.net/files/7888/374/Opposing-Force-1.20.1-2.0.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/opposing-force/files/7888374",
+      "projectId": 1051360,
+      "fileId": 7888374
+    },
+    {
+      "file": "OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+      "source": "curseforge",
+      "sha1": "047ac47549ae0a21b05f70d74bcf436ee0221eef",
+      "size": 73689,
+      "url": "https://edge.forgecdn.net/files/5763/974/OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/overflowing-bars/files/5763974",
+      "projectId": 852662,
+      "fileId": 5763974
+    },
+    {
+      "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "source": "curseforge",
+      "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+      "size": 188661,
+      "url": "https://edge.forgecdn.net/files/7872/374/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/packet-fixer/files/7872374",
+      "projectId": 689467,
+      "fileId": 7872374
+    },
+    {
+      "file": "particle_core-0.3.3+1.20.1+forge.jar",
+      "source": "curseforge",
+      "sha1": "1da5744853d17979033d5ee3cd4251b8340ea7be",
+      "size": 773448,
+      "url": "https://edge.forgecdn.net/files/7581/36/particle_core-0.3.3%2b1.20.1%2bforge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/particle-core/files/7581036",
+      "projectId": 985426,
+      "fileId": 7581036
+    },
+    {
+      "file": "ParticleEffects-1.5.0+1.20.1+forge.jar",
+      "source": "modrinth",
+      "sha1": "309b99c8d3b481ef066bfc9640e6e782770ce872",
+      "size": 500990,
+      "url": "https://cdn.modrinth.com/data/PLAGcSFJ/versions/sZ0IQgRZ/ParticleEffects-1.5.0%2B1.20.1%2Bforge.jar",
+      "page": "https://modrinth.com/mod/PLAGcSFJ/version/sZ0IQgRZ",
+      "projectId": 1120746,
+      "fileId": 8325482
+    },
+    {
+      "file": "Paxi-1.20-Forge-4.0.jar",
+      "source": "curseforge",
+      "sha1": "a3a7008e07a27b3c831af7e4c82fbbc10a4da328",
+      "size": 96892,
+      "url": "https://edge.forgecdn.net/files/4749/994/Paxi-1.20-Forge-4.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/paxi/files/4749994",
+      "projectId": 515708,
+      "fileId": 4749994
+    },
+    {
+      "file": "Pehkui-3.8.2+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "4bc816efdd8e5e2a97423313674401351710e403",
+      "size": 671605,
+      "url": "https://edge.forgecdn.net/files/5393/101/Pehkui-3.8.2%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/pehkui/files/5393101",
+      "projectId": 319596,
+      "fileId": 5393101
+    },
+    {
+      "file": "Placebo-1.20.1-8.6.3.jar",
+      "source": "curseforge",
+      "sha1": "e85f53de2e582a79ce25ff1df1e7b5b5fc08440f",
+      "size": 282474,
+      "url": "https://edge.forgecdn.net/files/6274/231/Placebo-1.20.1-8.6.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/placebo/files/6274231",
+      "projectId": 283644,
+      "fileId": 6274231
+    },
+    {
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "source": "curseforge",
+      "sha1": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+      "size": 181437,
+      "url": "https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1%2b1.20.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/playeranimator/files/4587214",
+      "projectId": 658587,
+      "fileId": 4587214
+    },
+    {
+      "file": "polymorph-forge-0.49.11+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "4f464a183a2df82978c3f6cf55e714bde694af68",
+      "size": 301935,
+      "url": "https://edge.forgecdn.net/files/8854/504/polymorph-forge-0.49.11%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/polymorph/files/8854504",
+      "projectId": 388800,
+      "fileId": 8854504
+    },
+    {
+      "file": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "source": "curseforge",
+      "sha1": "6ccb76043763f929a11f1857a57b41bb70ab7512",
+      "size": 7080698,
+      "url": "https://edge.forgecdn.net/files/5015/286/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-forge/files/5015286",
+      "projectId": 433068,
+      "fileId": 5015286
+    },
+    {
+      "file": "primal-1.1.6+1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "2b8442238978a7d83d5a46b21342ce111db4e924",
+      "size": 13303587,
+      "url": "https://edge.forgecdn.net/files/8023/305/primal-1.1.6%2b1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/mod-primal/files/8023305",
+      "projectId": 1351626,
+      "fileId": 8023305
+    },
+    {
+      "file": "Prism-1.20.1-forge-1.0.5.jar",
+      "source": "curseforge",
+      "sha1": "bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3",
+      "size": 52205,
+      "url": "https://edge.forgecdn.net/files/4650/325/Prism-1.20.1-forge-1.0.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/prism-lib/files/4650325",
+      "projectId": 638111,
+      "fileId": 4650325
+    },
+    {
+      "file": "PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "source": "curseforge",
+      "sha1": "285b7c7616971338ccbe0022c9ea0f8ad3036aaf",
+      "size": 1342987,
+      "url": "https://edge.forgecdn.net/files/6918/565/PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib/files/6918565",
+      "projectId": 495476,
+      "fileId": 6918565
+    },
+    {
+      "file": "Quest Kill Task-0.2.0+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "b62edb76dc516d83362a7da603a9fafa0b0b00fd",
+      "size": 201963,
+      "url": "https://edge.forgecdn.net/files/6237/236/Quest%20Kill%20Task-0.2.0%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/quests-kill-task-tweaks/files/6237236",
+      "projectId": 1161828,
+      "fileId": 6237236
+    },
+    {
+      "file": "radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "source": "curseforge",
+      "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
+      "size": 713454,
+      "url": "https://edge.forgecdn.net/files/5706/69/radium-mc1.20.1-0.12.4%2bgit.26c9d8e.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/radium-reforged/files/5706069",
+      "projectId": 570017,
+      "fileId": 5706069
+    },
+    {
+      "file": "realisticbees-1.20.1-5.0.jar",
+      "source": "curseforge",
+      "sha1": "b504c9ec6d57600766e2d946243b60737463bd61",
+      "size": 51057,
+      "url": "https://edge.forgecdn.net/files/9383/195/realisticbees-1.20.1-5.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/realistic-bees/files/9383195",
+      "projectId": 410743,
+      "fileId": 9383195
+    },
+    {
+      "file": "recipeessentials-1.20.1-4.7.jar",
+      "source": "curseforge",
+      "sha1": "e689f61f6799acf2af6b970c964aa65f50290ec4",
+      "size": 50772,
+      "url": "https://edge.forgecdn.net/files/8463/995/recipeessentials-1.20.1-4.7.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric/files/8463995",
+      "projectId": 907856,
+      "fileId": 8463995
+    },
+    {
+      "file": "resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "source": "curseforge",
+      "sha1": "597d40920dcc935f963842c817dcc4901862ab14",
+      "size": 136923,
+      "url": "https://edge.forgecdn.net/files/6231/176/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config/files/6231176",
+      "projectId": 714059,
+      "fileId": 6231176
+    },
+    {
+      "file": "resourcefullib-forge-1.20.1-2.1.29.jar",
+      "source": "curseforge",
+      "sha1": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+      "size": 432753,
+      "url": "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib/files/5659871",
+      "projectId": 570073,
+      "fileId": 5659871
+    },
+    {
+      "file": "rhino-forge-2001.2.3-build.10.jar",
+      "source": "curseforge",
+      "sha1": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+      "size": 1798244,
+      "url": "https://edge.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/rhino/files/6186971",
+      "projectId": 416294,
+      "fileId": 6186971
+    },
+    {
+      "file": "saintsdragons-0.9.88+forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "b77b6c44a7e836d3837aa0ab5d485f666b7648d3",
+      "size": 29546843,
+      "url": "https://edge.forgecdn.net/files/9076/919/saintsdragons-0.9.88%2bforge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/saints-dragons/files/9076919",
+      "projectId": 1358098,
+      "fileId": 9076919
+    },
+    {
+      "file": "Searchables-forge-1.20.1-1.0.3.jar",
+      "source": "curseforge",
+      "sha1": "ed5a23ec30c90fd06b3f1d8140614028e1fafaee",
+      "size": 77732,
+      "url": "https://edge.forgecdn.net/files/5284/15/Searchables-forge-1.20.1-1.0.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/searchables/files/5284015",
+      "projectId": 858542,
+      "fileId": 5284015
+    },
+    {
+      "file": "SereneShrubbery-Forge-1.20.1-v2.4.0.jar",
+      "source": "curseforge",
+      "sha1": "5c6c0bfb8975b2b93887bdf3c28d7e5e7b91fd3c",
+      "size": 863004,
+      "url": "https://edge.forgecdn.net/files/8134/789/SereneShrubbery-Forge-1.20.1-v2.4.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/serene-shrubbery/files/8134789",
+      "projectId": 473451,
+      "fileId": 8134789
+    },
+    {
+      "file": "simplybows-forge-0.1.2.jar",
+      "source": "curseforge",
+      "sha1": "aadbca589ad3dd0fefdcefa547cd8edbf7c3e0ac",
+      "size": 3880241,
+      "url": "https://edge.forgecdn.net/files/7959/8/simplybows-forge-0.1.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/simply-bows/files/7959008",
+      "projectId": 1475770,
+      "fileId": 7959008
+    },
+    {
+      "file": "SimplyTooltips-forge-0.1.3.jar",
+      "source": "curseforge",
+      "sha1": "596efde95030834a6c863fbb475b7396d6258531",
+      "size": 5219375,
+      "url": "https://edge.forgecdn.net/files/7958/998/SimplyTooltips-forge-0.1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/simply-tooltips/files/7958998",
+      "projectId": 1475755,
+      "fileId": 7958998
+    },
+    {
+      "file": "skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "source": "modrinth",
+      "sha1": "473b49e775f4c9dd746929f20c33f8132b86f235",
+      "size": 2168901,
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/4oWvC9eo/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+      "page": "https://modrinth.com/mod/zV5r3pPn/version/4oWvC9eo",
+      "projectId": 521480,
+      "fileId": 8274803
+    },
+    {
+      "file": "small_end_features-1.2.0-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "1dfb53f341667afa1a019c665fb6e6509cc57605",
+      "size": 275426,
+      "url": "https://edge.forgecdn.net/files/7110/395/small_end_features-1.2.0-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/small-end-features/files/7110395",
+      "projectId": 1352982,
+      "fileId": 7110395
+    },
+    {
+      "file": "smoothchunk-1.20.1-4.4.jar",
+      "source": "curseforge",
+      "sha1": "1da0455655c0c4d6678e7ca408b78fcac69838ad",
+      "size": 17275,
+      "url": "https://edge.forgecdn.net/files/9255/94/smoothchunk-1.20.1-4.4.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save/files/9255094",
+      "projectId": 582327,
+      "fileId": 9255094
+    },
+    {
+      "file": "smoothmovement-1.20.1-3.2.jar",
+      "source": "curseforge",
+      "sha1": "89e5991b3db10153bede8c38c7584700656b7c4a",
+      "size": 686553,
+      "url": "https://edge.forgecdn.net/files/9406/665/smoothmovement-1.20.1-3.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/smooth-movement/files/9406665",
+      "projectId": 852498,
+      "fileId": 9406665
+    },
+    {
+      "file": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "d27524e85bed0f0af83c03be46f9ca3eb02a1be9",
+      "size": 511601,
+      "url": "https://edge.forgecdn.net/files/6044/481/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamiclights-reforged/files/6044481",
+      "projectId": 551736,
+      "fileId": 6044481
+    },
+    {
+      "file": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "7529fbf938787ed13a251cbf40936f8c29ec4b6c",
+      "size": 443978,
+      "url": "https://edge.forgecdn.net/files/6100/812/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sodium-options-api/files/6100812",
+      "projectId": 1103431,
+      "fileId": 6100812
+    },
+    {
+      "file": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+      "source": "curseforge",
+      "sha1": "0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd",
+      "size": 1240374,
+      "url": "https://edge.forgecdn.net/files/9758/729/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/9758729",
+      "projectId": 422301,
+      "fileId": 9758729
+    },
+    {
+      "file": "sophisticatedcore-1.20.1-1.5.41.2500.jar",
+      "source": "curseforge",
+      "sha1": "dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6",
+      "size": 1786223,
+      "url": "https://edge.forgecdn.net/files/9806/985/sophisticatedcore-1.20.1-1.5.41.2500.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9806985",
+      "projectId": 618298,
+      "fileId": 9806985
+    },
+    {
+      "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "source": "curseforge",
+      "sha1": "aef2c02392624f0a12475ada809366b12ac9ec52",
+      "size": 206984,
+      "url": "https://edge.forgecdn.net/files/7032/235/sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/7032235",
+      "projectId": 535489,
+      "fileId": 7032235
+    },
+    {
+      "file": "spark-1.10.53-forge.jar",
+      "source": "curseforge",
+      "sha1": "231fb325368c0660954f47bfb03493f5246fa4d1",
+      "size": 3114590,
+      "url": "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/spark/files/4738952",
+      "projectId": 361579,
+      "fileId": 4738952
+    },
+    {
+      "file": "starlight-1.1.2+forge.1cda73c.jar",
+      "source": "curseforge",
+      "sha1": "a915880c7834a0b0f9f300f0e3053deaa9a3205a",
+      "size": 110583,
+      "url": "https://edge.forgecdn.net/files/4631/193/starlight-1.1.2%2bforge.1cda73c.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/starlight-forge/files/4631193",
+      "projectId": 526854,
+      "fileId": 4631193
+    },
+    {
+      "file": "starterkit-1.20.1-9.0.jar",
+      "source": "curseforge",
+      "sha1": "791f97f36e17debd70f8a6ae63aa250fe9f04aa3",
+      "size": 208803,
+      "url": "https://edge.forgecdn.net/files/9259/628/starterkit-1.20.1-9.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/starter-kit/files/9259628",
+      "projectId": 390717,
+      "fileId": 9259628
+    },
+    {
+      "file": "Stellarity-v2-0e.jar",
+      "source": "modrinth",
+      "sha1": "d54f54446b7afaed0c7bdf9679bc376f4913d16c",
+      "size": 12562436,
+      "url": "https://cdn.modrinth.com/data/bZgeDzN8/versions/RKcXZAPf/Stellarity-v2-0e.jar",
+      "page": "https://modrinth.com/mod/bZgeDzN8/version/RKcXZAPf",
+      "projectId": 883166,
+      "fileId": 4714310
+    },
+    {
+      "file": "structure_layout_optimizer-forge-1.0.12.jar",
+      "source": "curseforge",
+      "sha1": "0a2515c6c6109ae5caa36707e7e1806f3ad0cab0",
+      "size": 279618,
+      "url": "https://edge.forgecdn.net/files/9619/239/structure_layout_optimizer-forge-1.0.12.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer/files/9619239",
+      "projectId": 1087831,
+      "fileId": 9619239
+    },
+    {
+      "file": "structureessentials-1.20.1-5.1.jar",
+      "source": "curseforge",
+      "sha1": "a902167c4c3009d7271f60708b9f29f5d6a9a4ca",
+      "size": 63216,
+      "url": "https://edge.forgecdn.net/files/9278/573/structureessentials-1.20.1-5.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric/files/9278573",
+      "projectId": 832882,
+      "fileId": 9278573
+    },
+    {
+      "file": "structurify-forge-2.0.43+mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "2fd01fd319d19cf8ce544fe13ca974d256986a6b",
+      "size": 726725,
+      "url": "https://edge.forgecdn.net/files/9144/609/structurify-forge-2.0.43%2bmc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/structurify/files/9144609",
+      "projectId": 1087551,
+      "fileId": 9144609
+    },
+    {
+      "file": "SubtleEffects-forge-1.20.1-1.14.3.jar",
+      "source": "modrinth",
+      "sha1": "a96fc73389b3323c28d697ef6e216bc4addd3a06",
+      "size": 3514583,
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/41iwVxX9/SubtleEffects-forge-1.20.1-1.14.3.jar",
+      "page": "https://modrinth.com/mod/4q8UOK1d/version/41iwVxX9",
+      "projectId": 1023913,
+      "fileId": 8008318
+    },
+    {
+      "file": "supplementaries-1.20-3.1.43-forge.jar",
+      "source": "curseforge",
+      "sha1": "326d65a29981de28016e3828370d68a8f63e1798",
+      "size": 13667742,
+      "url": "https://edge.forgecdn.net/files/7884/611/supplementaries-1.20-3.1.43-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/supplementaries/files/7884611",
+      "projectId": 412082,
+      "fileId": 7884611
+    },
+    {
+      "file": "TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "source": "curseforge",
+      "sha1": "3bd99fb59e8b06b04e78b5153790c1e08b2be5dc",
+      "size": 107532,
+      "url": "https://edge.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/terrablender/files/6290448",
+      "projectId": 563928,
+      "fileId": 6290448
+    },
+    {
+      "file": "theinkarena-1.3.1-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "b6ca6809a796171e3caaa9d380ab59cf79cc2bf7",
+      "size": 1916475,
+      "url": "https://edge.forgecdn.net/files/5958/277/theinkarena-1.3.1-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/the-ink-arena/files/5958277",
+      "projectId": 1021581,
+      "fileId": 5958277
+    },
+    {
+      "file": "tmg-1.3.jar",
+      "source": "curseforge",
+      "sha1": "187480779bdf04cd362594551bf25cf1a72afb3a",
+      "size": 1359685,
+      "url": "https://edge.forgecdn.net/files/5044/419/tmg-1.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/the-merchants-guild-new-traders-npcs/files/5044419",
+      "projectId": 934903,
+      "fileId": 5044419
+    },
+    {
+      "file": "ToastControl-1.20.1-8.0.3.jar",
+      "source": "curseforge",
+      "sha1": "e9ef48672f01b076ea3b8c7c5e6a139c2491a67c",
+      "size": 26957,
+      "url": "https://edge.forgecdn.net/files/4711/316/ToastControl-1.20.1-8.0.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/toast-control/files/4711316",
+      "projectId": 271740,
+      "fileId": 4711316
+    },
+    {
+      "file": "toofast-1.20-0.4.3.5.jar",
+      "source": "curseforge",
+      "sha1": "a6163b39827b483fb2976c916d99fce6cbf247a9",
+      "size": 3875,
+      "url": "https://edge.forgecdn.net/files/4627/738/toofast-1.20-0.4.3.5.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/too-fast/files/4627738",
+      "projectId": 550678,
+      "fileId": 4627738
+    },
+    {
+      "file": "TravelersTitles-1.20-Forge-4.0.2.jar",
+      "source": "curseforge",
+      "sha1": "64a435eaa6e08fff5af2c720c3b6a40fe292f2f7",
+      "size": 228191,
+      "url": "https://edge.forgecdn.net/files/5065/825/TravelersTitles-1.20-Forge-4.0.2.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/travelers-titles/files/5065825",
+      "projectId": 504908,
+      "fileId": 5065825
+    },
+    {
+      "file": "TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+      "source": "curseforge",
+      "sha1": "ac5a20b5a2fd9ed7d6e9a0c033f53307947e5f3f",
+      "size": 517225,
+      "url": "https://edge.forgecdn.net/files/5565/422/TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/treechop/files/5565422",
+      "projectId": 421377,
+      "fileId": 5565422
+    },
+    {
+      "file": "trolls-0.9-forge-1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "a7baf01af20f44e8ba9f739c9e454b752b30e77d",
+      "size": 145722,
+      "url": "https://edge.forgecdn.net/files/5492/979/trolls-0.9-forge-1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/trolls-community/files/5492979",
+      "projectId": 559248,
+      "fileId": 5492979
+    },
+    {
+      "file": "visual_keybinder-1.20.1 - 0.1.12.jar",
+      "source": "curseforge",
+      "sha1": "88a524a32d540e49438bab2b28d3f8188eac1fa3",
+      "size": 258438,
+      "url": "https://edge.forgecdn.net/files/7776/129/visual_keybinder-1.20.1%20-%200.1.12.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/raws-visual-keybinder/files/7776129",
+      "projectId": 1020759,
+      "fileId": 7776129
+    },
+    {
+      "file": "VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+      "source": "curseforge",
+      "sha1": "563804910a7ebb1082c1eedca363b16e2c572459",
+      "size": 82557,
+      "url": "https://edge.forgecdn.net/files/6798/189/VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/visual-workbench/files/6798189",
+      "projectId": 500273,
+      "fileId": 6798189
+    },
+    {
+      "file": "watermedia-3.0.0.23.jar",
+      "source": "curseforge",
+      "sha1": "a983a0875b8b1210c998c48b9157315dcb5aa296",
+      "size": 3625445,
+      "url": "https://edge.forgecdn.net/files/8519/98/watermedia-3.0.0.23.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/watermedia/files/8519098",
+      "projectId": 869524,
+      "fileId": 8519098
+    },
+    {
+      "file": "watermedia_binaries-3.0.0.6.jar",
+      "source": "curseforge",
+      "sha1": "341849b8dcc68424da842967c8a0c2212f21515b",
+      "size": 143725808,
+      "url": "https://edge.forgecdn.net/files/8519/58/watermedia_binaries-3.0.0.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/watermedia-binaries/files/8519058",
+      "projectId": 1029438,
+      "fileId": 8519058
+    },
+    {
+      "file": "waveycapes-forge-1.11.3-mc1.20.1.jar",
+      "source": "modrinth",
+      "sha1": "04028c18a6b4d6c190ed4dd95350521932b43d13",
+      "size": 1778521,
+      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/gVLFQd36/waveycapes-forge-1.11.3-mc1.20.1.jar",
+      "page": "https://modrinth.com/mod/kYuIpRLv/version/gVLFQd36",
+      "projectId": 521594,
+      "fileId": 9229081
+    },
+    {
+      "file": "waystones-forge-1.20.1-14.1.20.jar",
+      "source": "curseforge",
+      "sha1": "cde06d0f1e9042fb2e0b536a4d2c5443d129dd51",
+      "size": 533738,
+      "url": "https://edge.forgecdn.net/files/7682/270/waystones-forge-1.20.1-14.1.20.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/waystones/files/7682270",
+      "projectId": 245755,
+      "fileId": 7682270
+    },
+    {
+      "file": "weaponmaster_ydm-forge-1.20.1-4.2.3.jar",
+      "source": "curseforge",
+      "sha1": "9fe819dc110461f55909dabbed73e4fe3bdde158",
+      "size": 283977,
+      "url": "https://edge.forgecdn.net/files/5022/313/weaponmaster_ydm-forge-1.20.1-4.2.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master/files/5022313",
+      "projectId": 608235,
+      "fileId": 5022313
+    },
+    {
+      "file": "wits-1.1.1+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "1553b7c5fd9e954dc2ffc4be4d51e147905a1757",
+      "size": 13764,
+      "url": "https://edge.forgecdn.net/files/8412/257/wits-1.1.1%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/wits/files/8412257",
+      "projectId": 909375,
+      "fileId": 8412257
+    },
+    {
+      "file": "xaerominimap-forge-1.20.1-26.6.0.jar",
+      "source": "curseforge",
+      "sha1": "ee73886f2f5f27bf28cffa7cc8f2b9b4540df2aa",
+      "size": 2196194,
+      "url": "https://edge.forgecdn.net/files/9067/172/xaerominimap-forge-1.20.1-26.6.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/files/9067172",
+      "projectId": 263420,
+      "fileId": 9067172
+    },
+    {
+      "file": "xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "source": "curseforge",
+      "sha1": "6715c1d3758a3805589d82c41dc581537fe185cd",
+      "size": 1429424,
+      "url": "https://edge.forgecdn.net/files/9067/273/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map/files/9067273",
+      "projectId": 317780,
+      "fileId": 9067273
+    },
+    {
+      "file": "xlpackets-1.18.2-2.1.jar",
+      "source": "curseforge",
+      "sha1": "f24208aa29e04b26366589061806d07d77d30034",
+      "size": 4786,
+      "url": "https://edge.forgecdn.net/files/4426/828/xlpackets-1.18.2-2.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/xl-packets/files/4426828",
+      "projectId": 391640,
+      "fileId": 4426828
+    },
+    {
+      "file": "YeetusExperimentus-Forge-2.3.1-build.6+mc1.20.1.jar",
+      "source": "curseforge",
+      "sha1": "6efdaf5d213f779e51aa84631a5f06a306351e75",
+      "size": 568278,
+      "url": "https://edge.forgecdn.net/files/4680/832/YeetusExperimentus-Forge-2.3.1-build.6%2bmc1.20.1.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yeetusexperimentus/files/4680832",
+      "projectId": 635427,
+      "fileId": 4680832
+    },
+    {
+      "file": "yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "source": "curseforge",
+      "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
+      "size": 1105891,
+      "url": "https://edge.forgecdn.net/files/6336/646/yet_another_config_lib_v3-3.6.6%2b1.20.1-forge.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yacl/files/6336646",
+      "projectId": 667299,
+      "fileId": 6336646
+    },
+    {
+      "file": "YungsApi-1.20-Forge-4.0.6.jar",
+      "source": "curseforge",
+      "sha1": "af584b690f5646c6032002b58abc4591beed3833",
+      "size": 370524,
+      "url": "https://edge.forgecdn.net/files/5769/971/YungsApi-1.20-Forge-4.0.6.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-api/files/5769971",
+      "projectId": 421850,
+      "fileId": 5769971
+    },
+    {
+      "file": "YungsBridges-1.20-Forge-4.0.3.jar",
+      "source": "curseforge",
+      "sha1": "88467fe87b95e6cf7a432822033cf74dd8586254",
+      "size": 136236,
+      "url": "https://edge.forgecdn.net/files/4769/518/YungsBridges-1.20-Forge-4.0.3.jar",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/yungs-bridges/files/4769518",
+      "projectId": 536660,
+      "fileId": 4769518
+    },
+    {
+      "file": "YyzsBackpack-forge-20.1.6.jar",
+      "source": "modrinth",
+      "sha1": "e5c62fbe207fa56a1df42ebf2d934dd27a975807",
+      "size": 315352,
+      "url": "https://cdn.modrinth.com/data/zO7tsTJN/versions/HlMY8ndY/YyzsBackpack-forge-20.1.6.jar",
+      "page": "https://modrinth.com/mod/zO7tsTJN/version/HlMY8ndY",
+      "projectId": 1285177,
+      "fileId": 7065899
+    }
+  ],
+  "resourcepacks": [
+    {
+      "file": "6Immersive8_6Interfaces8.zip",
+      "source": "modrinth",
+      "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0",
+      "size": 1184294,
+      "url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/O3yjKBEp/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
+      "page": "https://modrinth.com/mod/3sV1gvyJ/version/O3yjKBEp",
+      "projectId": 1087342,
+      "fileId": 9816808
+    },
+    {
+      "file": "6Immersive_Interfaces_Modded.zip",
+      "source": "manual",
+      "sha1": "1c149c0f614749ab964ecb36fcbf2b1a863ea201",
+      "size": 740477,
+      "page": "https://www.curseforge.com/minecraft/texture-packs/immersive-interfaces-mod-support-unofficial/files/9766585",
+      "projectId": 1292547,
+      "fileId": 9766585
+    },
+    {
+      "file": "[1.6] Enhanced Boss Bars.zip",
+      "source": "modrinth",
+      "sha1": "0c4978ce9daa8343189cffb55f0ad0f096718f50",
+      "size": 109140,
+      "url": "https://cdn.modrinth.com/data/U5SedJ9S/versions/fzlnlUF3/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip",
+      "page": "https://modrinth.com/mod/U5SedJ9S/version/fzlnlUF3",
+      "projectId": 580036,
+      "fileId": 8240428
+    },
+    {
+      "file": "Adventurer'sChest_v2[Lootr].zip",
+      "source": "curseforge",
+      "sha1": "12245222d034741a864b20d1ad6cadb04425d801",
+      "size": 33118,
+      "url": "https://edge.forgecdn.net/files/5284/16/Adventurer%27sChest_v2%5bLootr%5d.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/adventurers-chest-lootr/files/5284016",
+      "projectId": 704616,
+      "fileId": 5284016
+    },
+    {
+      "file": "Ashen_Custom_Font.zip",
+      "source": "curseforge",
+      "sha1": "17d79951b6f0c1afc9f093e96fefae1cd1ee27f3",
+      "size": 39261,
+      "url": "https://edge.forgecdn.net/files/5960/200/Ashen_Custom_Font.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/ashen-16x-custom-font/files/5960200",
+      "projectId": 1063255,
+      "fileId": 5960200
+    },
+    {
+      "file": "Bibliophilia 1.17 (1.20.1).zip",
+      "source": "curseforge",
+      "sha1": "f17c9949d07728dced949186f0e103652706c3c3",
+      "size": 703853,
+      "url": "https://edge.forgecdn.net/files/8607/431/Bibliophilia%201.17%20(1.20.1).zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/bibliophilia/files/8607431",
+      "projectId": 657574,
+      "fileId": 8607431
+    },
+    {
+      "file": "Blues_Better_Witches.zip",
+      "source": "manual",
+      "sha1": "0d67b0aa5634625401d896613d48c1599c90c2cd",
+      "size": 666164,
+      "page": "https://www.curseforge.com/minecraft/texture-packs/blues-better-witches/files/6095583",
+      "projectId": 1181232,
+      "fileId": 6095583
+    },
+    {
+      "file": "Creeper Overhaul RP [V1.2.4].zip",
+      "source": "modrinth",
+      "sha1": "7fe50041fdb7329dc00121cc4e732410dd4ab92e",
+      "size": 108209,
+      "url": "https://cdn.modrinth.com/data/CmaVXt8a/versions/vFmsV3Wn/Creeper%20Overhaul%20RP%20%5BV1.2.4%5D.zip",
+      "page": "https://modrinth.com/mod/CmaVXt8a/version/vFmsV3Wn",
+      "projectId": 570655,
+      "fileId": 7634947
+    },
+    {
+      "file": "Crimson_Gui_1.0.0.zip",
+      "source": "curseforge",
+      "sha1": "b491de40208633ef2d20b02fc862b28142557b64",
+      "size": 613059,
+      "url": "https://edge.forgecdn.net/files/6515/8/Crimson_Gui_1.0.0.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/crimson-gui-overhaul/files/6515008",
+      "projectId": 1180953,
+      "fileId": 6515008
+    },
+    {
+      "file": "CrOv + FrAn [V1.2.4].zip",
+      "source": "modrinth",
+      "sha1": "6f0c5bf35d4351081f36b175c52a1651cd0d53fe",
+      "size": 202641,
+      "url": "https://cdn.modrinth.com/data/hvAIWKt9/versions/wZIlrtP9/CrOv%20%2B%20FrAn%20%5BV1.2.4%5D.zip",
+      "page": "https://modrinth.com/mod/hvAIWKt9/version/wZIlrtP9",
+      "projectId": 1277197,
+      "fileId": 7634953
+    },
+    {
+      "file": "Fantasy Ores++ v8.zip",
+      "source": "curseforge",
+      "sha1": "18ed98c5097d96e2a1a0f0d017abf0ca7d5fab94",
+      "size": 243111,
+      "url": "https://edge.forgecdn.net/files/8580/988/Fantasy%20Ores%2b%2b%20v8.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/fantasy-ores-plus-plus/files/8580988",
+      "projectId": 1188187,
+      "fileId": 8580988
+    },
+    {
+      "file": "Fantasy_Ores_v9.zip",
+      "source": "curseforge",
+      "sha1": "19caa109fd6d66f59c313dfe0932be3db92228b2",
+      "size": 73743,
+      "url": "https://edge.forgecdn.net/files/7342/58/Fantasy_Ores_v9.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/fantasy-ores-by-cesarzorak/files/7342058",
+      "projectId": 379899,
+      "fileId": 7342058
+    },
+    {
+      "file": "Fast Better Grass.zip",
+      "source": "curseforge",
+      "sha1": "3a344f8e36a2e748f11dce1c246b5c6ce91141f1",
+      "size": 10928,
+      "url": "https://edge.forgecdn.net/files/8259/877/Fast%20Better%20Grass.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/fast-better-grass/files/8259877",
+      "projectId": 819030,
+      "fileId": 8259877
+    },
+    {
+      "file": "fresh_waystones.zip",
+      "source": "curseforge",
+      "sha1": "a2134b1bd5eeef9dde00bf637f43539d428739c0",
+      "size": 321969,
+      "url": "https://edge.forgecdn.net/files/8386/978/fresh_waystones.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/fresh-waystones-texture/files/8386978",
+      "projectId": 860903,
+      "fileId": 8386978
+    },
+    {
+      "file": "FreshAnimations_v1.11.2_1.20.zip",
+      "source": "modrinth",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "size": 742790,
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+      "page": "https://modrinth.com/mod/50dA9Sha/version/HC1XRKGD",
+      "projectId": 453763,
+      "fileId": 9394023
+    },
+    {
+      "file": "golems-refreshed-fa-v2.1.zip",
+      "source": "curseforge",
+      "sha1": "0886c7e9d309c1248569e69466ef9d64bae993f9",
+      "size": 544126,
+      "url": "https://edge.forgecdn.net/files/6727/982/golems-refreshed-fa-v2.1.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/golems-refreshed-fresh-animations/files/6727982",
+      "projectId": 1299721,
+      "fileId": 6727982
+    },
+    {
+      "file": "golems-refreshed-v2.1.zip",
+      "source": "curseforge",
+      "sha1": "5effb45f8ede7d78988ba4bbc04f7db20cc9038d",
+      "size": 462754,
+      "url": "https://edge.forgecdn.net/files/6727/965/golems-refreshed-v2.1.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/golems-refreshed/files/6727965",
+      "projectId": 874521,
+      "fileId": 6727965
+    },
+    {
+      "file": "Grimdark-VoidPurple-Glint-v1-1-15.zip",
+      "source": "manual",
+      "sha1": "671b3de37d32bd4ab29754f599206d4a97c59b78",
+      "size": 808718,
+      "page": "https://www.curseforge.com/minecraft/texture-packs/grimdark-glint/files/4617805",
+      "projectId": 841003,
+      "fileId": 4617805
+    },
+    {
+      "file": "LowOnFire_1.20.1.zip",
+      "source": "modrinth",
+      "sha1": "08db918bc8642b5501402fe25c9b6a8286a538b5",
+      "size": 49395,
+      "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/roiZsJIW/LowOnFire_1.20.1.zip",
+      "page": "https://modrinth.com/mod/RRxvWKNC/version/roiZsJIW",
+      "projectId": 580683,
+      "fileId": 4606406
+    },
+    {
+      "file": "MoreMobVariants_FreshAnimations_1.3.1-1.9.2.zip",
+      "source": "curseforge",
+      "sha1": "eb06ebf0b4c5f5134428dc64ff8c225e12353fe4",
+      "size": 217991,
+      "url": "https://edge.forgecdn.net/files/5588/779/MoreMobVariants_FreshAnimations_1.3.1-1.9.2.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/more-mob-variants-fresh-animations-addon/files/5588779",
+      "projectId": 896735,
+      "fileId": 5588779
+    },
+    {
+      "file": "Obscure Tooltips Rarity Font.zip",
+      "source": "curseforge",
+      "sha1": "6c375cebd9ec71e9e02265668dc0020b959af17f",
+      "size": 3624,
+      "url": "https://edge.forgecdn.net/files/7153/25/Obscure%20Tooltips%20Rarity%20Font.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/obscure-tooltips-rarity-font/files/7153025",
+      "projectId": 1214679,
+      "fileId": 7153025
+    },
+    {
+      "file": "Skeleton Physics.zip",
+      "source": "modrinth",
+      "sha1": "55a980d3761fd090cd53e5a8d578d548ef244d05",
+      "size": 28405,
+      "url": "https://cdn.modrinth.com/data/l9VrawNM/versions/4fznnwg6/Skeleton%20Physics.zip",
+      "page": "https://modrinth.com/mod/l9VrawNM/version/4fznnwg6",
+      "projectId": 694653,
+      "fileId": 4753189
+    },
+    {
+      "file": "TrailerPlayerAnimations_v0.6.zip",
+      "source": "curseforge",
+      "sha1": "f940b2182320b7b5e88097def43b750edfa807d9",
+      "size": 98636,
+      "url": "https://edge.forgecdn.net/files/7042/371/TrailerPlayerAnimations_v0.6.zip",
+      "page": "https://www.curseforge.com/minecraft/texture-packs/fresh-player-animations/files/7042371",
+      "projectId": 1014149,
+      "fileId": 7042371
+    },
+    {
+      "file": "Visual Titles 1.3.zip",
+      "source": "modrinth",
+      "sha1": "80a1efaf621d7b376b0ce8e5fab7462ed10b9ce3",
+      "size": 444982,
+      "url": "https://cdn.modrinth.com/data/Z6cnZeGU/versions/AwVu5ygs/Visual%20Titles%201.3.zip",
+      "page": "https://modrinth.com/mod/Z6cnZeGU/version/AwVu5ygs",
+      "projectId": 679106,
+      "fileId": 7619105
+    },
+    {
+      "file": "You-Died-Sound.zip",
+      "source": "manual",
+      "sha1": "8b6dc5e8c29f5fd9e5435c5735cf1fc1d766f73f",
+      "size": 70233,
+      "page": "https://www.curseforge.com/minecraft/texture-packs/you-died-fx/files/6672834",
+      "projectId": 1285938,
+      "fileId": 6672834
+    },
+    {
+      "file": "§6Immersive_Interfaces_Farmersdelight1.20-26.x.zip",
+      "source": "modrinth",
+      "sha1": "8fbb72dbacd3ef6b13c4e6a1333000525a5a523d",
+      "size": 21415,
+      "url": "https://cdn.modrinth.com/data/uwgiohwY/versions/eapwLYWz/%C2%A76Immersive_Interfaces_Farmersdelight1.20-26.x.zip",
+      "page": "https://modrinth.com/mod/uwgiohwY/version/eapwLYWz",
+      "projectId": 1313818,
+      "fileId": 8835840
+    },
+    {
+      "file": "§6Immersive_Interfaces_JEI.zip",
+      "source": "modrinth",
+      "sha1": "7ad225df5b0fb2ff0db2bc00e3f3424279732123",
+      "size": 78612,
+      "url": "https://cdn.modrinth.com/data/LsvyKovD/versions/5bWFAfSy/%C2%A76Immersive_Interfaces_JEI.zip",
+      "page": "https://modrinth.com/mod/LsvyKovD/version/5bWFAfSy",
+      "projectId": 1380302,
+      "fileId": 9103368
+    },
+    {
+      "file": "§6Immersive_Interfaces_Sophisticated_B_1.20-26.x.zip",
+      "source": "modrinth",
+      "sha1": "f03bd44d678ae8ee74c41cc8b80479e7d32a87e3",
+      "size": 19413,
+      "url": "https://cdn.modrinth.com/data/Vxs6jywb/versions/Xk4JzjdR/%C2%A76Immersive_Interfaces_Sophisticated_B_1.20-26.x.zip",
+      "page": "https://modrinth.com/mod/Vxs6jywb/version/Xk4JzjdR",
+      "projectId": 1319142,
+      "fileId": 8883590
+    },
+    {
+      "file": "§bEnchanting§8-§bReimagined§0_§8[v1.4]§0.zip",
+      "source": "modrinth",
+      "sha1": "27207cdb36752a16ff4aa049d5e70c290787a905",
+      "size": 2747978,
+      "url": "https://cdn.modrinth.com/data/Cc6nRpKX/versions/ORSYseWX/%C2%A7bEnchanting%C2%A78-%C2%A7bReimagined%C2%A70_%C2%A78%5Bv1.4%5D%C2%A70.zip",
+      "page": "https://modrinth.com/mod/Cc6nRpKX/version/ORSYseWX",
+      "projectId": 547860,
+      "fileId": 7178708
+    },
+    {
+      "file": "§eEatingAnimationsMoreCompat1.20-26.x.zip",
+      "source": "modrinth",
+      "sha1": "03db2e71a6407ca4ab450949f062310ce30d209d",
+      "size": 1973021,
+      "url": "https://cdn.modrinth.com/data/EkpTpjMh/versions/pA3evgsS/%C2%A7eEatingAnimationsMoreCompat1.20-26.x%20%281%29.zip",
+      "page": "https://modrinth.com/mod/EkpTpjMh/version/pA3evgsS",
+      "projectId": 1223426,
+      "fileId": 8993407
+    }
+  ]
+}

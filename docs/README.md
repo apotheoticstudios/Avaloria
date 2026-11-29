@@ -1,0 +1,34 @@
+# Contributor docs
+
+Backend/feature docs for contributors and agents. Not a player guide. Rules: [AGENTS.md](../AGENTS.md). New docs start from [_template.md](_template.md).
+
+- **[feature-map.md](feature-map.md):** every custom file and folder in the repo, grouped by feature. Start here to find where something lives.
+- **[data-map.md](data-map.md):** what each datapack and data folder does and its format (overrides vs new content).
+- **`features/<feature-name>.md`:** one deep-dive doc per feature.
+- **`audits/`:** research notes and analyses that are not tied to one feature's doc.
+- **[TODO.md](TODO.md):** open multi-step work, with date added and progress. Each todo's plan lives in `todo/`; workflow in [todo/README.md](todo/README.md).
+
+## Feature index
+
+One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and details are in [feature-map.md](feature-map.md).
+
+| Feature | Doc | Main path |
+| --- | --- | --- |
+| core | [features/core.md](features/core.md) | `mod-src/avaloria/` |
+| mod-template | [features/mod-template.md](features/mod-template.md) | `mod-src/_template/` |
+| paxi | [features/paxi.md](features/paxi.md) | `config/paxi/` |
+| packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/` (not installed) |
+| kubejs | [features/kubejs.md](features/kubejs.md) | `kubejs/` |
+| structure-biome-compat | [features/structure-biome-compat.md](features/structure-biome-compat.md) | `python/worldgen/` |
+| ftb-quests | _todo_ | `config/ftbquests/`, `defaultconfigs/ftbquests/` |
+| main-menu | _todo_ | `config/fancymenu/`, `config/drippyloadingscreen/` |
+| shaderpacks | _todo_ | `shaderpacks/` |
+| curseforge-export | _todo_ | `user-prefs.json` |
+| mod-publishing | [features/mod-publishing.md](features/mod-publishing.md) | `publish.sh`, `python/publish/`, `*/pack.properties` |
+| fetch | [features/fetch.md](features/fetch.md) | `fetch.sh`, `mods.json`, `tools/fetch/` |
+| run-pack | [features/run-pack.md](features/run-pack.md) | `run-pack.sh`, `tools/run_pack/`, `mod-src/avaloria/.../remote/` |
+| resource-packs | [features/resource-packs.md](features/resource-packs.md) | `resourcepacks/` |
+| mod-configs | [features/mod-configs.md](features/mod-configs.md) | `config/` |
+| agent-commands | [features/agent-commands.md](features/agent-commands.md) | `.claude/commands/` |
+
+Rows marked _todo_ have no feature doc yet. Write the doc the next time you touch that feature, and replace _todo_ with a link.
