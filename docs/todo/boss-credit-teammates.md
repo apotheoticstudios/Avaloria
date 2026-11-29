@@ -19,14 +19,14 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Storage | A hidden advancement per listed boss (`avaloria:beat_<boss>`; the Blot keeps `theinkarena:blot_defeated`). Players who died or disconnected before the boss died still get it, from a pending list if offline. |
 | What counts as damage | Any damage from the player, their projectiles and summons, tamed pets or dragon mounts. This also earns `theinkarena:blot_defeated`. |
 | No damager | A summoned Luminous beast that dies without any player damaging it credits its summoner. |
-| Old records | On join, grant advancements for listed bosses the old script records show as killed. Ignathos is skipped, as decided in [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md). |
+| Old records | Converted to advancements by [boss-progression-port-to-core](boss-progression-port-to-core.md), except Ignathos, as decided in [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md). This todo has nothing to import. |
 | Quest book | Boss kill tasks become advancement tasks for the credit advancements, so every damager's quest team completes them. Every boss with a quest kill task is on the boss list. |
 
 ## Steps
 
 - [ ] List every place that credits one player for a boss kill and record it in the feature doc.
-- [ ] Core mod: track every player who damages a listed boss, counting projectiles, summons, pets and mounts, and, when it dies, grant its hidden advancement, holding it in a pending list for offline players. Add the boss list datapack and advancement files. Also grant `theinkarena:blot_defeated` for pet and mount damage, and credit the summoner when a summoned beast had no damager.
-- [ ] After [boss-progression-port-to-core](boss-progression-port-to-core.md), use the credit for ambush prerequisites and Luminous beast unlocks in the core mod, import old records on join (not Ignathos), and switch the quest book's boss kill tasks to advancement tasks.
+- [ ] Core mod: track every player who damages a listed boss, counting projectiles, summons, pets and mounts, and, when it dies, grant its hidden advancement, holding it in a pending list for offline players. Add the boss list datapack, reusing the advancement files the port created. Also grant `theinkarena:blot_defeated` for pet and mount damage, and credit the summoner when a summoned beast had no damager.
+- [ ] After [boss-progression-port-to-core](boss-progression-port-to-core.md), use the credit for ambush prerequisites and Luminous beast unlocks in the core mod, and switch the quest book's boss kill tasks to advancement tasks.
 - [ ] Use the same system for the unlocks in other todos that have landed: [Ink Arena](ftb-quests-group-ink-arena.md), [True Azazel](ftb-quests-azazel-true-form.md) and the [Nether gate](nether-gate-progression.md).
 - [ ] Test with two players: killer and helper (on one quest team and on two), a teammate who didn't fight, damage through a pet or mount, a player who dies or disconnects mid-fight, and an existing world. Headless smoke test.
 - [ ] Update feature doc, feature map, docs index and CHANGELOG.md.
@@ -52,3 +52,4 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-11-29: Which kills count: chose every boss progression looks at over ambush prerequisites only (leaves beast unlocks and ambush preference on the old rule) and every boss in the pack.
 - 2026-11-29: Storage: chose a hidden advancement per boss over a core mod world data table (needs its own commands) and data on each player (hard to read offline). It matches `avaloria:beat_ignathos` and can be fixed with `/advancement`.
 - 2026-11-29: Advancement tasks complete once their quest is available if the player already holds the advancement, so a boss beaten early should count later. Not tested; check it against [ftb-quests-miniboss-counts](ftb-quests-miniboss-counts.md) and [boss-guidance-title-popups](boss-guidance-title-popups.md).
+- 2026-11-29: The port now stores kills as advancements and converts old records, so those parts moved to [boss-progression-port-to-core](boss-progression-port-to-core.md).
