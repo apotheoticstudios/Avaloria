@@ -6,21 +6,57 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 - **Added:** 2026-11-28
 - **Progress:** 0/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **What counts as a gotcha.** Recommended: remove damage-type immunities against player-usable damage (fire, lava, explosions, arrows, potions, lightning), random dodges, hidden invulnerable windows and dropped hits. Keep immunities that stop a boss dying to terrain (in wall, cramming, drowning, fall) and visible mechanics with counterplay (Skyvern segments, Hermit King hiding, End Dragon crystals, Leivekilth ice).
-- **Health and damage targets.** Needs a value per progression stage. Recommended: draft a stage table from the current values below and tune from play.
-- **Where health and damage are set.** Recommended: one core mod JSON per boss (health, outgoing damage multiplier). Alternative: health in Alexandria's `entities/` files ([item-stats-alexandria](item-stats-alexandria.md)). The core mod is recommended because much boss damage is hardcoded or in mod configs, so attributes alone don't control it.
+Settled on 2026-11-29. Change them here if the plan changes.
+
+| Topic | Decision |
+| --- | --- |
+| What counts as a gotcha | Remove immunities to damage players can deal (fire, lava, explosions, arrows, potions, lightning and the like), random dodges, hidden invulnerable windows and dropped hits. Keep immunities that stop terrain deaths (in wall, cramming, drowning, fall) and visible mechanics with counterplay (Skyvern segments, Hermit King hiding, End Dragon crystals, Leivekilth ice). |
+| Azazel death scene | The first Azazel's hold at 1 health from 5% stays: it is his visible death scene. |
+| Health and damage source | One core mod JSON per boss in `config/paxi/datapacks/avaloria_core/`: health, armor, armor toughness and per-attack damage values, for every boss. No single damage multiplier. An attack that isn't listed keeps the mod's value. Where possible, the core mod takes priority over the `netherman` and `saintsdragons` configs. |
+| Attack matching | JSON rules match boss damage on the boss, the projectile or summon, the damage type and the original amount. Mixins name only the attacks that rules can't tell apart. Netherman and Saints Dragons attacks with config values use those names. Unmatched boss damage is logged. |
+| Config priority | For `netherman` and `saintsdragons` bosses, the JSON can list per-attack damage values that override the config values for that boss entity. A listed value wins; an unlisted attack keeps the config value. The shared config is not rewritten. |
+| Tamed dragons | Boss tuning and the immunity, dodge and invulnerability removals apply only to wild dragons. A tamed dragon behaves as the mod intends. |
+| Timed invulnerability | Guards stay invulnerable: the Azazel shield stun, True Azazel's guard states (`11`, `12`, `22`) and phase change (`70`), and the Varasuchus tail-guard parry. Attacks become hittable: True Azazel's jump attack (`13`), Raevyx ground rend and the Ignivorus ultimate. Azazel intro, mercy and death scenes stay invulnerable. |
+| Armor | The core mod JSON also sets armor and armor toughness. It wins over the mod configs; a field left out keeps the mod's value. Leivekilth ice and Monster Expansion body-part multipliers stay. |
+| Targets | Start from the draft curve under Stat targets, then tune from play. |
+| Weaker attacks | Start by scaling all of a boss's attacks by the same ratio as its strongest hit. |
+| Beast variants | Normal and rare Luminous variants share their stage's health, armor and strongest hit. |
+| Monster Expansion dropped hits | Keep the queue that holds hits during attacks, and apply every queued hit: remove the 2-tick check in `applyQueuedDamage`. |
+| Azazel shield stun heal | Removed: the shield stun no longer restores 20 health. |
+| Reload | `/reload` also updates bosses that already exist, keeping their health percentage. |
+
+## Stat targets
+
+Draft starting values, not play-tested. Strongest hit is damage before the player's armor (20 is a full health bar); a boss's other attacks scale by the same ratio. Normal and rare Luminous variants use the same row. Stage 3 places the Blot in Act I, following [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md).
+
+| Stage | Bosses | Health | Armor | Strongest hit |
+| --- | --- | --- | --- | --- |
+| 1 | Ink Titan | 100 | 2 | 8 |
+| 2 | Guzzler, Skyvern | 150 | 4 | 10 |
+| 3 minor | Act I Luminous beasts | 150 | 4 | 10 |
+| 3 | Volitans, Blot | 250 | 6 | 12 |
+| 4 | Raevyx, Varasuchus | 350 | 8 | 14 |
+| 5 minor | Nether beasts and Scarecrow | 250 | 8 | 14 |
+| 5 | Ignathos | 450 | 8 | 16 |
+| 6 | Foolish bosses before Astralis, except the End Knight | 600 | 10 | 18 |
+| 6 minor | `foolish:end_knight` | 400 | 10 | 16 |
+| 7 | Astralis | 800 | 12 | 20 |
+| 8 | Rakoth, Skrythe, Leivekilth | 1000 | 12 | 22 |
+| 9 | Azazel, True Azazel | 1200 | 12 | 24 |
+| 10 | Ender Dragon | 1300 | 12 | 24 |
+| 11 | Ignivorus | 1500 | 14 | 26 |
 
 ## Steps
 
-- [ ] Finish the audit below for every boss in the questline and ambush list, including event handlers and rare variants, and record it in the feature doc.
+- [ ] Finish the audit below for every boss in the questline and ambush list, including event handlers and rare variants. Record it in the feature doc, with each attack and any attacks that match rules can't tell apart.
 - [ ] Add mixin support to the core mod. An override that returns `false` from `hurt` never reaches Forge's damage events.
-- [ ] Remove the chosen damage-type immunities.
-- [ ] Remove the chosen dodges and invulnerable windows (saintsdragons, both Azazel forms, Monster Expansion).
-- [ ] Fix Monster Expansion's dropped hits (see Notes).
-- [ ] Core mod boss tuning JSON in `config/paxi/datapacks/avaloria_core/`, applied on spawn, reloadable with `/reload`.
-- [ ] Scale outgoing boss damage by source entity, including projectiles and summoned attack entities.
+- [ ] Remove immunities to player-dealt damage types (wild dragons only for `saintsdragons`). Keep terrain protections.
+- [ ] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
+- [ ] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
+- [ ] Core mod boss tuning JSON in `config/paxi/datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
+- [ ] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.
 - [ ] Test each boss in a running game from a temporary probe (boss bars from `boss_filter.js` and `beast_summoning.js` read max health at spawn).
 - [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
 
@@ -28,7 +64,6 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
 - `config/paxi/datapacks/avaloria_core/`
-- `config/netherman-common.toml`, `config/saintsdragons/server/attributes.toml`
 - `kubejs/server_scripts/boss_progression/`
 - `docs/features/boss-balance.md`
 
@@ -64,5 +99,15 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 | `netherman:azazel_human` | 1000 (config) | 25% dodge; invulnerable in boss states 11, 12, 13, 22, 70 |
 | `bbv:the_ender_dragon` | 1000 | in fire, fall, cactus, drowning, lightning, explosions, trident, anvil, dragon breath, wither, potions, effect clouds |
 
-- 2026-11-28: Monster Expansion large monsters ignore cactus damage and ignore projectiles while stuck. While one is attacking, incoming hits are cancelled and queued (`LargeMonsterUninterruptibleEvents`); `applyQueuedDamage` then applies only the first, because the rest fall within 2 ticks and are discarded. This acts as a damage cap.
+- 2026-11-28: Monster Expansion large monsters ignore cactus damage and ignore projectiles while stuck. While one is attacking, incoming hits are cancelled and queued (`LargeMonsterUninterruptibleEvents`); `applyQueuedDamage` then applies only the first, because the rest fall within 2 ticks and are discarded. This acts as a damage cap (limited in effect; see the 2026-11-29 note).
 - 2026-11-28: No explicit per-hit damage cap was found in any boss.
+- 2026-11-29: Gotchas: chose removing hidden and random defences over removing every defence (loses signature mechanics and allows terrain deaths), removing only randomness and caps (potions, fire and explosives would still silently fail), and turning immunities into resistance (another hidden value to tune).
+- 2026-11-29: Health and damage source: chose a core mod JSON per boss over splitting tuning between mod configs and the core mod, and over Alexandria `entities/` files (attributes don't control hardcoded damage). The core mod is to take priority over the `netherman` and `saintsdragons` configs where possible.
+- 2026-11-29: Config priority: chose per-attack values in the core JSON over ignoring both configs and applying a multiplier, and over multiplying on top of the configs. It gives control of single attacks with clear priority. How easily the two mods' values can be overridden was not checked.
+- 2026-11-29: Tamed dragons: chose wild dragons only over tuning every dragon of the species, and over stats for all with defences removed only from wild ones. The goal is fair boss fights, not changed pets.
+- 2026-11-29: Timed invulnerability: chose keeping guards and removing attack immunity over removing every timed window and over keeping every animated one. A guard pose tells the player to wait; immunity during an attack does not.
+- 2026-11-29: Targets: chose adopting a draft curve now over fixing only outliers (curve stays uneven) and waiting for the item stats rebalance (blocks the work). The values live in reloadable files that are cheap to retune.
+- 2026-11-29: Further reading of `AbstractLargeMonster`: `hurt` still calls vanilla `hurt`, so the normal hit cooldown applies before a hit is queued. The extra loss is limited to hits landing within a tick of each other, such as a stronger follow-up or damage that ignores the cooldown. Not tested in game.
+- 2026-11-29: Dropped hits: chose applying every queued hit over removing the queue, which keeps attacks uninterruptible.
+- 2026-11-29: Damage tuning: chose per-attack values for every boss over adding a single multiplier for `netherman` and `saintsdragons` bosses. More work, but finer control.
+- 2026-11-29: Attack matching: chose rules plus a few mixins over rules alone (identical attacks can't be separated) and a mixin for every attack (very large and fragile). The mods contain about 550 damage calls, including those of non-boss mobs.
