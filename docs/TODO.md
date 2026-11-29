@@ -15,6 +15,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Keep Foolish boss structures out of the overworld; remove empty dragon nests | 2026-11-28 | 0/7 | [todo/structure-limits-boss-structures.md](todo/structure-limits-boss-structures.md) |
 | Clarify how many minibosses each stage needs | 2026-11-28 | 0/6 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |
 | Title popups saying what to do after a boss dies | 2026-11-28 | 0/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
+| Cheaper potions, explained earlier | 2026-11-28 | 0/6 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 
 <!--
 Row template (copy below the header row):
