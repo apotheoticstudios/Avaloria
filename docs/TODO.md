@@ -20,6 +20,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Progression-gate the Nether (method undecided) | 2026-11-28 | 0/6 | [todo/nether-gate-progression.md](todo/nether-gate-progression.md) |
 | Villager trade rerolling, transport and persistent zombie villagers | 2026-11-28 | 0/5 | [todo/villager-qol-trading-and-transport.md](todo/villager-qol-trading-and-transport.md) |
 | Remove armorer villagers so traded armor can't be scrapped for profit | 2026-11-28 | 0/5 | [todo/scrapping-remove-armorer-villagers.md](todo/scrapping-remove-armorer-villagers.md) |
+| Credit teammates for every boss kill | 2026-11-29 | 0/6 | [todo/boss-credit-teammates.md](todo/boss-credit-teammates.md) |
 
 <!--
 Row template (copy below the header row):
