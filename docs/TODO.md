@@ -10,6 +10,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Move armor scrapping to the core mod and make it net-negative | 2026-11-28 | 0/9 | [todo/scrapping-rebalance.md](todo/scrapping-rebalance.md) |
 | Remove gotcha boss immunities and damage caps; normalize boss health and damage | 2026-11-28 | 0/9 | [todo/boss-balance-rebalance.md](todo/boss-balance-rebalance.md) |
 | Rebalance item stats with The Config of Alexandria | 2026-11-28 | 0/8 | [todo/item-stats-alexandria.md](todo/item-stats-alexandria.md) |
+| Group the Ink Arena quests, including the Blot | 2026-11-28 | 0/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
 
 <!--
 Row template (copy below the header row):
