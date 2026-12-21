@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- boss-credit: The Divine Chariot Azazel and The True Azazel now credit everyone who damaged them when their death scene ends (they never truly die). Joining the True Azazel's cult, or sparing the first Azazel, credits nobody.
 - nether-gate: the Nether only lets in players who have beaten Raevyx or Varasuchus (dealt damage before it died); others get a message naming the dragons and stay put. A teammate's kill doesn't count. Leaving the Nether always works. Opposing Force Dicers, which wait for the first Nether visit, come later as a result.
 - dimension-locks: creative and spectator players are never blocked from a locked dimension (the Stellar Hollow and the Nether).
 - structure-limits: the eight Foolish boss structures (Scarlant Colony, Plateau Garden, Sacilite Palace, Archaic Library, Thunder Tower, Ashen Temple, Kappa Kolosseum, Abandoned Bunker) no longer generate in the overworld, only in the Stellar Hollow; `/locate` and the Explorer's Compass find them only there. Applies to newly generated chunks; ones already in your world stay.

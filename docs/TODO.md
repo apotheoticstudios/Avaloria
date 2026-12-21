@@ -11,7 +11,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Remove gotcha boss immunities and damage caps; normalize boss health and damage | 2026-11-28 | 0/9 | [todo/boss-balance-rebalance.md](todo/boss-balance-rebalance.md) |
 | Rebalance item stats with The Config of Alexandria | 2026-11-28 | 0/8 | [todo/item-stats-alexandria.md](todo/item-stats-alexandria.md) |
 | Group the Ink Arena quests, including the Blot | 2026-11-28 | 4/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
-| Add The True Azazel to the questline | 2026-11-28 | 0/6 | [todo/ftb-quests-azazel-true-form.md](todo/ftb-quests-azazel-true-form.md) |
+| Add The True Azazel to the questline | 2026-11-28 | 1/6 | [todo/ftb-quests-azazel-true-form.md](todo/ftb-quests-azazel-true-form.md) |
 | Clarify how many minibosses each stage needs | 2026-11-28 | 6/7 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |
 | Title popups saying what to do after a boss dies | 2026-11-28 | 0/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
 | Cheaper potions, explained earlier | 2026-11-28 | 0/6 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |

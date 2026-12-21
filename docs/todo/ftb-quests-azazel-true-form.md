@@ -4,7 +4,7 @@ Add The True Azazel (`netherman:azazel_human`) to the questline.
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 1/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -14,15 +14,15 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | --- | --- |
 | Required or optional | Required, between the Azazel quest `1E1E6B87BFCF546F` and the Eyes of Ender quest `56685780E084C557`, as an advancement task on `avaloria:beat_azazel_human`. Every maze has its own True Azazel and mask, so beating him early also counts. |
 | The cult choice | The quest text warns the player to refuse. If they join, the fight after the cult quota (same death scene) also counts. No mixin; the free armor set from joining stays. |
-| Credit hook | Inferred: on `EntityLeaveLevelEvent` for `netherman:azazel_human` with removal reason `DISCARDED` and NBT `BossState` 100 or 101, call `BossCredit.creditDamagers` (everyone who damaged him; the join path discards in state 3 and is excluded). Replaces the plan's "nearby players". |
+| Credit hook | Inferred: on `EntityLeaveLevelEvent` for `netherman:azazel_human` with removal reason `DISCARDED` and `BossState` 100 or 101, call `BossCredit.creditDamagers` (everyone who damaged him; the join path discards in state 3 and is excluded). Replaces the plan's "nearby players". Built as `DeathSceneCredit`, which reads the state from the entity's public static `BOSS_STATE` accessor by reflection instead of saving NBT, so the same hook also covers the first Azazel (`ATTACK_STATE`, not saved to NBT). |
 | Lost mask or empty throne | Inferred: the quest text points to other mazes (each has a mask) and the craftable `netherman:nether_spawner` route (first Azazel's barrel has a mask), and warns that a worn mask breaks after saving the player 3 times. |
 | Mask quest | The "offer the mask" quest is optional and off the main chain, so a player who beat him early (and used the mask) is not blocked. |
-| Azazel quest credit | Inferred: the first Azazel quest's `netherman:kill_azazel` task (granted on picking up the manipulator staff) is reviewed here; convert it to `avaloria:beat_azazel` via `BossCredit` if that works headlessly. |
+| Azazel quest credit | Inferred: the first Azazel quest's `netherman:kill_azazel` task (granted on picking up the manipulator staff) is reviewed here; convert it to `avaloria:beat_azazel` via `BossCredit` if that works headlessly. Result: `netherman:azazel` fires no `LivingDeathEvent` either (held at 1 health below 5 %, death scene `ATTACK_STATE` 9, then `discard()`), but the discard hook works for it headlessly, so the task became an advancement task on `avaloria:beat_azazel`. |
 
 ## Steps
 
 - [ ] Confirm in game that every temple's maze has the throne (`maze_lpart2`), and that the mask from the first fight starts the dialogue.
-- [ ] Core mod: grant an advancement (`avaloria:kill_true_azazel`) to nearby players when he is defeated. He fires no normal death event, so a kill task cannot count him.
+- [x] Core mod: grant `avaloria:beat_azazel_human` (and `avaloria:beat_azazel`) to everyone who damaged him when his death scene ends (`DeathSceneCredit`). He fires no normal death event, so a kill task cannot count him.
 - [ ] Add the quest(s): find the throne, offer `netherman:azazel_trophy`, defeat him. Set dependencies.
 - [ ] Reword the first Azazel quest to point at the mask in the reward barrel.
 - [ ] Test the fight path and the cult path in game.
