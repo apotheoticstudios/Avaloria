@@ -77,6 +77,13 @@ dependencies {
     // Monster Expansion: mods/monsterexpansion-1.20.1-v0.7.6.jar (SRG-named, hence fg.deobf). Optional:
     // touch it only from classes loaded behind ModList.isLoaded("monsterexpansion").
     compileOnly fg.deobf("blank:monsterexpansion-${minecraft_version}:${monsterexpansion_version}")
+    // Boss balance (bossbalance/compat and its mixins): Saints Dragons and Cult of Azazel (netherman) from
+    // mods/, SRG-named. Optional at runtime: touch them only from classes loaded behind ModList.isLoaded.
+    // GeckoLib: their entities implement GeoEntity, so javac needs it to resolve their supertypes.
+    compileOnly fg.deobf("blank:saintsdragons:${saintsdragons_version}")
+    compileOnly fg.deobf("blank:cultofazazelforge:${netherman_version}")
+    compileOnly fg.deobf("blank:geckolib-forge-1.20.1:${geckolib_version}")
+    compileOnly fg.deobf("blank:architectury:${architectury_version}")
 }
 
 tasks.named('processResources', ProcessResources).configure {

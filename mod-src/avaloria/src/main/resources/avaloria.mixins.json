@@ -7,7 +7,14 @@
   "mixins": [
     "ChunkGeneratorStructureStateAccessor",
     "ServerLevelMixin",
-    "itemstats.TrimEffectsMixin"
+    "itemstats.TrimEffectsMixin",
+    "bossbalance.BbvDragonMixin",
+    "bossbalance.EntityFireMixin",
+    "bossbalance.IgnivorusMixin",
+    "bossbalance.LargeMonsterMixin",
+    "bossbalance.McreatorBossHurtMixin",
+    "bossbalance.RaevyxMixin",
+    "bossbalance.VolitansMixin"
   ],
   "client": [],
   "server": [],

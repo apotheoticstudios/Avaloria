@@ -4,11 +4,51 @@ The core mod removes surprise damage immunities, random dodges and dropped hits 
 
 ## Files
 
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossBalance.java` — registers the listeners (from `Avaloria`'s constructor)
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossDefences.java` — removed damage types, tuned-boss check, self-hazard guard, lava rule
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossProbe.java` — dev command `/bossbalance probe`
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossStates.java` — a boss's current attack state, for rules and the probe
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/data/` — `BossTuning`, `AttackRule` (codecs), `BossTuningData` (loader)
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/mixin/bossbalance/` — boss mixins (listed under How it works)
+- `mod-src/avaloria/src/main/resources/avaloria.mixins.json` — lists the mixins as `bossbalance.<Class>`
+- `mod-src/avaloria/build.gradle`, `mod-src/avaloria/gradle.properties`, `mod-src/avaloria/src/main/resources/META-INF/mods.toml` — compile-only Saints Dragons, Cult of Azazel, GeckoLib and Architectury jars from `mods/`; optional dependencies `saintsdragons`, `netherman`
+- `datapacks/avaloria_core/data/avaloria/boss_tuning/` — one file per boss (normal and rare variants share one)
+- `mods/avaloria-1.0.0.jar`
 - `docs/features/boss-balance.md` — this doc (audit below)
 
 ## How it works
 
-Not built yet. The audit below is the input for the tuning files and mixins.
+### Tuning files
+
+`BossTuningData` loads `data/<ns>/boss_tuning/*.json` on every (re)load and indexes them by entity type. A file lists `entities` (required). An unknown ID from a loaded mod is logged as `[BossBalance] Unknown entity <id> in boss_tuning <file>`; IDs of mods that aren't installed are skipped quietly. The load logs `[BossBalance] Loaded N boss_tuning files for M entities`.
+
+A **tuned boss** (`BossDefences.tuning`) is a living entity whose type has a file, that isn't a baby and isn't tamed (`TamableAnimal.isTame()`). Tamed dragons and tamed Monster Expansion monsters are therefore never tuned and keep the mod's behaviour.
+
+### Removed immunities
+
+Mixins in `mixin/bossbalance/` (all `@Pseudo`, `remap = false` with SRG names for the other mods' classes):
+
+| Mixin | Target | Change |
+| --- | --- | --- |
+| `McreatorBossHurtMixin` | `hurt` (`m_6469_`) of the Ink Arena, Foolish, Luminous Beasts, Luminous Nether and bbv bosses in the audit | Redirects `source.is(ResourceKey)` to `BossDefences.checkType`: the types in `BossDefences.REMOVED` (in fire, on fire, lava, hot floor, explosion, player explosion, lightning, dragon breath, wither, wither skull, trident, anvil, magic, indirect magic) never match, kept ones (fall, drowning, cactus) still do. Redirects `getDirectEntity()` to null for thrown potions, effect clouds and arrows, which these methods only use for immunity checks. The mods' own hurt procedures still run. |
+| `EntityFireMixin` | vanilla `Entity.fireImmune`, `Entity.lavaHurt` | A tuned boss whose type is fire immune isn't any more. Bosses that keep lava immunity (below) aren't hurt or set alight by lava. |
+| `BbvDragonMixin` | bbv `TheEnderDragonEntity` `fireImmune`, `ignoreExplosion` | Both false while tuned. |
+| `VolitansMixin` | Volitans `hurt`, `canBeAffected` | Wild only: takes magic damage while poisoned, accepts Poison. |
+| `RaevyxMixin` | Raevyx `hurt` | Wild only: lightning hurts it. |
+| `IgnivorusMixin` | Ignivorus `hurt` | Wild only: in fire and on fire hurt it; lava and hot floor still don't. |
+| `LargeMonsterMixin` | Monster Expansion `AbstractLargeMonster.canBeAffected` | Harmful effects (`MobEffectCategory.HARMFUL`) apply from any source; other effects stay blocked. |
+
+`BossDefences.onLivingAttack` (`LivingAttackEvent`, high priority) then refuses, for a tuned boss:
+- **its own damage** (`source.getEntity()` is the boss: its fireballs, explosions it owns, its lightning);
+- **ownerless explosions** (`explode(null, …)`: Astralis, the Phoenix fireball, beds and anchors);
+- **lightning no player caused**: a bolt counts as player-caused when `EntityStruckByLightningEvent` saw it with a `getCause()` (a channeling trident) that tick, or when the source's entity is a player. The Thunderbird's own bolts and its lightning heal are untouched;
+- **lava and hot floor** for bosses that keep lava immunity: every tuned boss whose entity type is fire immune (Ink Titan, Blot, Guzzler, Pyre, Thunderbird, Varmint King, End Knight, Astralis, both Azazels, bbv's dragon, the four Monster Expansion bosses, and the Luminous executioners, furnaces, Headsman, Scarecrow, phoenixes and moths) and Ignivorus. Fire a player causes (fire aspect, flame, flint and steel) still burns them.
+
+A player's TNT (owned by the igniter), creepers, end crystals and channeling tridents still hurt bosses.
+
+### Probe
+
+`/bossbalance probe` (permission 2) prints the nearest boss within 64 blocks that has a tuning file: file, whether it is tuned, health / max, base armor, toughness and attack damage (current value in brackets when modifiers change it), and its attack state. `/bossbalance probe on` logs every hurt event a boss deals or takes (`[BossBalance] hit: victim=… type=… attacker=… direct=… state=… amount=…`, final amount after all handlers); `off` stops it.
 
 ## Audit
 
@@ -126,8 +166,13 @@ None yet.
 
 ## Changes
 
+- 2026-12-21 — Immunities to player damage removed (todo step 3). Headless test in `saves/New World` (`--keep-running`/`--send`): joined after 34 s, `Loaded 39 boss_tuning files for 58 entities`, no mixin errors. `/damage <boss> 10 <type> by @p` (after 1.2 s, past the hurt cooldown): explosion and in fire now hurt the Pyre, Astralis, Blot, Soul Furnace (Luminous Nether), bbv dragon, Rakoth, Ignivorus and Guzzler; on fire hurts the Blot; lightning hurts Astralis and Raevyx; magic hurts a poisoned Volitans. Still refused: fall (Pyre, Raevyx), lava (Soul Furnace, Rakoth, Ignivorus, Guzzler), hot floor and everything else on True Azazel (his intro state lasts while `NoAI`, so he could not be tested headless), explosion without `by` on Astralis, lightning without `by` on the Thunderbird. Effects: Poison applies to Rakoth and Volitans, Speed is refused on Rakoth. `/bossbalance probe on` showed that the slow health loss of summoned dragons was `in_wall` (summoned into terrain), not from the change.
 - 2026-12-21 — Audit recorded from decompiled jars (todo step 1). Not checked in game.
 
 ## Gotchas
+
+- `/summon` with NBT skips `finalizeSpawn`, so [boss-progression](boss-progression.md)'s spawn filter removes ambush, ritual and rare bosses summoned that way. Add `ForgeData:{allow_boss_spawn:1b}` to the NBT when testing.
+- A boss summoned into terrain loses health to `in_wall` unless its mod blocks it; `/bossbalance probe on` shows such hits.
+- Fire blocks a boss makes itself (Pyre, Ignivorus breath) can burn it: only its own damage, ownerless explosions, unowned lightning, and lava and hot floor for the lava-immune bosses are refused.
 
 - Monster Expansion part-break and enrage thresholds are computed from the mod's health at construction, so retuned bosses break parts at the old absolute values.

@@ -13,11 +13,12 @@ The core mod (`avaloria`). Shared code that the other Avaloria mods build on goe
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossguidance/`: boss guidance popups, see [boss-guidance](boss-guidance.md). Registered from the constructor (`BossGuidance.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/villagerqol/`: villager pickup (`avaloria:villager`) and persistent zombie villagers, see [villager-qol](villager-qol.md). Registered from the constructor (`VillagerQol.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/`: the JEI plugin `avaloria:jei`, see [jei-compat](jei-compat.md). Found by JEI, not registered from the constructor.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/`: boss balance, see [boss-balance](boss-balance.md). Registered from the constructor (`BossBalance.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/structurelimits/`: structure limits, see [structure-limits](structure-limits.md). Called from `mixin/ServerLevelMixin`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/mixin/`: all of the core mod's mixins (see [Mixins](#mixins)).
 - `mod-src/avaloria/src/main/resources/avaloria.mixins.json`: the Mixin config listing them.
 - `mod-src/avaloria/settings.gradle`: plugin repositories (Forge, Sponge) and the MixinGradle plugin mapping.
-- `mod-src/avaloria/build.gradle`, `mod-src/avaloria/gradle.properties`, `mod-src/avaloria/src/main/resources/META-INF/mods.toml`: build and optional dependencies (JEI and Monster Expansion, compile-only, for [jei-compat](jei-compat.md)).
+- `mod-src/avaloria/build.gradle`, `mod-src/avaloria/gradle.properties`, `mod-src/avaloria/src/main/resources/META-INF/mods.toml`: build and optional dependencies (JEI and Monster Expansion, compile-only, for [jei-compat](jei-compat.md); Saints Dragons, Cult of Azazel, GeckoLib and Architectury, compile-only, for [boss-balance](boss-balance.md)).
 - `datapacks/avaloria_core/`: the core mod's datapack (data in `data/avaloria/`), with `pack.properties`, `README.md` and `CHANGELOG.md` for [mod-publishing](mod-publishing.md).
 - `mods/avaloria-1.0.0.jar`: built jar (tracked; `repo` in `mods.json`).
 
@@ -37,7 +38,7 @@ Set up like [packfinder](packfinder.md)'s:
 
 Adding a mixin: put the class in the `mixin` package (a subpackage per feature is fine, listed as `sub.ClassName`), add it to `avaloria.mixins.json`, prefix handler and accessor names with `avaloria$`, and keep the logic in the feature's own package (the mixin just calls it). Forge ships Mixin 0.8.5 without MixinExtras, so don't use `@WrapOperation` and friends; in a constructor `@Inject` only works at `RETURN` (use `@Redirect` or `@ModifyArg` elsewhere). For a mixin into another mod's class, compile against the jar (`compileOnly fg.deobf(...)` as for Monster Expansion), use `@Mixin(targets = "...", remap = false)` (or `@Pseudo` if the mod is optional) and `remap = false` on members that aren't Minecraft names, so the annotation processor doesn't look for mappings that don't exist.
 
-Current mixins: `ServerLevelMixin` and `ChunkGeneratorStructureStateAccessor` ([structure-limits](structure-limits.md)); `itemstats.TrimEffectsMixin`, a `@Pseudo` mixin into Functional Armor Trim ([item-stats](item-stats.md)).
+Current mixins: `ServerLevelMixin` and `ChunkGeneratorStructureStateAccessor` ([structure-limits](structure-limits.md)); `itemstats.TrimEffectsMixin`, a `@Pseudo` mixin into Functional Armor Trim ([item-stats](item-stats.md)); `bossbalance.*`, boss mixins ([boss-balance](boss-balance.md)).
 
 When the core mod grows, list each package here and give each separate behaviour its own feature doc.
 

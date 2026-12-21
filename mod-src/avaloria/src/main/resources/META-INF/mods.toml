@@ -40,6 +40,22 @@ versionRange="*"
 ordering="NONE"
 side="BOTH"
 
+# Optional: boss balance compat and mixins (bossbalance/). Code touching it is guarded.
+[[dependencies.${mod_id}]]
+modId="saintsdragons"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
+# Optional: boss balance compat and mixins (bossbalance/). Code touching it is guarded.
+[[dependencies.${mod_id}]]
+modId="netherman"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
 # Another mod whose data/behaviour this one overrides: load AFTER it so this jar's data wins.
 # Mark mandatory=false for soft dependencies, and guard code with ModList.isLoaded.
 #[[dependencies.${mod_id}]]

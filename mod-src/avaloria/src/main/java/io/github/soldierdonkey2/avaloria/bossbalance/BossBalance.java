@@ -1,0 +1,26 @@
+package io.github.soldierdonkey2.avaloria.bossbalance;
+
+import io.github.soldierdonkey2.avaloria.bossbalance.data.BossTuningData;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.event.entity.EntityStruckByLightningEvent;
+import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
+
+/**
+ * Boss balance: boss_tuning data, removed boss immunities (with the mixins in {@code mixin/bossbalance/}),
+ * the self-hazard guard, the dev command {@code /bossbalance probe}. See docs/features/boss-balance.md.
+ */
+public final class BossBalance {
+    private BossBalance() {}
+
+    public static void register() {
+        IEventBus bus = MinecraftForge.EVENT_BUS;
+        bus.addListener(BossTuningData::onAddReloadListeners);
+        bus.addListener(EventPriority.HIGH, false, LivingAttackEvent.class, BossDefences::onLivingAttack);
+        bus.addListener(EventPriority.NORMAL, false, EntityStruckByLightningEvent.class, BossDefences::onStruckByLightning);
+        bus.addListener(BossProbe::onRegisterCommands);
+        bus.addListener(EventPriority.LOWEST, false, LivingHurtEvent.class, BossProbe::onLivingHurt);
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "entities": [
+    "luminous_beasts:piglin_executioner",
+    "luminous_beasts:basalt_executioner",
+    "luminous_nether:piglin_executioner",
+    "luminous_nether:basalt_executioner"
+  ]
+}
