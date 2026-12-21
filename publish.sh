@@ -10,7 +10,7 @@
 set -euo pipefail
 # In-house packs live where Paxi loads them until the packfinder migration (docs/todo/packfinder-migrate-from-paxi.md).
 DP=config/paxi/datapacks RP=config/paxi/resourcepacks
-# Not built until that migration: building packfinder copies its jar into mods/, where it would load next to Paxi.
+# packfinder is published from its upstream repo (soldierdonkey/packfinder); this copy is only built into mods/.
 SKIP_MODS=" _template packfinder "
 root="$(cd "$(dirname "$0")" && pwd)"
 cd "$root"

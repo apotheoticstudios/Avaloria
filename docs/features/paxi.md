@@ -29,9 +29,10 @@ Datapacks in Paxi load above the mod jars' own data, so `avaloria_compat` overri
 ## Changes
 
 - 2026-11-28: Documented when the repo moved to the modpack template layout. Paxi stays the pack loader for now; packfinder's source is in `mod-src/packfinder/` but its jar is not installed.
+- 2026-12-20: packfinder installed next to Paxi; see [packfinder](packfinder.md#changes).
 
 ## Gotchas
 
-- **Two copies of most third-party resource packs.** The CurseForge app installs and updates packs in `resourcepacks/` (listed in `mods.json`), but Paxi only loads the copies in `config/paxi/resourcepacks/`, and those are older versions (e.g. `FreshAnimations_v1.10.4.zip` in Paxi vs `FreshAnimations_v1.11.2_1.20.zip` in `resourcepacks/`). An update made in the app has no effect until the zip is also copied into `config/paxi/resourcepacks/`. The packfinder migration removes the duplication.
+- **Two copies of most third-party resource packs.** The CurseForge app installs and updates packs in `resourcepacks/` (listed in `mods.json`), but Paxi only loads the copies in `config/paxi/resourcepacks/`, and those are older versions (e.g. `FreshAnimations_v1.10.4.zip` in Paxi vs `FreshAnimations_v1.11.2_1.20.zip` in `resourcepacks/`). Since packfinder is installed, the `resourcepacks/` copy loads on top and wins; Paxi's copy still loads below it. The packfinder migration removes the duplication.
 - `[No Glow Version] More Armor Trim Materials` is in `config/paxi/resourcepacks/` both as a zip and as an unzipped folder, so it loads twice.
-- Don't install packfinder (`mods/packfinder-*.jar`) while Paxi is installed: both would force-load packs, and packfinder would also turn on the unused copies in `resourcepacks/`.
+- [packfinder](packfinder.md) is installed alongside Paxi. It loads the copies in `resourcepacks/` above Paxi's, so for packs in both folders the newer `resourcepacks/` copy wins and both load.

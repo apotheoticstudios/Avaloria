@@ -1687,6 +1687,10 @@
       "fileId": 7872374
     },
     {
+      "file": "packfinder-1.4.0.jar",
+      "source": "repo"
+    },
+    {
       "file": "particle_core-0.3.3+1.20.1+forge.jar",
       "source": "curseforge",
       "sha1": "1da5744853d17979033d5ee3cd4251b8340ea7be",

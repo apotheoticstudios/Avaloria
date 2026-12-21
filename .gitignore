@@ -50,6 +50,7 @@ libEffekseerNativeForJava.dylib
 mods/*.jar
 # Kept in git ("repo" entries in mods.json). Own mods:
 !mods/avaloria*.jar
+!mods/packfinder-*.jar
 # Third-party jars kept in git (add a row to THIRD_PARTY_NOTICES.md for each):
 !mods/Life Steal Enchant 1.0.0 - 1.20.1.jar
 

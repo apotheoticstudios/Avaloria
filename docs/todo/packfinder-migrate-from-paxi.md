@@ -33,4 +33,5 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 ## Notes
 
 - 2026-11-28: The repo moved to the modpack template layout with Paxi kept as the loader. packfinder's source came from the template, but its jar was left out of `mods/` and out of `publish.sh`, because it would load alongside Paxi and force on the unused zips in `resourcepacks/`.
+- 2026-12-20: packfinder 1.4.0 installed next to Paxi ahead of the rest of these steps: jar in `mods/`, `!mods/packfinder-*.jar` in `.gitignore`, `repo` entry in `mods.json`. It stays in `SKIP_MODS` in `publish.sh`, because upstream publishes it. Resource packs in both folders now load twice (see [packfinder](../features/packfinder.md#gotchas)).
 - 2026-11-28: Paxi loads the compat packs above mod data. packfinder puts its packs above all other selected packs too, so overrides should keep working, but check the KubeJS data (`kubejs/data/`) against `avaloria_compat` for shared paths.

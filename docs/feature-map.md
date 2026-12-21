@@ -14,7 +14,7 @@ Paths are repo-relative. `DP/` = `config/paxi/datapacks/`, `RP/` = `config/paxi/
 | --- | --- | --- | --- |
 | core | `mod-src/avaloria/` (Java, Gradle, own README/CHANGELOG). Shared code and run-pack's command listener (`remote/`). Other mods and datapacks build on it. | `mods/avaloria-1.0.0.jar` | none (loaded by Forge) |
 | mod-template | `mod-src/_template/` (placeholders + `new-mod.sh`; scaffolds a mod, `--dev` for a dev-only one). Not a mod itself, no jar. | none | none |
-| packfinder | `mod-src/packfinder/` (Java). Loads every pack in `resourcepacks/` and `datapacks/`. Not installed while Paxi is ([todo](todo/packfinder-migrate-from-paxi.md)). | none yet | none |
+| packfinder | `mod-src/packfinder/` (Java). Loads every pack in `resourcepacks/` and `datapacks/`. Installed next to Paxi until the [migration](todo/packfinder-migrate-from-paxi.md); jar `mods/packfinder-1.4.0.jar`. | none yet | none |
 | mod-publishing | `publish.sh` (builds and uploads every `mod-src/` mod and in-house pack with a `curseforge_project_id`), `python/publish/` (zips packs), `pack.properties`, `README.md` and `CHANGELOG.md` in each published `avaloria_*` pack (none yet). Not a mod, no jar. | none | `curseforge_project_id` in `mod-src/<mod>/gradle.properties` and `<pack>/pack.properties` |
 
 ## Mechanics
