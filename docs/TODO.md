@@ -7,7 +7,6 @@ Progress = done steps / total steps in the todo file (rough).
 | Todo | Added | Progress | File |
 | --- | --- | --- | --- |
 | Item stats, second pass: tools, Curios, off-ladder boss armor and leftover weapons | 2026-12-21 | 0/6 | [todo/item-stats-tools-curios-boss-drops.md](todo/item-stats-tools-curios-boss-drops.md) |
-| Clarify how many minibosses each stage needs | 2026-11-28 | 6/7 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |
 | Title popups saying what to do after a boss dies | 2026-11-28 | 5/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
 | Cheaper potions, explained earlier | 2026-11-28 | 6/7 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 | JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 4/5 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |
