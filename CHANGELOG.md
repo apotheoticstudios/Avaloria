@@ -6,6 +6,8 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Features:
 
+- jei-compat: the Monster Expansion Foundry gets JEI's "+" button, which fills the 5x5 grid from your inventory (shift-click for a full stack), and the Foundry is listed as the workstation for its recipes.
+
 ### Fixes:
 
 - boss-progression: `/checkbiometags id <biome>` accepts IDs like `minecraft:swamp` and lists their tags; it used to fail or report no tags.

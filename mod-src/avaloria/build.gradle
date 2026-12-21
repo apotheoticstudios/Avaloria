@@ -44,6 +44,15 @@ repositories {
         url = 'https://api.modrinth.com/maven'
         content { includeGroup 'maven.modrinth' }
     }
+    maven {
+        name = 'BlameJared (JEI)'
+        url = 'https://maven.blamejared.com'
+        content { includeGroup 'mezz.jei' }
+    }
+    // Jars from the instance's mods/ folder that no maven has, as blank:<name>:<version>
+    flatDir {
+        dirs '../../mods'
+    }
 }
 
 dependencies {
@@ -53,6 +62,13 @@ dependencies {
     // `content { includeGroup }` repository above. Optional mods: compileOnly, and touch them only behind
     // ModList.isLoaded. Jars in the instance's mods/ folder can be used with
     // compileOnly fileTree(dir: '../../mods', include: 'SomeMod-*.jar') when no maven has them.
+
+    // JEI: compat/jei/ plugin. Present at runtime in the instance, so compile against the API only.
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}")
+    compileOnly fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}")
+    // Monster Expansion: mods/monsterexpansion-1.20.1-v0.7.6.jar (SRG-named, hence fg.deobf). Optional:
+    // touch it only from classes loaded behind ModList.isLoaded("monsterexpansion").
+    compileOnly fg.deobf("blank:monsterexpansion-${minecraft_version}:${monsterexpansion_version}")
 }
 
 tasks.named('processResources', ProcessResources).configure {

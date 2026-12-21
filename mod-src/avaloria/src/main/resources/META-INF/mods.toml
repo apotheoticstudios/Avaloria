@@ -25,6 +25,21 @@ versionRange="${minecraft_version_range}"
 ordering="NONE"
 side="BOTH"
 
+# Optional: the JEI plugin (compat/jei/) and its Foundry module. Code touching them is guarded.
+[[dependencies.${mod_id}]]
+modId="jei"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="monsterexpansion"
+mandatory=false
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
 # Another mod whose data/behaviour this one overrides: load AFTER it so this jar's data wins.
 # Mark mandatory=false for soft dependencies, and guard code with ModList.isLoaded.
 #[[dependencies.${mod_id}]]
