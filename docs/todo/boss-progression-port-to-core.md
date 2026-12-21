@@ -4,7 +4,7 @@ Move `boss_filter.js` and `beast_summoning.js` into the core mod and delete both
 
 - **Feature:** `boss-progression` (new; create `docs/features/boss-progression.md`)
 - **Added:** 2026-11-29
-- **Progress:** 0/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 1/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -18,10 +18,22 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Datapack layout | Under `datapacks/avaloria_core/data/avaloria/`: one file per entry in `ambushes/` and `beast_summons/`, plus `boss_restrictions.json` for banned, ritual-only and variant bosses, and `ambush_settings.json` for the check cooldown, warning time, Bad Omen length, boss bar range and newest-boss preference, re-read on `/reload`. |
 | Kill records | Stored as hidden advancements `avaloria:beat_<boss>` for every boss progression looks at, still granted only to the player the scripts credit today. One advancement per Luminous beast serves both its ambush prerequisite and its natural spawn unlock. [boss-credit-teammates](boss-credit-teammates.md) later changes who receives them. |
 | Old records | On join, the port turns the old KubeJS records into those advancements. Ignathos is skipped, as decided in [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md). |
+| Record IDs | Inferred: ambush prerequisites and kill records are advancement IDs named `avaloria:beat_<entity path>`. Which entity an advancement records is set in the advancement itself, by a criterion `avaloria:boss_killed` with an `entity` field, not derived from the name, because `luminous_beasts:basalt_executioner`, `luminous_beasts:soul_furnace` and `luminous_nether:warped_mushlin_king` share paths with recorded beasts (research brief recommendation 1). |
+| Spawn bypass | Inferred: `SPAWN_EGG` and `COMMAND` spawns get the bypass, as in `boss_filter.js`; it now also covers rare Luminous variants (eggs and `/summon` always work). Normal variants keep the unlock check (recommendation 2). |
+| Loaded entities | Inferred: the spawn filter skips entities loaded from disk, for every type (recommendation 3). |
+| Executioner and furnace | Inferred: `luminous_beasts:basalt_executioner` and `luminous_beasts:soul_furnace` stay normal variants, as in `LUMINOUS_PAIRS` (recommendation 4). |
+| Ignivorus ritual | Inferred: hardcoded in the beast pit code, not datapack data (recommendation 5). |
+| Boss bars | Inferred: Forge-side `ServerBossEvent` bars instead of `/bossbar` custom bars; leftover `grid_bar_*`, `beast_bar_*` and `ambush_warn_*` custom bars are removed at server start (recommendation 6). |
+| Bugs | Inferred: bugs are ported unchanged and listed in the feature doc, except `/checkbiometags id`, which now takes a resource location and finds the tags (recommendation 7). |
+| Messages | Inferred: literal strings with the exact current text, no lang keys (recommendation 8). |
+| Migration marker | Inferred: a flag in the player's `PlayerPersisted` ForgeData, so a revoked advancement stays revoked (recommendation 9). |
+| Beast bar range | Inferred: the 60-block beast bar range stays a constant (recommendation 10). |
+| Debug command | Inferred: `/avaloria ambush <player> [now]` (permission 2) forces an ambush check for testing; `now` skips the countdown (recommendation 11). |
+| Ignathos migration | Inferred: Ignathos records are skipped by the migration, as decided (recommendation 12). |
 
 ## Steps
 
-- [ ] Record what both scripts do in the feature doc: spawn filter, banned and ritual-only bosses, Luminous unlock check, ambush selection, countdown and boss bars, Ink Membrane, beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
+- [x] Record what both scripts do in the feature doc: spawn filter, banned and ritual-only bosses, Luminous unlock check, ambush selection, countdown and boss bars, Ink Membrane, beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
 - [ ] Core mod: define the datapack JSON under `datapacks/avaloria_core/data/avaloria/`: `ambushes/`, `beast_summons/`, `boss_restrictions.json` and `ambush_settings.json`.
 - [ ] Core mod: port the spawn filter and custom boss spawning (today `global.spawnCustomBoss`). Block every natural spawn of rare Luminous variants, and always allow their spawn eggs and `/summon`.
 - [ ] Core mod: store ambush and beast kill records as hidden advancements, and port selection, countdown, boss bars and the Ink Membrane.

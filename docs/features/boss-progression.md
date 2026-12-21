@@ -1,0 +1,121 @@
+# boss-progression
+
+Controls how bosses enter the world: blocks their natural spawns, starts Bad Omen ambushes for the next boss in the progression, summons Luminous beasts from a beast pit, and runs the Ignivorus ritual. Being moved from KubeJS into the core mod ([todo](../todo/boss-progression-port-to-core.md)).
+
+## Files
+
+- `kubejs/server_scripts/boss_progression/boss_filter.js`: spawn filter, managed spawner (`global.spawnCustomBoss`), kill records, ambushes, ambush boss bars, Ink Membrane.
+- `kubejs/server_scripts/boss_progression/beast_summoning.js`: beast pit summons, the Ignivorus ritual, beast boss bars and kill records, `/checkbiometags`.
+
+## How it works
+
+Behaviour as of the two scripts, recorded before the port. Message strings are exact.
+
+### Boss lists
+
+- **Banned** (never spawn unless spawned by the managed spawner): `bbv:the_ender_dragonoverworld`, `theinkarena:natural_ink_titan`.
+- **Ritual-only:** `saintsdragons:ignivorus`.
+- **Ambush bosses** (the "grid"), with biome rule, prerequisite kills, stage and bar colour:
+
+| Boss | Biome | Requires | Stage | Colour |
+| --- | --- | --- | --- | --- |
+| `opposing_force:guzzler` | `#kubejs:wildlife_spawns/wetlands` | `theinkarena:ink_titan` | 1 | green |
+| `opposing_force:skyvern` | `#kubejs:wildlife_spawns/jungles_tropics` | `opposing_force:guzzler` | 2 | blue |
+| `saintsdragons:volitans` | `#kubejs:wildlife_spawns/volitans` | `opposing_force:skyvern` | 3 | blue |
+| `saintsdragons:raevyx` | `#kubejs:wildlife_spawns/flower_meadows` | `saintsdragons:volitans` | 4 | red |
+| `saintsdragons:varasuchus` | `#kubejs:wildlife_spawns/flower_meadows` | `saintsdragons:volitans` | 4 | purple |
+| `monsterexpansion:ignathos` | `#kubejs:wildlife_spawns/arid_wildlands` | `luminous_beasts:the_scarecrow`, `luminous_nether:basalt_executioner` | 5 | red |
+| `monsterexpansion:rakoth` | `#kubejs:wildlife_spawns/arid_wildlands` | `foolish:astralis` | 6 | yellow |
+| `monsterexpansion:skrythe` | `#kubejs:wildlife_spawns/mountain_peaks` | `foolish:astralis` | 6 | white |
+| `monsterexpansion:leivekilth` | `#kubejs:wildlife_spawns/cold_waters` | `foolish:end_knight` | 7 | blue |
+
+- **Luminous pairs** (normal → rare): `tree_ent` → `cherry_tree_ent`, `hermit_king` → `golden_hermit_king`, `mummy` → `red_mummy`, `sea_viper` → `coral_sea_viper`, `yeti` → `arid_yeti`, `vile_gator` → `frigid_gator`, `bone_stalker` → `bogged_bone_stalker`, `horseless_headsman` → `the_scarecrow`, `witch_doctor` → `woodland_witch_doctor`, `phoenix` → `wind_phoenix`, `crimson_mushlin_king` → `warped_mushlin_king`, `luminous_moth` → `albino_moth` (all `luminous_beasts:`); `luminous_beasts:piglin_executioner`, `luminous_beasts:basalt_executioner`, `luminous_nether:piglin_executioner` → `luminous_nether:basalt_executioner`; `luminous_beasts:the_furnace`, `luminous_beasts:soul_furnace`, `luminous_nether:the_furnace` → `luminous_nether:soul_furnace`.
+
+### Spawn filter
+
+1. On Forge `MobSpawnEvent.FinalizeSpawn` (KubeJS `checkSpawn`), only for ambush and ritual-only bosses: a `SPAWN_EGG` or `COMMAND` spawn gets ForgeData `allow_boss_spawn=true`; any other spawn type is cancelled.
+2. On `EntityJoinLevelEvent` (KubeJS `spawned`, which also sees entities loaded from disk): entities with `allow_boss_spawn` pass. Banned, ritual-only and ambush bosses are cancelled. A Luminous type (either side of a pair) is cancelled unless a player within ±128 x, ±64 y, ±128 z has killed its rare variant (`beasts_killed[uuid][rare]`, where `rare` is the pair's rare side, or the type itself).
+3. Luminous types never get the egg/command bypass, so their spawn eggs are blocked until unlocked.
+
+### Managed spawner
+
+`global.spawnCustomBoss(level, id, x, y, z)`: creates the entity, positions it, sets `allow_boss_spawn`, calls `Mob.finalizeSpawn(level, difficulty, EVENT, null, null)` directly (no Forge event; Skyvern builds its body parts there), then `addFreshEntity`. Returns the entity, or null on any failure.
+
+### Kill records
+
+Stored in the server's KubeJS persistent data (`<world>/kubejs_persistent_data.nbt`, gzip NBT):
+
+- `grid_prereq_killed_<player uuid>_<entity id>`: set when a player (`source.getEntity()`) kills any entity.
+- `beasts_killed.<player uuid>.<entity id>`: kill count for beast pit summons (`IsBeastSummon`), keyed by `BeastMobId`. Credited to the killing player, or to the summoner (`SummonerUUID`, if online) when the killer isn't a player.
+
+### Ambushes
+
+1. Every 2400 server ticks, each player who is alive, not a spectator and has `minecraft:bad_omen` is checked.
+2. A boss qualifies when the player has every prerequisite kill and the biome at the player matches (exact ID, or a tag when the rule starts with `#`).
+3. Candidates are the qualifying bosses the player hasn't killed, or all qualifying bosses when there are none. The highest stage among them is chosen; with chance 0.10 the lower stages are chosen instead (if any). Then one boss is picked at random.
+4. Placement: the player's block centre at the player's Y. Skyvern: `y = min(maxBuildHeight - 8, max(canopy + 12, playerY + 24))`, canopy from the `MOTION_BLOCKING` heightmap. If `y < canopy + 4` (only when the ceiling cuts it off), yellow chat `Skyvern needs room above the canopy. Move to a lower clearing and try again.` and Bad Omen is kept.
+5. Countdown: a boss bar `INCOMING: <PATH IN CAPS, _ as spaces>` in the boss's colour, full at 5, shown to that player only, and red chat `Something ancient stirs in the area... Spawning in 5 seconds!`. Every 20 ticks it aborts silently (bar removed) if the player is offline, dead, a spectator, lost Bad Omen, changed dimension, or is more than 64 blocks away horizontally from the target. Otherwise the bar counts down with yellow chat `Spawning in N...`.
+6. At 0 the boss is spawned by the managed spawner. On success: Bad Omen removed, visual-only lightning, `entity.wither.spawn` (hostile, volume 1, pitch 1) to players within 64, ForgeData `IsGridAmbushBoss`, `GridBossBarId` (`grid_bar_<uuid with _>`), `GridBossBarColor`, `GridBossBarName`, and a health bar (boss colour, progress style). On failure: yellow `The ambush failed to start. Bad Omen is still active.`
+7. Bar upkeep: every 10 level ticks, each tagged boss's bar shows its health and is shown to players within 64 blocks (3D). The bar is removed when the boss dies or is removed. Bars are vanilla `/bossbar` custom bars, saved in `level.dat`.
+
+### Ink Membrane
+
+Right-clicking `theinkarena:ink_membrane`: with Bad Omen already active, yellow `Bad Omen is already active. Save this membrane for the next ambush.` Otherwise Bad Omen for 7200 ticks (amplifier 0, visible), one membrane used up (not in creative), `entity.evoker.prepare_wololo` (volume 1, pitch 0.6, played through `Player.playSound`, so other players hear it), dark red `The membrane dissolves... A terrible curse settles over you.` The click always succeeds.
+
+### Beast pit
+
+Right-clicking `luminous_beasts:beast_pit` with the main hand. All messages go to the action bar.
+
+1. **Ignivorus ritual:** in `bbv:endnew`, holding `minecraft:dragon_egg`, with bedrock 1 and 2 blocks below the pit. Ignivorus spawns 20 blocks above the pit (block centre) through the cinematic below. Failure: `§cIgnivorus could not be summoned. Your ritual items were not consumed.§r`. Success: one dragon egg cleared (not in creative), pit set to air, `§6The skies tear open... Ignivorus descends!§r`. Without the pillar it falls through to the normal summons.
+2. **Summons:** the first entry whose bait (main hand), optional catalyst (off hand) and biome at the pit match. The biome check accepts an exact ID or a tag with that name, with or without `#`.
+   - Known bait, no match: `This bait cannot summon a beast here. Check the required biome and offhand catalyst.` Other items: not handled.
+   - No position found: `No suitable space nearby to summon the beast!`
+   - Spawn failure: `§cThe beast could not enter this world. Your bait and pit were not consumed.§r`
+   - Success: one bait and one catalyst cleared from anywhere in the inventory (not in creative), pit set to air, `§6Something ancient stirs... prepare yourself!§r`.
+3. **Position search:** 40 tries at `dx, dz = floor((r - 0.5) * 2 * radius)`, `dy = floor((r - 0.5) * radius)`. On land the block must be `minecraft:air`; in water `minecraft:water` (waterlogged blocks fail). Then every block in x, z ∈ [−padding, padding], y ∈ [0, padding] must be air (or water). Returns the block centre.
+4. **Cinematic:** managed spawner, ForgeData `IsBeastSummon`, `BeastMobId`, `SummonerUUID`, `allow_boss_spawn`, full health; effects (no particles) instant health 1 tick amp 255, glowing 10 s, regeneration, resistance and weakness 5 s amp 255; `weather thunder`; real lightning at ticks 0, 20, 40, 60, 80, 95 within ±2 blocks; at tick 95, if alive, a red progress bar named after the entity path, shown to players within 60 blocks and updated every 10 ticks, removed on death.
+
+The 14 summons (entity ← bait [+ catalyst] in biome, radius, padding):
+
+| Entity | Bait | Catalyst | Biome | Radius | Water | Padding |
+| --- | --- | --- | --- | --- | --- | --- |
+| `luminous_nether:soul_furnace` | `cooked_beef` | `quartz` | `minecraft:soul_sand_valley` | 8 | no | 1 |
+| `luminous_beasts:the_scarecrow` | `rotten_flesh` | `quartz` | `kubejs:wildlife_spawns/temperate_forests` (tag) | 10 | no | 1 |
+| `luminous_beasts:woodland_witch_doctor` | `chicken` | | `#kubejs:wildlife_spawns/temperate_forests` | 10 | no | 1 |
+| `luminous_beasts:red_mummy` | `mutton` | | `#kubejs:wildlife_spawns/arid_wildlands` | 8 | no | 1 |
+| `luminous_beasts:cherry_tree_ent` | `apple` | | `minecraft:cherry_grove` | 12 | no | 2 |
+| `luminous_beasts:golden_hermit_king` | `rabbit` | | `#kubejs:wildlife_spawns/coasts` | 6 | no | 1 |
+| `luminous_beasts:coral_sea_viper` | `tropical_fish` | | `#kubejs:wildlife_spawns/oceans` | 15 | yes | 2 |
+| `luminous_beasts:arid_yeti` | `porkchop` | | `#kubejs:wildlife_spawns/arid_wildlands` | 12 | no | 2 |
+| `luminous_beasts:frigid_gator` | `cod` | | `#kubejs:wildlife_spawns/oceans` | 10 | yes | 1 |
+| `luminous_beasts:wind_phoenix` | `feather` | | `#kubejs:wildlife_spawns/taiga_dark` | 16 | no | 3 |
+| `luminous_beasts:bogged_bone_stalker` | `bone` | | `#kubejs:wildlife_spawns/wetlands` | 8 | no | 1 |
+| `luminous_nether:basalt_executioner` | `magma_cream` | `quartz` | `minecraft:basalt_deltas` | 8 | no | 2 |
+| `luminous_beasts:warped_mushlin_king` | `warped_fungus` | `quartz` | `minecraft:warped_forest` | 10 | no | 2 |
+| `luminous_beasts:albino_moth` | `spider_eye` | | `#kubejs:wildlife_spawns/taiga_dark` | 12 | no | 1 |
+
+Items are `minecraft:`.
+
+### `/checkbiometags`
+
+Permission 2, players only. `current` lists the tags of the biome at the player; `id <biome>` those of a named biome. Chat: `§b--- Tags for Biome: [<id>] ---§r`, then `§e#<tag>§r` per tag, or `§7No tags found on this biome.§r`; unknown ID: `§cCould not find biome registry for ID: <id>§r`.
+
+## Config / tunables
+
+In the scripts: `AMBUSH_CHECK_COOLDOWN` 2400 ticks, `WARNING_COUNTDOWN_TIME` 5 s, `BOSSBAR_DESPAWN_DISTANCE` 64, `AMBUSH_OMEN_DURATION` 7200 ticks, `LATEST_UNLOCKED_BOSS_CHANCE` 0.90.
+
+## Changes
+
+- 2026-12-20: Recorded what `boss_filter.js` and `beast_summoning.js` do, before porting them to the core mod. Read from code; not run.
+
+## Gotchas
+
+Bugs found while reading (ported unchanged, to be fixed separately):
+
+- `/summon <boss> ~ ~ ~ {nbt}` skips `FinalizeSpawn`, so it gets no bypass and an ambush boss summoned with NBT is blocked.
+- Luminous spawn eggs are blocked until the rare variant is unlocked.
+- The beast pit's "block below must be solid" check reads properties KubeJS's block wrapper doesn't have, so it never rejects anything: land summons can pick a spot in mid-air.
+- The playsound at cinematic tick 95 uses the invalid source `host`, so it never plays.
+- `/checkbiometags id` takes a plain string (an unquoted `:` fails to parse) and looks up a `Biome`, not a holder, so it always reports no tags.
+- The Ink Membrane's sound goes through `Player.playSound`, which skips the player who used it.
+- `luminous_beasts:basalt_executioner` and `luminous_beasts:soul_furnace` exist as separate entities from their `luminous_nether:` namesakes. The pairs treat them as normal variants.
