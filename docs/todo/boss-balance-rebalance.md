@@ -31,6 +31,10 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Taming stun | The wild-dragon taming-stun health threshold scales by the same ratio as the dragon's retuned health. |
 | Boss heals | Kept: Mummy lifesteal and Thunderbird lightning healing (visible, with counterplay). |
 | Reload | `/reload` also updates bosses that already exist, keeping their health percentage. |
+| Own lava and fire | Both Azazel forms and Ignivorus stay immune to lava and hot-floor damage (their own earthquake lava and fire); fire a player causes still burns them. |
+| Ignivorus ultimate | Its own listed value, draft 40, like the Monster Expansion ×10 attacks. |
+| Volitans and Raevyx scaling | Scale from the strongest ordinary melee attack; burrow and dive impact get their own listed values. |
+| Test probe | A dev-only `/bossbalance probe` command in the core mod that prints a boss's applied stats and logs matched attack rules. |
 
 ## Stat targets
 
@@ -120,3 +124,4 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - 2026-11-29: Blot stats changed from stage 3 to between stages 1 and 2, because it is now required before the Guzzler.
 - 2026-11-29: The Ink Titan became a miniboss (60 health, 2 armor, hit 6) and the Blot took the stage 1 values (100 health, 2 armor, hit 8).
 - 2026-12-20: Monster Expansion effects: chose harmful effects from any source over only player-sourced harmful effects (needs an `addEffect` hook, unclear cloud sources) and allowing every effect (buffs could help the boss).
+- 2026-12-20: Answers to the implementation planner's questions; the plan itself is in the orchestrator scratchpad (`plans/boss-balance-rebalance.md`), including a self-damage guard (a boss ignores its own damage, sourceless explosions and non-player lightning).
