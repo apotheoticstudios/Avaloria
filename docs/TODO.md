@@ -10,7 +10,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Move armor scrapping to the core mod and make it net-negative | 2026-11-28 | 7/10 | [todo/scrapping-rebalance.md](todo/scrapping-rebalance.md) |
 | Remove gotcha boss immunities and damage caps; normalize boss health and damage | 2026-11-28 | 0/9 | [todo/boss-balance-rebalance.md](todo/boss-balance-rebalance.md) |
 | Rebalance item stats with The Config of Alexandria | 2026-11-28 | 0/8 | [todo/item-stats-alexandria.md](todo/item-stats-alexandria.md) |
-| Group the Ink Arena quests, including the Blot | 2026-11-28 | 0/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
+| Group the Ink Arena quests, including the Blot | 2026-11-28 | 2/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
 | Add The True Azazel to the questline | 2026-11-28 | 0/6 | [todo/ftb-quests-azazel-true-form.md](todo/ftb-quests-azazel-true-form.md) |
 | Keep Foolish boss structures out of the overworld; remove empty dragon nests | 2026-11-28 | 0/7 | [todo/structure-limits-boss-structures.md](todo/structure-limits-boss-structures.md) |
 | Clarify how many minibosses each stage needs | 2026-11-28 | 0/6 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |

@@ -273,6 +273,7 @@
 		}
 		{
 			dependencies: ["77F083BF1DB92B93"]
+			description: ["Break the Soul Heart inside to start the &l&0Ink Horde&r: waves of ink creatures and Ink Titans, ending with the Blot."]
 			entity_vis_size: 1.0f
 			icon: "theinkarena:ink_titan_skull"
 			id: "689400837A10EB1D"

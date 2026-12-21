@@ -2,7 +2,7 @@
   "boss": "opposing_force:guzzler",
   "biome": "#kubejs:wildlife_spawns/wetlands",
   "requires": [
-    "avaloria:beat_ink_titan"
+    "theinkarena:blot_defeated"
   ],
   "stage": 1,
   "color": "green"

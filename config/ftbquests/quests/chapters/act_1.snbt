@@ -21,7 +21,7 @@
 			image: ""
 			rotation: 0.0d
 			width: 1.0d
-			x: 0.5d
+			x: -2.0d
 			y: -2.5d
 		}
 		{
@@ -37,13 +37,13 @@
 	quest_links: [{
 		id: "49387BF2ADC9FE26"
 		linked_quest: "689400837A10EB1D"
-		x: -1.0d
+		x: -3.5d
 		y: 0.5d
 	}]
 	quests: [
 		{
 			dependencies: ["689400837A10EB1D"]
-			description: ["Only found as part of the INK HORDE!"]
+			description: ["Only found during the &l&0Ink Horde&r. Keep fighting: the Blot comes last."]
 			entity_vis_size: 1.0f
 			id: "47E8009EB42D5D94"
 			tasks: [{
@@ -63,7 +63,29 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.5d
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["47E8009EB42D5D94"]
+			description: [
+				"The final boss of the &l&0Ink Horde&r. Clear the &0stain&r upon this world."
+				""
+				"Everyone who damages it gets credit."
+			]
+			entity_vis_size: 1.0f
+			id: "629A2B4DE686BF86"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Finish what you've started."
+			tasks: [{
+				advancement: "theinkarena:blot_defeated"
+				criterion: ""
+				id: "504EB9B65FD0D5E7"
+				title: "Defeat the Blot"
+				type: "advancement"
+			}]
+			x: 0.0d
 			y: 0.5d
 		}
 		{
@@ -99,7 +121,7 @@
 		{
 			dependencies: ["6F6891222288503F"]
 			description: [
-				"After defeating the Ink Titan, consume an Ink Membrane for Bad Omen. Valid biomes:"
+				"After defeating the Blot, consume an Ink Membrane for Bad Omen. Valid biomes:"
 				""
 				"Lush Caves, Mangrove Swamp, Swamp, River, Frozen River,"
 				"Cold River, Lukewarm River, Warm River, Lagoon, Miserable Mire,"
@@ -539,9 +561,9 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["47E8009EB42D5D94"]
+			dependencies: ["629A2B4DE686BF86"]
 			description: [
-				"Gives access to the &6AMBUSH&r system!"
+				"Beating the Blot gives access to the &6AMBUSH&r system!"
 				"Take an Ink Membrane to the beast's biome and use it away from your base."
 				"While &5Bad Omen&r is active, the game checks for ambushes every two minutes."
 				"Each successful ambush clears Bad Omen. Use another membrane when you're ready for the next fight."

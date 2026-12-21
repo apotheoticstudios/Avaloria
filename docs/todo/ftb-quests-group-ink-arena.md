@@ -4,7 +4,7 @@ Put all Ink Arena quests together. The arena is one fight (the Ink Horde, ending
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/5 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/5 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -12,7 +12,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 | Topic | Decision |
 | --- | --- |
-| Ambush unlock | The Blot: the `opposing_force:guzzler` entry in `GRID_BOSSES_CONFIG` (`kubejs/server_scripts/boss_progression/boss_filter.js`) requires `theinkarena:blot`, and the Ink Membrane quest `6F6891222288503F` depends on the Blot quest `629A2B4DE686BF86`. |
+| Ambush unlock | The Blot: the Guzzler ambush (`datapacks/avaloria_core/data/avaloria/ambushes/guzzler.json`) requires `theinkarena:blot_defeated`, and the Ink Membrane quest `6F6891222288503F` depends on the Blot quest `629A2B4DE686BF86`. |
 | Blot credit | Every player with the advancement `theinkarena:blot_defeated` (given to players who hurt the Blot) counts as having beaten it for the ambush prerequisite, instead of only the killer. |
 | Failed attempts | Test dying, leaving and restarting during the Ink Horde. Add a core mod reset only if the arena can end up unfinishable. |
 | Act III unlock | `31301B881C4337EB`, `532D91FBFE0D64E6` and `16CD578BDF31BC4B` depend on the Ignathos quest `6B278F815CFC604B` instead of the Blot quest. |
@@ -25,8 +25,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 ## Steps
 
-- [ ] Quest book: move quest `629A2B4DE686BF86` (Blot) after the Ink Titan quest and make it depend on `47E8009EB42D5D94`; make the Ink Membrane quest depend on the Blot and the three Act III quests on Ignathos; reword the four Ink Arena quests (the Blot text says "Return to the ink arena") and the Guzzler quest, which says ambushes start after the Ink Titan.
-- [ ] In `boss_filter.js`, change the `opposing_force:guzzler` ambush `prereq` to `theinkarena:blot` and credit every player with `theinkarena:blot_defeated`.
+- [x] Quest book: move quest `629A2B4DE686BF86` (Blot) after the Ink Titan quest and make it depend on `47E8009EB42D5D94`; make the Ink Membrane quest depend on the Blot and the three Act III quests on Ignathos; reword the four Ink Arena quests (the Blot text says "Return to the ink arena") and the Guzzler quest, which says ambushes start after the Ink Titan.
+- [x] In `datapacks/avaloria_core/data/avaloria/ambushes/guzzler.json` (was `boss_filter.js`, now ported to the core mod), set `requires` to `theinkarena:blot_defeated`, so every player with that advancement counts.
 - [ ] Core mod: cancel travel into `foolish:stellar_hollow` (`EntityTravelToDimensionEvent`) without the hidden advancement `avaloria:beat_ignathos`, showing a title and a chat copy that name Ignathos. Grant it to every player who damaged an Ignathos when it dies. Never block leaving. Delete `blot_thing.js`.
 - [ ] Test the chain in game, both on a fresh world and with the Blot already complete, and with two players. Test dying, leaving and restarting during the Ink Horde; if it can end up unfinishable, add a reset in the core mod. Test the Stellar Hollow lock through a portal lit by another player, and Ignathos credit with two players.
 - [ ] Update feature doc, feature map, docs index and CHANGELOG.md.
@@ -35,7 +35,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 - `config/ftbquests/quests/chapters/prologue.snbt`
 - `config/ftbquests/quests/chapters/act_1.snbt`, `act_2.snbt`, `act_iii.snbt`
-- `kubejs/server_scripts/boss_progression/blot_thing.js` (delete), `boss_filter.js`
+- `kubejs/server_scripts/boss_progression/blot_thing.js` (delete)
+- `datapacks/avaloria_core/data/avaloria/ambushes/guzzler.json`
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
 - `docs/features/ftb-quests.md`
 
@@ -53,3 +54,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-11-29: Lock method: chose blocking travel in the core mod over keeping the lighter lock (lit portals stay open) and doing both (two checks that could disagree).
 - 2026-11-29: Ignathos credit: chose everyone who damaged it, matching the Blot rule, over the team's quest completion (teammates get in without fighting) and only the killer (teammates stranded).
 - 2026-11-29: Difficulty changed: the Blot moved to the stage 1 values and the Ink Titan became a miniboss.
+- 2026-12-20: Inferred: Act I layout option A: the arena link moves to x -3.5, the Ink Titan and its image to x -2.0, the Blot to 0.0 (gear, size 2), the Ink Membrane stays at 2.0 (mirrors the existing row in `act_1.snbt`). The Act II Blot entity image (`entity_vis_size` 10) is removed rather than moved, since Act I has no room for it beside the Ink Titan image.
+- 2026-12-20: Inferred: the Blot quest's task `504EB9B65FD0D5E7` becomes an advancement task on `theinkarena:blot_defeated` (same task ID, title "Defeat the Blot"), so it completes for every credited player rather than the killer's team (mirrors the advancement task in `act_v.snbt`, quest `1E1E6B87BFCF546F`).
+- 2026-12-20: Inferred: quest wording from the research brief, in the chapters' style (`&` colour codes, short lines): arena "Break the Soul Heart inside to start the Ink Horde...", Ink Titan "Only found during the Ink Horde. Keep fighting: the Blot comes last.", Blot "The final boss of the Ink Horde... Everyone who damages it gets credit." (subtitle "Finish what you've started."), Membrane "Beating the Blot gives access to the AMBUSH system!", Guzzler "After defeating the Blot...", Ignathos and `16CD578BDF31BC4B` explain the per-player Stellar Hollow lock.
+- 2026-12-20: Inferred: the Guzzler ambush requires the advancement `theinkarena:blot_defeated` directly (`AmbushManager.check` uses `KillRecords.hasAdvancement`, which takes any advancement ID), not a new `avaloria:beat_blot`.
+- 2026-12-20: Steps 1 and 2 done. Headless test: pass, joined after 97 s, no FTB Quests errors, `Loaded 9 ambushes`, 764 ERROR lines.

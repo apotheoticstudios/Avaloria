@@ -29,7 +29,7 @@ Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both lo
 | scrapping | `mod-src/avaloria/.../scrapping/` and `.../compat/jei/ScrappingJei.java` (Java, in the core mod), `DP/avaloria_core/data/avaloria/recipes/scrapping.json`, `DP/avaloria_core/data/avaloria/tags/items/scrappable/`, `DP/avaloria_core/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json`, `python/scrapping/generate_scrappable_tags.py` | Armor + hammer → scrap bundle worth less than the armor cost (`avaloria:scrapping`, `avaloria:scrap_bundle`), JEI display; removes armorer villagers. |
 | jei-compat | `mod-src/avaloria/.../compat/jei/` (Java, in the core mod) | JEI plugin `avaloria:jei` with one module per feature; the Foundry module adds the "+" transfer button and catalyst to Monster Expansion's 5x5 Foundry. |
 | structure-biome-compat | `python/worldgen/generate_structure_biome_compat.py`, `kubejs/structure_biome_compat_manifest.json` | Generates biome tags and structure overrides in `kubejs/data/` so structures follow Biome Replacer's swaps. |
-| ftb-quests | `config/ftbquests/quests/`, `defaultconfigs/ftbquests/`, `defaultconfigs/ftblibrary/`, `defaultconfigs/ftbxmodcompat/` | Quest book. _todo_ doc. |
+| ftb-quests | `config/ftbquests/quests/`, `defaultconfigs/ftbquests/`, `defaultconfigs/ftblibrary/`, `defaultconfigs/ftbxmodcompat/` | Quest book. |
 
 ## Configs and tooling
 

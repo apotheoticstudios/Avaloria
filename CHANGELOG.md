@@ -15,6 +15,8 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- ftb-quests: the Blot quest moved from Act II to Act I, right after the Ink Titan: the Ink Arena is one fight, ending with the Blot. It completes for everyone who earns the Blot's advancement. The Ink Membrane quest now follows the Blot, and the Act III Stellar Hollow quests follow Ignathos instead.
+- boss-progression: Guzzler ambushes need the Blot beaten (`theinkarena:blot_defeated`) instead of the Ink Titan. Players who only beat the Ink Titan must beat the Blot first.
 - scrapping: scrapping armor now gives an Equipment Scrap bundle whose tooltip lists exactly what you get back: up to three quarters of each material the armor cost, less the more damaged it is. It opens by itself in your inventory. Each material returned costs the hammer one use (32 per hammer); a hammer that runs out still gives the full return, then breaks. The Meteordrive hammer shows "Scrap uses left". JEI lists each armor piece's scrapping recipe. Unopened old scrap boxes disappear.
 - scrapping: anvils can repair armor and tools with leather, planks, cobblestone, iron, gold, diamonds and netherite again.
 - boss-progression: rare Luminous beasts (Cherry Tree Ent, Arid Yeti, The Scarecrow and the other beast pit summons) no longer spawn naturally; the beast pit summons them. Their spawn eggs and `/summon` now always work. Boss spawn rules moved from KubeJS into the core mod.

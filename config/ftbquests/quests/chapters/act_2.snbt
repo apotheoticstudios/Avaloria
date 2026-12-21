@@ -15,24 +15,6 @@
 			y: 0.0d
 		}
 		{
-			entity_vis_enabled: true
-			entity_vis_entity: "theinkarena:blot"
-			entity_vis_idle_mode: "USE_GLOBAL"
-			entity_vis_offset_x: 0.0f
-			entity_vis_offset_y: 0.0f
-			entity_vis_rotation: 0.0f
-			entity_vis_silhouette: false
-			entity_vis_size: 10.0f
-			entity_vis_spin_mode: "USE_GLOBAL"
-			entity_vis_walk_mode: "USE_GLOBAL"
-			height: 1.0d
-			image: ""
-			rotation: 0.0d
-			width: 1.0d
-			x: 15.5d
-			y: 0.0d
-		}
-		{
 			height: 6.0d
 			image: "minecraft:item/brewing_stand"
 			rotation: 0.0d
@@ -334,6 +316,8 @@
 				""
 				"Eroded Badlands, Fantasy Savanna, Lush Oasis,"
 				"Highlands, Oasis, Sands of Time, Scarlet Fields, and Wasteland."
+				""
+				"Every player who damages it before it dies can enter the &5Stellar Hollow&r."
 			]
 			entity_vis_size: 1.0f
 			id: "6B278F815CFC604B"
@@ -409,37 +393,6 @@
 			]
 			x: 5.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["6B278F815CFC604B"]
-			description: [
-				"Return to the ink arena. Clear the &0stain&r upon this world."
-				""
-				"The final boss after clearing all waves of the &l&0Ink Horde&r"
-			]
-			entity_vis_size: 1.0f
-			id: "629A2B4DE686BF86"
-			shape: "gear"
-			size: 2.0d
-			subtitle: "You must finish what you've started."
-			tasks: [{
-				entity: "theinkarena:blot"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
-				id: "504EB9B65FD0D5E7"
-				type: "kill"
-				value: 1L
-			}]
-			x: 13.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["432874174B22DA10"]

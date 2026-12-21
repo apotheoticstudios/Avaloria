@@ -28,7 +28,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["629A2B4DE686BF86"]
+			dependencies: ["6B278F815CFC604B"]
 			entity_vis_size: 1.0f
 			id: "31301B881C4337EB"
 			rewards: [{
@@ -46,7 +46,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["629A2B4DE686BF86"]
+			dependencies: ["6B278F815CFC604B"]
 			description: ["Find the Stellar Lighter in the upstairs item frame. You can claim a spare here if the frame is missing."]
 			entity_vis_size: 1.0f
 			id: "532D91FBFE0D64E6"
@@ -103,11 +103,15 @@
 			dependencies: [
 				"31301B881C4337EB"
 				"532D91FBFE0D64E6"
-				"629A2B4DE686BF86"
+				"6B278F815CFC604B"
 			]
 			entity_vis_size: 1.0f
 			id: "16CD578BDF31BC4B"
-			description: ["Use a Stellar Lighter on the portal frame. You can also craft a replacement from Stardust and a Hollowstone Rod."]
+			description: [
+				"Use a Stellar Lighter on the portal frame. You can also craft a replacement from Stardust and a Hollowstone Rod."
+				""
+				"The &5Stellar Hollow&r only lets in players who have damaged an Ignathos before it died. This is checked for each player, even when your team has completed this quest."
+			]
 			subtitle: "Light the portal!"
 			tasks: [{
 				id: "1E3162DFB6AC67EB"
