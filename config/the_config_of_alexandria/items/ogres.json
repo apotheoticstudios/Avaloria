@@ -11,9 +11,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/leather"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" }
     ]
   },
   "ogres:ogre_armor_chestplate": {
@@ -22,9 +22,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/leather"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" }
     ]
   },
   "ogres:ogre_armor_helmet": {
@@ -33,9 +33,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/leather"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" }
     ]
   },
   "ogres:ogre_armor_leggings": {
@@ -44,9 +44,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/leather"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" }
     ]
   },
   "ogres:ogre_axe": {

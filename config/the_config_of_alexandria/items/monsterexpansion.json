@@ -168,22 +168,24 @@
     "tags": []
   },
   "monsterexpansion:ignathos_boots": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" },
       { "attribute": "monsterexpansion:defense", "amount": 3.0, "operation": "addition", "slot": "feet" }
     ]
   },
   "monsterexpansion:ignathos_chestplate": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" },
       { "attribute": "monsterexpansion:defense", "amount": 5.0, "operation": "addition", "slot": "chest" }
     ]
   },
@@ -194,12 +196,13 @@
     "tags": []
   },
   "monsterexpansion:ignathos_helmet": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" },
       { "attribute": "monsterexpansion:defense", "amount": 3.0, "operation": "addition", "slot": "head" }
     ]
   },
@@ -210,12 +213,13 @@
     "tags": []
   },
   "monsterexpansion:ignathos_leggings": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" },
       { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "legs" }
     ]
   },
@@ -385,42 +389,46 @@
     "tags": []
   },
   "monsterexpansion:leivekilth_boots": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" },
       { "attribute": "monsterexpansion:defense", "amount": 8.0, "operation": "addition", "slot": "feet" }
     ]
   },
   "monsterexpansion:leivekilth_chestplate": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" },
       { "attribute": "monsterexpansion:defense", "amount": 16.0, "operation": "addition", "slot": "chest" }
     ]
   },
   "monsterexpansion:leivekilth_helmet": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" },
       { "attribute": "monsterexpansion:defense", "amount": 9.0, "operation": "addition", "slot": "head" }
     ]
   },
   "monsterexpansion:leivekilth_leggings": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" },
       { "attribute": "monsterexpansion:defense", "amount": 12.0, "operation": "addition", "slot": "legs" }
     ]
   },
@@ -476,12 +484,13 @@
     ]
   },
   "monsterexpansion:rakoth_boots": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" },
       { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "feet" }
     ]
   },
@@ -492,22 +501,24 @@
     "tags": []
   },
   "monsterexpansion:rakoth_chestplate": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" },
       { "attribute": "monsterexpansion:defense", "amount": 13.0, "operation": "addition", "slot": "chest" }
     ]
   },
   "monsterexpansion:rakoth_helmet": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" },
       { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "head" }
     ]
   },
@@ -518,12 +529,13 @@
     "tags": []
   },
   "monsterexpansion:rakoth_leggings": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" },
       { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "legs" }
     ]
   },
@@ -546,12 +558,13 @@
     "tags": []
   },
   "monsterexpansion:rhyza_boots": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" },
       { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "feet" }
     ]
   },
@@ -562,12 +575,13 @@
     "tags": []
   },
   "monsterexpansion:rhyza_chestplate": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" },
       { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "chest" }
     ]
   },
@@ -590,22 +604,24 @@
     "tags": []
   },
   "monsterexpansion:rhyza_helmet": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" },
       { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "head" }
     ]
   },
   "monsterexpansion:rhyza_leggings": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" },
       { "attribute": "monsterexpansion:defense", "amount": 7.0, "operation": "addition", "slot": "legs" }
     ]
   },
@@ -656,22 +672,24 @@
     "tags": []
   },
   "monsterexpansion:skrythe_boots": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" },
       { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "feet" }
     ]
   },
   "monsterexpansion:skrythe_chestplate": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" },
       { "attribute": "monsterexpansion:defense", "amount": 13.0, "operation": "addition", "slot": "chest" }
     ]
   },
@@ -688,22 +706,24 @@
     "tags": []
   },
   "monsterexpansion:skrythe_helmet": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" },
       { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "head" }
     ]
   },
   "monsterexpansion:skrythe_leggings": {
+    "_note": "Monster Expansion armor: no vanilla armor; Defense is hardcoded per piece and the monsterexpansion:defense lines are tooltip-only on players (docs/features/item-stats.md). Only knockback resistance is set here.",
     "disabled": false,
     "display_name": "",
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" },
       { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "legs" }
     ]
   },

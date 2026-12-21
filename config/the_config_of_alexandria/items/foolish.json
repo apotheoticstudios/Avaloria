@@ -522,8 +522,8 @@
     "tags": ["minecraft:armor", "minecraft:foot_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" }
     ]
   },
   "foolish:blunt_armor_chestplate": {
@@ -532,9 +532,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "minecraft:chest_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 9.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" }
     ]
   },
   "foolish:blunt_armor_helmet": {
@@ -544,8 +544,8 @@
     "tags": ["minecraft:armor", "minecraft:head_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" }
     ]
   },
   "foolish:blunt_armor_leggings": {
@@ -554,9 +554,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "minecraft:leg_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" }
     ]
   },
   "foolish:blunt_metal": {
@@ -1066,7 +1066,7 @@
     "tags": ["avaloria:scrappable/iron"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
     ]
   },
   "foolish:coccinium_armor_chestplate": {
@@ -1075,8 +1075,8 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/iron"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
     ]
   },
   "foolish:coccinium_armor_helmet": {
@@ -1086,7 +1086,7 @@
     "tags": ["avaloria:scrappable/iron"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
     ]
   },
   "foolish:coccinium_armor_leggings": {
@@ -1095,8 +1095,8 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/iron"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
     ]
   },
   "foolish:coccinium_ore": {
@@ -2719,9 +2719,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" }
     ]
   },
   "foolish:keepsteel_chestplate": {
@@ -2731,8 +2731,8 @@
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" }
     ]
   },
   "foolish:keepsteel_greatsword": {
@@ -2751,9 +2751,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" }
     ]
   },
   "foolish:keepsteel_ingot": {
@@ -2768,9 +2768,9 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/netherite"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" }
     ]
   },
   "foolish:kiwi_spawn_egg": {
@@ -4555,8 +4555,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" }
     ]
   },
   "foolish:stellar_armor_chestplate": {
@@ -4565,8 +4566,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 12.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor", "amount": 9.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" }
     ]
   },
   "foolish:stellar_armor_helmet": {
@@ -4575,8 +4577,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" }
     ]
   },
   "foolish:stellar_armor_leggings": {
@@ -4585,8 +4588,9 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 10.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" }
     ]
   },
   "foolish:stellar_axe": {

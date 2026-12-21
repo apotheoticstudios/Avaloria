@@ -22,6 +22,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- item-stats: armor follows one ladder per tier (leather 7 → wood 8 → stone 10 → bone 13 → iron 15 → gold 17 → diamond 20 → netherite 20 → stellar 24 armor for a full set, plus toughness from gold up). Modded sets now match their tier: Bret Corsair, Ogre, Executor and Guard Captain armor drop to leather values, gold armor and the gold-tier sets (Centurion, Bret Clothes, Maskerade, Recon Knight) rise to 17 with 0.5 toughness per piece, Stellar drops from 33 to 24 armor and gains knockback resistance. No piece gives more than 15 % knockback resistance (Blunt, Ogre, Furnacemaster and Depth Scaphander sets were knockback-immune). Other bonuses (speed, stealth, experience) are unchanged. Uses the new mod The Config of Alexandria (`the_config_of_alexandria-1.2.12-1.20.1.jar`).
 - potions: the potion quest moved from Act II to an optional Act I branch after the Ink Titan: Raw Potions, Splash and Lingering, Stronger Potions and Fermentation, each showing how to craft that stage.
 - potions: holding a fermented potion in your offhand no longer gives its effect. Its stored duration still grows, up to double after 5 minutes, then stops; each potion keeps its own growth. Potions grown past double are cut back to double.
 - potions: Strong upgrades take a Gold Ingot and Mighty upgrades a Diamond (were a Diamond and Netherite Scrap); the Paralysis, Harming, Decay and Creeping Shadow recipes take a Diamond instead of Netherite Scrap.

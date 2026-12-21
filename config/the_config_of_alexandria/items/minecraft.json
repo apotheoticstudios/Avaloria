@@ -1115,7 +1115,7 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/boots", "bookshelf:boots", "forge:boots", "supplementaries:ignite_flint_blocks", "avaloria:scrappable/iron", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
       { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
     ]
   },
@@ -1125,7 +1125,7 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/chestplates", "bookshelf:chestplates", "forge:chestplates", "avaloria:scrappable/iron", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
       { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
     ]
   },
@@ -1145,7 +1145,7 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/leggings", "bookshelf:leggings", "forge:leggings", "avaloria:scrappable/iron", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
       { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
     ]
   },
@@ -2953,8 +2953,8 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/boots", "bookshelf:boots", "forge:boots", "minecraft:piglin_loved", "avaloria:scrappable/gold", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "feet" }
     ]
   },
   "minecraft:golden_carrot": {
@@ -2969,8 +2969,8 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/chestplates", "bookshelf:chestplates", "forge:chestplates", "minecraft:piglin_loved", "avaloria:scrappable/gold", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "chest" }
     ]
   },
   "minecraft:golden_helmet": {
@@ -2979,8 +2979,8 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/helmets", "bookshelf:helmets", "forge:helmets", "minecraft:piglin_loved", "avaloria:scrappable/gold", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "head" }
     ]
   },
   "minecraft:golden_hoe": {
@@ -3005,8 +3005,8 @@
     "apotheosis_tag": "",
     "tags": ["bookshelf:armor", "forge:armor", "forge:armors", "forge:armors/leggings", "bookshelf:leggings", "forge:leggings", "minecraft:piglin_loved", "avaloria:scrappable/gold", "minecraft:trimmable_armor"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "legs" }
     ]
   },
   "minecraft:golden_pickaxe": {

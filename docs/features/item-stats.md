@@ -9,6 +9,7 @@ Item attribute values (armor, toughness, knockback resistance, attack damage and
 - `config/the_config_of_alexandria/entities/`: one entry per mob type. Untouched (boss tuning is in [boss-balance](../todo/boss-balance-rebalance.md)).
 - `config/the_config_of_alexandria/settings/dev_team.json`: players who get Alexandria's chat notices (`soldierdonkey`).
 - `config/the_config_of_alexandria/.cache/`: what Alexandria generated (`generated_defaults.json`, `generated_mob_attributes.json`, `item_classification_defaults.json`). Shipped, see below.
+- `python/item-stats/apply_targets.py`: patches the `attributes` blocks in `items/*.json` from `targets.json` (text patch, keeps the generated style and every other line); `--only armor|weapons`, `--check`.
 - `python/item-stats/targets.json`: the stat targets: armor tier rows, KB cap, weapon tier rows, tier weapons and hand-placed weapons, `_note` texts.
 - `.gitignore`: ignores the mod-written `README.md`, `ATTRIBUTES.md` and `TAGS.md` in that folder; `backups/` is already ignored by the global `backups/` line.
 
@@ -20,6 +21,7 @@ Alexandria writes an entry for every registered item on the first world start, a
 - **`tags`.** Filled by `regenerate tags` with every item tag the item has. An untouched list follows datapack changes; an edited list replaces the item's memberships. We don't edit tags.
 - **`.cache/`** records what was generated; Alexandria compares against it to tell our edits from mod-default changes. Commit it together with the `items/` it belongs to.
 - **Applying.** Alexandria reads the files at server start and on `/alexandria reload`. Worn and held items update without re-equipping.
+- **Generator.** `python3 python/item-stats/apply_targets.py` (game closed, or run `/alexandria reload` after). Armor: every item in the `avaloria:scrappable/<tier>` tags gets its tier row by the slot of its existing lines; KB = max(tier value, min(current, 0.15)); toughness and KB lines are added where the target is above 0. Items without a `generic.armor` line (Monster Expansion) get only KB and a `_note`. Weapons: `tier_items` follow the tier rows (mace = sword + 1 at 1.0, spear = sword at 1.0), `placed` items get their own damage and speed; an unchanged speed keeps its stored amount. Only `armor`, `armor_toughness`, `knockback_resistance`, `attack_damage` and `attack_speed` amounts change. `--check` prints what would change and exits 1 if anything would.
 - **Commands** (permission 2, or a `dev_team.json` player): `/alexandria reload`, `/alexandria verify` (re-reads every default and counts matching, edited, outdated and unreadable entries), `/alexandria inspect [item]`, `/alexandria regenerate [tags]`, `/alexandria keep`. After a mod update: `/alexandria regenerate`, then `/alexandria reload` lists edited entries whose defaults changed.
 
 ## Stat targets
@@ -266,7 +268,13 @@ Alexandria can't change these. They are listed for the whole picture.
 
 - 2026-12-20: Created (todo `item-stats-alexandria`, steps 1–3). The mod was added to `mods.json` in `2482bef`. Generated files tracked as an unedited baseline (`/reload`, `/alexandria regenerate`: nothing to add; `/alexandria regenerate tags`: 5541 items). `/alexandria verify`: 5541 entries match the game's defaults, 0 edited.
 - 2026-12-20: Stat target table (step 4), as approved: [Stat targets](#stat-targets) and `python/item-stats/targets.json`. No stats applied yet.
+- 2026-12-20: Armor on the tier ladder (step 5): 141 of the 222 tiered pieces changed (`apply_targets.py --only armor`). `/alexandria reload`: 141 attribute overrides, no problems; `/alexandria verify`: 5400 match, 141 edited, nothing outdated or unreadable. `/attribute` on the player (full sets): leather 7, wood 8, stone 10 (KB 0.6), bone 13, iron 15, gold 17 / toughness 2, diamond 20 / 8, netherite 20 / 12 / KB 0.4, stellar 24 / 16 / KB 0.6, Bret Corsair 7, Blunt 20 / 12 / KB 0.6, Deepwoven 7, Highlands kilt (3 pieces) 5. `/damage <skeleton> 22 minecraft:mob_attack` from 20 HP: full stellar leaves 15.6, full netherite 11.73 (as the curve check says). Monster Expansion: players have no `monsterexpansion:defense` attribute (`/attribute` says so), and full Skrythe takes 2.13 of a 10 hit (only the hardcoded Defense 35 counts), confirming the inference below. A full Skrythe set gives KB 1.0: `SkrytheSetBonusEvents` adds its own modifier on top of the 0.1 per piece. Headless test: see the weapons entry.
 
 ## Gotchas
+
+- **Replace semantics.** A line missing from an edited list removes that attribute from the item. Edit the amounts through `targets.json` and the generator, or keep every line by hand.
+- **Saints Dragons toml.** For the items with a `_note` (katana, Dragonlord sword, Worldroot sword and axe) the attack damage and speed in `config/saintsdragons/server/tools_and_armor.toml` no longer apply; the multipliers and abilities there still do.
+- **Mob gear.** Mobs wearing vanilla gold armor (zombified piglins, zombies) get the GOLD values (17 armor, 2 toughness for a full set).
+- **Monster Expansion set bonuses** sit outside attributes: a full Skrythe set has KB 1.0 whatever its pieces say.
 
 - **`functionalarmortrim` errors at server start.** Alexandria compiles its data once at `ServerAboutToStartEvent`, before any level exists. Reading an armor item's default modifiers fires `ItemAttributeModifierEvent`, and Functional Armor Trim's `TrimEffects.attributes` reads `getWorld().isClientSide` on a null overworld, so each of ~259 armor items logs an `Exception caught during firing event: Cannot read field "f_46443_"` ERROR plus Alexandria's `Could not read the default attributes of <item>` WARN. Harmless: Alexandria clears its defaults cache and recompiles at `ServerStartedEvent`, when the overworld exists, and `/alexandria verify` then reports 0 unreadable. Trim effects only read the level when an item's modifiers are computed, which works once the world is loaded.

@@ -66,7 +66,7 @@
     "tags": ["avaloria:scrappable/gold"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "chest" }
     ]
   },
   "armoroftheages:centurion_armor_feet": {
@@ -75,8 +75,8 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/gold"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "feet" }
     ]
   },
   "armoroftheages:centurion_armor_head": {
@@ -85,8 +85,8 @@
     "apotheosis_tag": "",
     "tags": ["avaloria:scrappable/gold"],
     "attributes": [
-      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "head" }
     ]
   },
   "armoroftheages:centurion_armor_legs": {
@@ -96,7 +96,7 @@
     "tags": ["avaloria:scrappable/gold"],
     "attributes": [
       { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
-      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "legs" }
     ]
   },
   "armoroftheages:exalted_aurum_armor_chest": {
