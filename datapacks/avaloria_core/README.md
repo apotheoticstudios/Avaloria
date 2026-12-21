@@ -13,6 +13,12 @@ Under `data/avaloria/` ([docs](../../docs/features/boss-progression.md)):
 - `advancements/beat_<boss>.json`: hidden kill records, criterion `avaloria:boss_killed` with the `entity` it records.
 - `tags/items/starforge/<boss>.json` and `advancements/starforge/<boss>.json`: what the Starforge accepts per boss region, and a hidden advancement (`minecraft:inventory_changed`) for holding one; the Act III quests use them ([docs](../../docs/features/ftb-quests.md)).
 
+## Boss balance
+
+[docs](../../docs/features/boss-balance.md):
+
+- `data/avaloria/boss_tuning/<boss>.json`: one file per boss (normal and rare variants share one): `entities`, optional base `health`, `armor`, `armor_toughness`, `attack_damage`, `allow_full_resistance`, and `attacks` (per-attack damage rules: match on `entities`, `ability`, `direct`, `type`, `amount`, `no_entity`; result `damage` with optional `config_key` or `base`, or `scale`; optional `max`, `name`). `/reload` also updates bosses already in the world, keeping their health percentage. `/bossbalance probe on` logs hits and matched rules.
+
 ## Scrapping
 
 [docs](../../docs/features/scrapping.md):

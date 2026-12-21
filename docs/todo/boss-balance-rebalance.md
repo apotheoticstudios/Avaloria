@@ -4,7 +4,7 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 
 - **Feature:** `boss-balance` (new; create `docs/features/boss-balance.md`)
 - **Added:** 2026-11-28
-- **Progress:** 7/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 8/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -76,7 +76,7 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
   - Ignathos turned tempered keeps 450 health / 5.33 attack;
   - the Thunderbird still heals from its own lightning and isn't hurt by it; Astralis isn't hurt by its own explosion.
   - boss bars read the tuned max health.
-- [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
+- [x] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
 
 ## Files
 
