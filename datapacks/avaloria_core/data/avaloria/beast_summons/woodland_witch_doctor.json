@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:woodland_witch_doctor",
+  "bait": "minecraft:chicken",
+  "biome": "#kubejs:wildlife_spawns/temperate_forests",
+  "radius": 10,
+  "in_water": false,
+  "padding": 1
+}

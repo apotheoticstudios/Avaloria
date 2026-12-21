@@ -1,0 +1,10 @@
+{
+  "boss": "monsterexpansion:ignathos",
+  "biome": "#kubejs:wildlife_spawns/arid_wildlands",
+  "requires": [
+    "avaloria:beat_the_scarecrow",
+    "avaloria:beat_basalt_executioner"
+  ],
+  "stage": 5,
+  "color": "red"
+}

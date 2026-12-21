@@ -1,0 +1,10 @@
+{
+  "boss": "opposing_force:skyvern",
+  "biome": "#kubejs:wildlife_spawns/jungles_tropics",
+  "requires": [
+    "avaloria:beat_guzzler"
+  ],
+  "stage": 2,
+  "color": "blue",
+  "placement": "above_canopy"
+}

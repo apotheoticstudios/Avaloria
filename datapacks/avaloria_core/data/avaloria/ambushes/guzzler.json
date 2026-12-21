@@ -1,0 +1,9 @@
+{
+  "boss": "opposing_force:guzzler",
+  "biome": "#kubejs:wildlife_spawns/wetlands",
+  "requires": [
+    "avaloria:beat_ink_titan"
+  ],
+  "stage": 1,
+  "color": "green"
+}

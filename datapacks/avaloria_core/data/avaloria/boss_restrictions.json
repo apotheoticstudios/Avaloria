@@ -1,0 +1,103 @@
+{
+  "banned": [
+    "bbv:the_ender_dragonoverworld",
+    "theinkarena:natural_ink_titan"
+  ],
+  "ritual_only": [
+    "saintsdragons:ignivorus"
+  ],
+  "variants": [
+    {
+      "rare": "luminous_beasts:cherry_tree_ent",
+      "normal": [
+        "luminous_beasts:tree_ent"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:golden_hermit_king",
+      "normal": [
+        "luminous_beasts:hermit_king"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:red_mummy",
+      "normal": [
+        "luminous_beasts:mummy"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:coral_sea_viper",
+      "normal": [
+        "luminous_beasts:sea_viper"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:arid_yeti",
+      "normal": [
+        "luminous_beasts:yeti"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:frigid_gator",
+      "normal": [
+        "luminous_beasts:vile_gator"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:bogged_bone_stalker",
+      "normal": [
+        "luminous_beasts:bone_stalker"
+      ]
+    },
+    {
+      "rare": "luminous_nether:basalt_executioner",
+      "normal": [
+        "luminous_beasts:piglin_executioner",
+        "luminous_beasts:basalt_executioner",
+        "luminous_nether:piglin_executioner"
+      ]
+    },
+    {
+      "rare": "luminous_nether:soul_furnace",
+      "normal": [
+        "luminous_beasts:the_furnace",
+        "luminous_beasts:soul_furnace",
+        "luminous_nether:the_furnace"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:the_scarecrow",
+      "normal": [
+        "luminous_beasts:horseless_headsman"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:woodland_witch_doctor",
+      "normal": [
+        "luminous_beasts:witch_doctor"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:wind_phoenix",
+      "normal": [
+        "luminous_beasts:phoenix"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:warped_mushlin_king",
+      "normal": [
+        "luminous_beasts:crimson_mushlin_king"
+      ]
+    },
+    {
+      "rare": "luminous_beasts:albino_moth",
+      "normal": [
+        "luminous_beasts:luminous_moth"
+      ]
+    }
+  ],
+  "variant_unlock_range": {
+    "horizontal": 128,
+    "vertical": 64
+  }
+}

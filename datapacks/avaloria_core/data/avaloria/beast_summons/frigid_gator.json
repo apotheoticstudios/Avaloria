@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:frigid_gator",
+  "bait": "minecraft:cod",
+  "biome": "#kubejs:wildlife_spawns/oceans",
+  "radius": 10,
+  "in_water": true,
+  "padding": 1
+}

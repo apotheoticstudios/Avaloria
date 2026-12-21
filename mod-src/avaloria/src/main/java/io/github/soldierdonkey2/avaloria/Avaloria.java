@@ -1,16 +1,19 @@
 package io.github.soldierdonkey2.avaloria;
 
+import io.github.soldierdonkey2.avaloria.bossprogression.BossProgression;
 import io.github.soldierdonkey2.avaloria.remote.DevRcon;
 import com.mojang.logging.LogUtils;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 import org.slf4j.Logger;
 
 /**
  * Avaloria core: shared code the other Avaloria mods and the modpack datapacks build on, and
- * run-pack's single-player command listener. See docs/features/core.md.
+ * run-pack's single-player command listener. See docs/features/core.md; boss progression is in
+ * {@code bossprogression/} (docs/features/boss-progression.md).
  */
 @Mod(Avaloria.MOD_ID)
 public class Avaloria {
@@ -18,6 +21,7 @@ public class Avaloria {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public Avaloria() {
+        BossProgression.register(FMLJavaModLoadingContext.get().getModEventBus());
         if (FMLEnvironment.dist == Dist.CLIENT) {
             // run-pack's single-player command listener; off unless run-pack set AVALORIA_RCON.
             // Client only: DevRcon uses client classes, so it must never load on a dedicated server.

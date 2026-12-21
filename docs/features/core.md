@@ -7,13 +7,15 @@ The core mod (`avaloria`). Shared code that the other Avaloria mods build on goe
 - `mod-src/avaloria/`: the mod (Java, Gradle, own README/CHANGELOG). Scaffolded from [mod-template](mod-template.md).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/Avaloria.java`: `@Mod` entry point. On the client, registers `DevRcon`'s server start/stop listeners.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/remote/`: run-pack's command listener (`DevRcon`, `RconListener`). See [run-pack](run-pack.md#on-demand-commands).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/`: boss progression, see [boss-progression](boss-progression.md). Registered from the constructor (`BossProgression.register`).
+- `datapacks/avaloria_core/`: the core mod's datapack (data in `data/avaloria/`), with `pack.properties`, `README.md` and `CHANGELOG.md` for [mod-publishing](mod-publishing.md).
 - `mods/avaloria-1.0.0.jar`: built jar (tracked; `repo` in `mods.json`).
 
 ## How it works
 
-Forge loads the mod from `mods/`. The constructor logs `avaloria loaded`. On a client it also registers the dev command listener, which stays off unless run-pack set `AVALORIA_RCON` ([run-pack](run-pack.md)).
+Forge loads the mod from `mods/`. The constructor registers [boss-progression](boss-progression.md) and logs `avaloria loaded`. On a client it also registers the dev command listener, which stays off unless run-pack set `AVALORIA_RCON` ([run-pack](run-pack.md)).
 
-The template's starter datapack `datapacks/avaloria_core` doesn't exist yet; the first todo that needs core mod data creates it next to `datapacks/avaloria_compat` ([compat](compat.md)). New IDs go in the `avaloria` namespace (`data/avaloria/...`). Overrides of another mod's files use that mod's namespace and path ([data-map](../data-map.md)).
+The core mod's data lives in `datapacks/avaloria_core/`, next to `datapacks/avaloria_compat` ([compat](compat.md)). New IDs go in the `avaloria` namespace (`data/avaloria/...`). Overrides of another mod's files use that mod's namespace and path ([data-map](../data-map.md)).
 
 When the core mod grows, list each package here and give each separate behaviour its own feature doc.
 
@@ -28,4 +30,4 @@ None yet.
 ## Gotchas
 
 - The command listener uses client-only classes. Keep its registration inside the `Dist.CLIENT` check, or a dedicated server crashes on load.
-- Build with JDK 17 or 21 (`cd mod-src/avaloria && ./gradlew build`). The build copies the jar into `mods/`.
+- Build with JDK 17 or 21 (Gradle 8.8 fails on JDK 22+ with `Unsupported class file major version`; set `JAVA_HOME` to `~/.gradle/jdks/eclipse_adoptium-17-aarch64-os_x/jdk-17.0.20+8/Contents/Home` if the default JDK is newer) (`cd mod-src/avaloria && ./gradlew build`). The build copies the jar into `mods/`.

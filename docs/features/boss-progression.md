@@ -4,12 +4,41 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 
 ## Files
 
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossProgression.java`: registers the listeners below (called from the core mod's constructor).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/`: datapack records and loaders (`BossData`, `Ambush`, `BeastSummon`, `BossRestrictions`, `AmbushSettings`, `BiomeRule`).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossKilledTrigger.java`: advancement criterion `avaloria:boss_killed`.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: kill credit and record lookups.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KubeJsRecordMigration.java`: imports the old KubeJS kill records.
+- `datapacks/avaloria_core/data/avaloria/ambushes/*.json`, `beast_summons/*.json`, `boss_restrictions.json`, `ambush_settings.json`: the lists and numbers below.
+- `datapacks/avaloria_core/data/avaloria/advancements/beat_*.json`: hidden kill record advancements.
+- `datapacks/avaloria_core/pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`: the pack.
 - `kubejs/server_scripts/boss_progression/boss_filter.js`: spawn filter, managed spawner (`global.spawnCustomBoss`), kill records, ambushes, ambush boss bars, Ink Membrane.
 - `kubejs/server_scripts/boss_progression/beast_summoning.js`: beast pit summons, the Ignivorus ritual, beast boss bars and kill records, `/checkbiometags`.
 
 ## How it works
 
-Behaviour as of the two scripts, recorded before the port. Message strings are exact.
+The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records and the migration (core mod). Everything else still runs in the scripts.
+
+### Data (core mod)
+
+`BossData` registers four reload listeners (`AddReloadListenerEvent`), so `/reload` re-reads everything:
+
+- `data/<ns>/ambushes/<name>.json`, one ambush boss each: `boss`, `biome`, `requires` (advancement IDs), `stage`, `color` (a boss bar colour), `placement` (`ground` default, or `above_canopy` for Skyvern).
+- `data/<ns>/beast_summons/<name>.json`, one beast pit summon each: `entity`, `bait`, optional `catalyst`, `biome`, `radius`, `in_water`, `padding`.
+- `data/avaloria/boss_restrictions.json`: `banned`, `ritual_only`, `variants` (`{"rare": ..., "normal": [...]}`, the Luminous pairs) and `variant_unlock_range` (`horizontal` 128, `vertical` 64).
+- `data/avaloria/ambush_settings.json`: see Config.
+
+Biome rules are an ID or, with `#`, a tag (`BiomeRule`). Entries that fail to parse are skipped with a warning naming the file; a missing single file falls back to defaults. The ambush boss list is the set of `boss` fields.
+
+### Kill records (core mod)
+
+Hidden advancements `avaloria:beat_<entity path>` (no `display`, so no toast and not in the advancement screen), one per boss that progression looks at: every ambush boss and prerequisite (`ink_titan`, `astralis`, `end_knight`, ...) and every rare Luminous variant, 26 in all. Each has one criterion `killed` of type `avaloria:boss_killed` with an `entity` field; that field, not the file name, says which entity it records, because some paths repeat across mods (`luminous_beasts:basalt_executioner` vs `luminous_nether:basalt_executioner`).
+
+`KillRecords` handles `LivingDeathEvent`: the credited player is the killer (`DamageSource.getEntity()` is a player), or for a beast pit summon (`IsBeastSummon`) killed by anything else, its online summoner (`SummonerUUID`). The trigger then completes every kill record advancement for that entity type. One advancement per rare beast serves both its ambush prerequisite and its natural spawn unlock. Lookups: `hasKilled(player, entity)` (any record for that type) and `hasAdvancement(player, id)`. Records can be fixed with `/advancement grant|revoke <player> only avaloria:beat_<boss>`.
+
+### Old KubeJS records (core mod)
+
+`KubeJsRecordMigration` reads `<world>/kubejs_persistent_data.nbt` at server start. When a player logs in without the `PlayerPersisted` ForgeData flag `avaloria_kubejs_records_migrated`, each `grid_prereq_killed_<uuid>_<entity>` and `beasts_killed.<uuid>.<entity>` of theirs fires the kill record trigger (Ignathos skipped, see [ftb-quests-group-ink-arena](../todo/ftb-quests-group-ink-arena.md)), then the flag is set, so a revoked advancement stays revoked. Records of entities without an advancement are ignored.
 
 ### Boss lists
 
@@ -102,10 +131,20 @@ Permission 2, players only. `current` lists the tags of the biome at the player;
 
 ## Config / tunables
 
-In the scripts: `AMBUSH_CHECK_COOLDOWN` 2400 ticks, `WARNING_COUNTDOWN_TIME` 5 s, `BOSSBAR_DESPAWN_DISTANCE` 64, `AMBUSH_OMEN_DURATION` 7200 ticks, `LATEST_UNLOCKED_BOSS_CHANCE` 0.90.
+| Key | File | Default | Effect |
+| --- | --- | --- | --- |
+| `check_interval_ticks` | `datapacks/avaloria_core/data/avaloria/ambush_settings.json` | 2400 | Ticks between ambush checks (script: `AMBUSH_CHECK_COOLDOWN`) |
+| `warning_seconds` | same | 5 | Countdown length (`WARNING_COUNTDOWN_TIME`) |
+| `bad_omen_ticks` | same | 7200 | Bad Omen from the Ink Membrane (`AMBUSH_OMEN_DURATION`) |
+| `boss_bar_range` | same | 64 | Ambush bar range and countdown abort distance (`BOSSBAR_DESPAWN_DISTANCE`) |
+| `newest_stage_chance` | same | 0.9 | Chance to pick the highest stage (`LATEST_UNLOCKED_BOSS_CHANCE`) |
+| `variant_unlock_range` | `.../boss_restrictions.json` | 128 / 64 | Distance to a player with the rare variant's record |
+
+The scripts still use their own constants until their part is ported.
 
 ## Changes
 
+- 2026-12-20: Core mod: datapack `datapacks/avaloria_core/` (9 ambushes, 14 beast summons, restrictions, settings, 26 kill record advancements), loaders, criterion `avaloria:boss_killed`, kill credit and the migration of old KubeJS records. The scripts still run everything else and keep writing their own records. Tested headless (`./run-pack.sh --headless --world "New World"`): pass, joined after 160 s, log shows `Loaded 9 ambushes`, `Loaded 14 beast_summons` and both single files; with a fake `kubejs_persistent_data.nbt` (Guzzler and Ignathos grid records, a scarecrow `beasts_killed` entry) the player got `avaloria:beat_guzzler` and `avaloria:beat_the_scarecrow` but not `beat_ignathos`; `/summon` a Skyvern plus `/damage ... by Developer` granted `avaloria:beat_skyvern`. 764 ERROR lines, none from the change.
 - 2026-12-20: Recorded what `boss_filter.js` and `beast_summoning.js` do, before porting them to the core mod. Read from code; not run.
 
 ## Gotchas

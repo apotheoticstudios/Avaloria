@@ -1,0 +1,9 @@
+{
+  "boss": "monsterexpansion:rakoth",
+  "biome": "#kubejs:wildlife_spawns/arid_wildlands",
+  "requires": [
+    "avaloria:beat_astralis"
+  ],
+  "stage": 6,
+  "color": "yellow"
+}

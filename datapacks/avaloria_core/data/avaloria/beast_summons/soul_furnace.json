@@ -1,0 +1,9 @@
+{
+  "entity": "luminous_nether:soul_furnace",
+  "bait": "minecraft:cooked_beef",
+  "catalyst": "minecraft:quartz",
+  "biome": "minecraft:soul_sand_valley",
+  "radius": 8,
+  "in_water": false,
+  "padding": 1
+}

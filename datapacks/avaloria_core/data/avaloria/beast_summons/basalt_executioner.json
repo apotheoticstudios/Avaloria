@@ -1,0 +1,9 @@
+{
+  "entity": "luminous_nether:basalt_executioner",
+  "bait": "minecraft:magma_cream",
+  "catalyst": "minecraft:quartz",
+  "biome": "minecraft:basalt_deltas",
+  "radius": 8,
+  "in_water": false,
+  "padding": 2
+}

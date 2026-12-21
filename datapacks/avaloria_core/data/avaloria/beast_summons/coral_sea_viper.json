@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:coral_sea_viper",
+  "bait": "minecraft:tropical_fish",
+  "biome": "#kubejs:wildlife_spawns/oceans",
+  "radius": 15,
+  "in_water": true,
+  "padding": 2
+}

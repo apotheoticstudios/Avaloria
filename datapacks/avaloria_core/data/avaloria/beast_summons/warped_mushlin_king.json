@@ -1,0 +1,9 @@
+{
+  "entity": "luminous_beasts:warped_mushlin_king",
+  "bait": "minecraft:warped_fungus",
+  "catalyst": "minecraft:quartz",
+  "biome": "minecraft:warped_forest",
+  "radius": 10,
+  "in_water": false,
+  "padding": 2
+}

@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:red_mummy",
+  "bait": "minecraft:mutton",
+  "biome": "#kubejs:wildlife_spawns/arid_wildlands",
+  "radius": 8,
+  "in_water": false,
+  "padding": 1
+}

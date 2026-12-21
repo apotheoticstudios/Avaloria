@@ -4,7 +4,7 @@ Move `boss_filter.js` and `beast_summoning.js` into the core mod and delete both
 
 - **Feature:** `boss-progression` (new; create `docs/features/boss-progression.md`)
 - **Added:** 2026-11-29
-- **Progress:** 1/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -34,7 +34,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 ## Steps
 
 - [x] Record what both scripts do in the feature doc: spawn filter, banned and ritual-only bosses, Luminous unlock check, ambush selection, countdown and boss bars, Ink Membrane, beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
-- [ ] Core mod: define the datapack JSON under `datapacks/avaloria_core/data/avaloria/`: `ambushes/`, `beast_summons/`, `boss_restrictions.json` and `ambush_settings.json`.
+- [x] Core mod: define the datapack JSON under `datapacks/avaloria_core/data/avaloria/`: `ambushes/`, `beast_summons/`, `boss_restrictions.json` and `ambush_settings.json`.
 - [ ] Core mod: port the spawn filter and custom boss spawning (today `global.spawnCustomBoss`). Block every natural spawn of rare Luminous variants, and always allow their spawn eggs and `/summon`.
 - [ ] Core mod: store ambush and beast kill records as hidden advancements, and port selection, countdown, boss bars and the Ink Membrane.
 - [ ] Core mod: port beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
@@ -50,6 +50,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - `docs/features/boss-progression.md`, `docs/features/kubejs.md`
 
 ## Notes
+
+- 2026-12-20: Kill records and the migration landed with the datapack step, because the spawn filter (next step) needs them. Step 6's import is done; "keep bosses already summoned working" lands with the boss bars and the beast pit.
 
 - 2026-11-29: Split from [boss-credit-teammates](boss-credit-teammates.md), where moving both scripts into the core mod was chosen.
 - 2026-11-29: Other todos change these scripts: [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md), [ftb-quests-miniboss-counts](ftb-quests-miniboss-counts.md), [structure-limits-boss-structures](structure-limits-boss-structures.md) and [boss-balance-rebalance](boss-balance-rebalance.md). The first three land after this port, and their script steps then apply to the core mod and its datapack. Boss balance only relies on the scripts' boss bars.

@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:albino_moth",
+  "bait": "minecraft:spider_eye",
+  "biome": "#kubejs:wildlife_spawns/taiga_dark",
+  "radius": 12,
+  "in_water": false,
+  "padding": 1
+}

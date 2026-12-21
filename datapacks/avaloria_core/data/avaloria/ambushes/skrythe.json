@@ -1,0 +1,9 @@
+{
+  "boss": "monsterexpansion:skrythe",
+  "biome": "#kubejs:wildlife_spawns/mountain_peaks",
+  "requires": [
+    "avaloria:beat_astralis"
+  ],
+  "stage": 6,
+  "color": "white"
+}

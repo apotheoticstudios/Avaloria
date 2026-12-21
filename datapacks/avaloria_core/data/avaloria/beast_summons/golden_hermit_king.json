@@ -1,0 +1,8 @@
+{
+  "entity": "luminous_beasts:golden_hermit_king",
+  "bait": "minecraft:rabbit",
+  "biome": "#kubejs:wildlife_spawns/coasts",
+  "radius": 6,
+  "in_water": false,
+  "padding": 1
+}

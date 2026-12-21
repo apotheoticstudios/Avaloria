@@ -1,0 +1,9 @@
+{
+  "boss": "saintsdragons:volitans",
+  "biome": "#kubejs:wildlife_spawns/volitans",
+  "requires": [
+    "avaloria:beat_skyvern"
+  ],
+  "stage": 3,
+  "color": "blue"
+}

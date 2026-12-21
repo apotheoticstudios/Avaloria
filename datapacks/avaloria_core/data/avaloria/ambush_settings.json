@@ -1,0 +1,7 @@
+{
+  "check_interval_ticks": 2400,
+  "warning_seconds": 5,
+  "bad_omen_ticks": 7200,
+  "boss_bar_range": 64,
+  "newest_stage_chance": 0.9
+}

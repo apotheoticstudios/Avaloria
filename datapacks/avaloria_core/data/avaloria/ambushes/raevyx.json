@@ -1,0 +1,9 @@
+{
+  "boss": "saintsdragons:raevyx",
+  "biome": "#kubejs:wildlife_spawns/flower_meadows",
+  "requires": [
+    "avaloria:beat_volitans"
+  ],
+  "stage": 4,
+  "color": "red"
+}

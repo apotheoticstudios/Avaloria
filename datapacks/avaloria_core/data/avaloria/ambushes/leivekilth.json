@@ -1,0 +1,9 @@
+{
+  "boss": "monsterexpansion:leivekilth",
+  "biome": "#kubejs:wildlife_spawns/cold_waters",
+  "requires": [
+    "avaloria:beat_end_knight"
+  ],
+  "stage": 7,
+  "color": "blue"
+}
