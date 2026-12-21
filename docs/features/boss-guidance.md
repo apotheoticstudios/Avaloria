@@ -86,7 +86,7 @@ Fields of `datapacks/avaloria_core/data/avaloria/boss_guidance/<id>.json` (re-re
 
 ## Changes
 
-- 2026-12-20: Created ([todo](../todo/boss-guidance-title-popups.md)): the command, 14 popups and 32 invisible rewards. Tested headless with `--keep-running`/`--send` in `New World` (joined after 149 s; `[BossGuidance] Loaded 14 boss guidance entries`, also after `/reload`; no `Skipping` or sound warnings; 1018 ERROR lines, none from the change). Results:
+- 2026-12-20: Created (todo `boss-guidance-title-popups`): the command, 14 popups and 32 invisible rewards. Tested headless with `--keep-running`/`--send` in `New World` (joined after 149 s; `[BossGuidance] Loaded 14 boss guidance entries`, also after `/reload`; no `Skipping` or sound warnings; 1018 ERROR lines, none from the change). Results:
   - Existing world burst: on join FTB Quests claimed 8 rewards; 80 ticks later `rakoth_skrythe`, `azazel` and `true_azazel` showed (chat lines in the log), the second `rakoth_skrythe` logged `already seen`, `skyvern`, `guzzler` and `stellar_hollow` logged `requirements not met` (the test player lacks those records).
   - `force`: showed `guzzler` at once without the record. Unknown ID: failure message.
   - Without `avaloria:beat_guzzler`: `requirements not met`; with it: `Showed`; again: `already seen`; `reset` emptied the list.

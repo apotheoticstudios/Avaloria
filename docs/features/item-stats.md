@@ -6,7 +6,7 @@ Item attribute values (armor, toughness, knockback resistance, attack damage and
 
 - `mods/the_config_of_alexandria-1.2.12-1.20.1.jar`: The Config of Alexandria 1.2.12 (CurseForge project 1744424; fetched via `mods.json`, see [fetch](fetch.md)). Needs Forge 47.4.10+; Curios and JEI optional.
 - `config/the_config_of_alexandria/items/`: one file per mod namespace, one entry per registered item (`disabled`, `display_name`, `apotheosis_tag`, `tags`, `attributes`). Our stat edits live here.
-- `config/the_config_of_alexandria/entities/`: one entry per mob type. Untouched (boss tuning is in [boss-balance](../todo/boss-balance-rebalance.md)).
+- `config/the_config_of_alexandria/entities/`: one entry per mob type. Untouched (boss tuning is in [boss-balance](boss-balance.md)).
 - `config/the_config_of_alexandria/settings/dev_team.json`: players who get Alexandria's chat notices (`soldierdonkey`).
 - `config/the_config_of_alexandria/.cache/`: what Alexandria generated (`generated_defaults.json`, `generated_mob_attributes.json`, `item_classification_defaults.json`). Shipped, see below.
 - `python/item-stats/apply_targets.py`: patches the `attributes` blocks in `items/*.json` from `targets.json` (text patch, keeps the generated style and every other line); `--only armor|weapons`, `--check`.

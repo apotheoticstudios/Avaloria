@@ -1,6 +1,6 @@
 # boss-balance
 
-The core mod removes surprise damage immunities, random dodges and dropped hits from bosses, and sets every boss's health, armor and per-attack damage from one JSON file per boss in `datapacks/avaloria_core/data/avaloria/boss_tuning/`. Plan and decisions: [todo/boss-balance-rebalance.md](../todo/boss-balance-rebalance.md).
+The core mod removes surprise damage immunities, random dodges and dropped hits from bosses, and sets every boss's health, armor and per-attack damage from one JSON file per boss in `datapacks/avaloria_core/data/avaloria/boss_tuning/`. Plan and decisions were in the closed todo `boss-balance-rebalance` (git history).
 
 ## Files
 

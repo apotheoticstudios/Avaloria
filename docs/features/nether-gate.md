@@ -29,5 +29,5 @@ A [dimension lock](dimension-locks.md) on `minecraft:the_nether`: a player can e
 
 - Opposing Force `postNether = true` keeps `opposing_force:dicer` from spawning until any player has entered the Nether, so the gate also delays Dicers until someone beats Raevyx or Varasuchus.
 - Existing worlds: dragon kills the old KubeJS scripts recorded are imported as kill records (`KubeJsRecordMigration`, [boss-progression](boss-progression.md)). A player with no recorded Raevyx or Varasuchus kill is locked out until they damage one that dies. Players already in the Nether stay there and can leave freely.
-- Nether wart and other Nether items wait behind the gate; fermenting has an overworld path (brown mushrooms, [potions-cheaper](../todo/potions-cheaper.md)).
+- Nether wart and other Nether items wait behind the gate; fermenting has an overworld path (brown mushrooms, [potions](potions.md)).
 - When `/tp` is refused, the command still reports success (see [dimension-locks](dimension-locks.md#gotchas)).
