@@ -38,7 +38,7 @@ Biome rules are an ID or, with `#`, a tag (`BiomeRule`). Entries that fail to pa
 
 ### Requirements (core mod)
 
-`bossprogression/data/Requirements` is the one record for "which advancements does a player need", shared by every data file that gates something on progress. Ambushes use it now; dimension locks and boss guidance are meant to reuse it ([nether-gate-progression](../todo/nether-gate-progression.md), [boss-guidance-title-popups](../todo/boss-guidance-title-popups.md)) rather than add their own. Two optional fields, inlined into the owning JSON object:
+`bossprogression/data/Requirements` is the one record for "which advancements does a player need", shared by every data file that gates something on progress. Ambushes and [dimension-locks](dimension-locks.md) use it; boss guidance is meant to reuse it ([boss-guidance-title-popups](../todo/boss-guidance-title-popups.md)) rather than add its own. Two optional fields, inlined into the owning JSON object:
 
 ```json
 "requires": ["avaloria:beat_skyvern"],

@@ -4,7 +4,7 @@ Lock the Nether until the player reaches the right point in progression. The met
 
 - **Feature:** `nether-gate` (new; create `docs/features/nether-gate.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -13,19 +13,19 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | Topic | Decision |
 | --- | --- |
 | Unlock condition | Defeat Raevyx or Varasuchus (1 of 2), matching quest `432874174B22DA10` (see [ftb-quests-miniboss-counts](ftb-quests-miniboss-counts.md)). |
-| Method | Inferred: reuse the data-driven dimension lock built by [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md): `datapacks/avaloria_core/data/avaloria/dimension_locks/the_nether.json` with a shared requirements record (`requires` all-of plus `requires_any {count, of}`, also used by `Ambush`). The separate `avaloria:nether_unlocked` advancement is dropped as redundant. Covers portals, ruined portals, `/tp` and Waystones (all fire `EntityTravelToDimensionEvent`; test sharestones). Never blocks leaving. |
+| Method | Inferred: reuse the data-driven dimension lock built by [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md): `datapacks/avaloria_core/data/avaloria/dimension_locks/the_nether.json` with a shared requirements record (`requires` all-of plus `requires_any {count, of}`, also used by `Ambush`). The planned `avaloria:nether_unlocked` advancement is dropped as redundant (the lock reads the kill records directly). Covers portals, ruined portals, `/tp` and Waystones (all fire `EntityTravelToDimensionEvent`; test sharestones). Never blocks leaving. |
 | Per player or per team | Per player: every player credited for Raevyx or Varasuchus by `BossCredit` (everyone who damaged it). The blocked message tells teammates who did not fight why. |
 | Exemptions | Inferred: creative and spectator players are not blocked. |
 | Potions | Settled in [potions-cheaper](potions-cheaper.md): brown mushrooms ferment potions in the overworld, so the gate does not block fermenting. |
 
 ## Steps
 
-- [ ] Decide the condition and method.
-- [ ] Core mod: grant an unlock advancement (`avaloria:nether_unlocked`) from a condition defined in `datapacks/avaloria_core/`.
-- [ ] Core mod: block travel without it, with a title that says what to do. Never block leaving the Nether.
+- [x] Decide the condition and method.
+- [x] Core mod: dimension locks embed the shared `Requirements` record (`requires` plus `requires_any`, old files unchanged) and exempt creative and spectator players for every lock.
+- [ ] Datapack: `datapacks/avaloria_core/data/avaloria/dimension_locks/the_nether.json` (1 of `avaloria:beat_raevyx` / `avaloria:beat_varasuchus`), with a title and message that say what to do. Leaving the Nether is never blocked.
 - [ ] Reword the Nether quest and the quests leading to it.
-- [ ] Test portals, ruined portals, waystones, teammates, non-player entities, and a player already in the Nether. Confirm cross-dimension teleports go through Forge's travel event.
-- [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
+- [ ] Headless test: `/execute in minecraft:the_nether run tp` blocked with one message; allowed with `beat_varasuchus`; leaving allowed after revoking; creative allowed; portal walk-in if practical. Real portals, ruined portals, Waystones/sharestones and teammates go to the in-game list.
+- [ ] Update feature docs (`nether-gate`, `dimension-locks`), feature map, docs index and CHANGELOG.md.
 
 ## Files
 

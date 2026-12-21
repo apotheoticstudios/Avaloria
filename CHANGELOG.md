@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- dimension-locks: creative and spectator players are never blocked from a locked dimension (the Stellar Hollow and the Nether).
 - structure-limits: the eight Foolish boss structures (Scarlant Colony, Plateau Garden, Sacilite Palace, Archaic Library, Thunder Tower, Ashen Temple, Kappa Kolosseum, Abandoned Bunker) no longer generate in the overworld, only in the Stellar Hollow; `/locate` and the Explorer's Compass find them only there. Applies to newly generated chunks; ones already in your world stay.
 - ftb-quests: quests say how many bosses each stage needs ("1 of 9", "1 of 2", "2 of 2"); the Soul Furnace and Warped Mushlin King are marked optional; a new optional Leivekilth quest follows Astralis in Act IV. The eight Starforge quests in Act III also accept the region's boss weapons and charm, not only the Stellar Stone.
 - boss-progression: Volitans ambushes also need 1 of the 9 Act I Luminous beasts beaten, and Ignathos ambushes also need Raevyx or Varasuchus, matching the quest book. Leivekilth ambushes unlock after Astralis (they needed the unreachable End Knight).

@@ -9,7 +9,6 @@ import java.util.Map;
 import java.util.TreeMap;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
-import net.minecraft.advancements.Advancement;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket;
 import net.minecraft.network.protocol.game.ClientboundSetTitleTextPacket;
@@ -28,8 +27,8 @@ import net.minecraftforge.eventbus.api.IEventBus;
 
 /**
  * Dimension locks: refuses travel into a locked dimension (portal, `/tp`, Waystones: anything that fires
- * {@link EntityTravelToDimensionEvent}) for players without the lock's advancements. Travel out of a
- * dimension is never checked. Locks come from `data/<ns>/dimension_locks/`. See docs/features/dimension-locks.md.
+ * {@link EntityTravelToDimensionEvent}) for players without the lock's advancements; creative and spectator
+ * players are exempt. Travel out of a dimension is never checked. Locks come from `data/<ns>/dimension_locks/`. See docs/features/dimension-locks.md.
  */
 public final class DimensionLocks {
     /** Minimum ticks between two refusal messages to one player (a portal re-fires every 10 ticks). */
@@ -67,12 +66,10 @@ public final class DimensionLocks {
         if (refused) event.setCanceled(true);
     }
 
+    /** Creative and spectator players are never blocked; everyone else needs the lock's requirements. */
     static boolean allowed(ServerPlayer player, DimensionLock lock) {
-        for (ResourceLocation id : lock.requires()) {
-            Advancement advancement = player.server.getAdvancements().getAdvancement(id);
-            if (advancement == null || !player.getAdvancements().getOrStartProgress(advancement).isDone()) return false;
-        }
-        return true;
+        if (player.isCreative() || player.isSpectator()) return true;
+        return lock.requirements().test(player);
     }
 
     private static void feedback(ServerPlayer player, DimensionLock lock) {
@@ -100,7 +97,12 @@ public final class DimensionLocks {
             for (Map.Entry<ResourceLocation, JsonElement> e : new TreeMap<>(files).entrySet()) {
                 DimensionLock.CODEC.parse(JsonOps.INSTANCE, e.getValue())
                         .resultOrPartial(err -> Avaloria.LOGGER.warn("[DimensionLocks] Skipping {}: {}", e.getKey(), err))
-                        .ifPresent(lock -> map.put(lock.dimension(), lock));
+                        .ifPresent(lock -> {
+                            if (lock.requirements().isEmpty()) {
+                                Avaloria.LOGGER.warn("[DimensionLocks] {} has no requires or requires_any; it locks nothing", e.getKey());
+                            }
+                            map.put(lock.dimension(), lock);
+                        });
             }
             locks = Map.copyOf(map);
             Avaloria.LOGGER.info("[DimensionLocks] Loaded {} dimension locks: {}", map.size(), map.keySet());

@@ -12,7 +12,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 
 /**
- * Advancement requirements shared by datapack files (ambushes; later dimension locks and guidance).
+ * Advancement requirements shared by datapack files (ambushes, dimension locks; later guidance).
  * Two fields, inlined into the owning JSON object:
  * <ul>
  *   <li>{@code requires}: advancement IDs the player must all have (default none);</li>
