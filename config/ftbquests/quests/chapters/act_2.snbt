@@ -301,6 +301,11 @@
 				"253C7CD0AE3C4E35"
 				"00551D267A9B3AA4"
 			]
+			description: [
+				"The Nether stays sealed until you defeat Raevyx or Varasuchus."
+				""
+				"Each player needs their own kill: deal damage to the dragon before it dies. A teammate's kill doesn't open it for you."
+			]
 			entity_vis_size: 1.0f
 			id: "432874174B22DA10"
 			min_required_dependencies: 1

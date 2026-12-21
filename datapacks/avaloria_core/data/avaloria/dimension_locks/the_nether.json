@@ -1,0 +1,12 @@
+{
+  "dimension": "minecraft:the_nether",
+  "requires_any": {
+    "count": 1,
+    "of": [
+      "avaloria:beat_raevyx",
+      "avaloria:beat_varasuchus"
+    ]
+  },
+  "title": "The Nether is sealed",
+  "message": "Defeat Raevyx or Varasuchus first: damage one before it dies."
+}

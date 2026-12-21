@@ -38,7 +38,7 @@ How many bosses each stage needs. The quest book and the ambush data ([boss-prog
 | Stage | Needs | Quest book | Ambush data |
 | --- | --- | --- | --- |
 | Volitans `6EA6A2BBB9187EDF` | Skyvern and 1 of 9 Act I Luminous beasts | `min_required_dependencies: 1` over the 9 beast quests; each beast's last line "Defeat any 1 of these 9 beasts to unlock Volitans." | `volitans.json` `requires_any` count 1 |
-| Nether `432874174B22DA10` | 1 of 2 dragons | `min_required_dependencies: 1` over Raevyx `253C7CD0AE3C4E35` / Varasuchus `00551D267A9B3AA4`; subtitle "Requires 1 of 2 dragons: Raevyx or Varasuchus." | `ignathos.json` `requires_any` count 1 (no dimension lock on the Nether yet: [nether-gate-progression](../todo/nether-gate-progression.md)) |
+| Nether `432874174B22DA10` | 1 of 2 dragons | `min_required_dependencies: 1` over Raevyx `253C7CD0AE3C4E35` / Varasuchus `00551D267A9B3AA4`; subtitle "Requires 1 of 2 dragons: Raevyx or Varasuchus." | `ignathos.json` `requires_any` count 1; Nether lock `the_nether.json` ([nether-gate](nether-gate.md)) |
 | Ignathos `6B278F815CFC604B` | 2 of 2 beasts: Scarecrow, Basalt Executioner | all dependencies | `requires` both |
 | Starforge `04FE087760785A67`, `153A350527377CD5` | 8 of 8 proofs | all 8 proof quests | n/a |
 | Azazel `1E1E6B87BFCF546F` (Act V) | 2 of 2: Rakoth, Skrythe | all dependencies; first line "Requires 2 of 2: Rakoth and Skrythe." | n/a (not an ambush) |
