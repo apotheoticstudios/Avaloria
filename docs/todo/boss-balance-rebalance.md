@@ -4,7 +4,7 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 
 - **Feature:** `boss-balance` (new; create `docs/features/boss-balance.md`)
 - **Added:** 2026-11-28
-- **Progress:** 6/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 7/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -66,7 +66,7 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - [x] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
 - [x] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
 - [x] Core mod boss tuning JSON in `datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
-- [ ] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.
+- [x] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.
 - [ ] Test each boss in a running game from a temporary probe (boss bars from `boss_filter.js` and `beast_summoning.js` read max health at spawn).
 - [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
 

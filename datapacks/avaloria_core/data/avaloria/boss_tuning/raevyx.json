@@ -3,5 +3,14 @@
     "saintsdragons:raevyx"
   ],
   "health": 350,
-  "armor": 8
+  "armor": 8,
+  "attacks": [
+    {"name": "chain lightning", "direct": "saintsdragons:raevyx_lightning_chain", "scale": 0.933},
+    {"ability": "raevyx_bite", "config_key": "bite", "damage": 14},
+    {"ability": "raevyx_horn_gore", "config_key": "horn_gore", "damage": 14},
+    {"ability": "raevyx_lightning_beam", "config_key": "lightning_beam", "damage": 32.7},
+    {"ability": "raevyx_ground_rend", "scale": 0.933},
+    {"ability": "raevyx_roar", "scale": 0.933},
+    {"name": "dive impact (own value, at most 14), dash and anything else", "scale": 0.933, "max": 14}
+  ]
 }

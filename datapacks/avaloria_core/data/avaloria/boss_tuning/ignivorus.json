@@ -3,5 +3,18 @@
     "saintsdragons:ignivorus"
   ],
   "health": 1500,
-  "armor": 14
+  "armor": 14,
+  "attacks": [
+    {"name": "ultimate (own value)", "direct": "saintsdragons:ignivorus_nova", "config_key": "ultimate", "damage": 40},
+    {"name": "magma pillar", "direct": "saintsdragons:ignivorus_magma_pillar", "config_key": "magma_pillar", "damage": 6.7},
+    {"name": "ultimate (own value)", "ability": "ignivorus_ultimate", "config_key": "ultimate", "damage": 40},
+    {"ability": "ignivorus_fireball", "config_key": "fireball", "damage": 26},
+    {"ability": "ignivorus_bite", "config_key": "bite", "damage": 18.5},
+    {"ability": "ignivorus_body_slam", "config_key": "body_slam", "damage": 15},
+    {"ability": "ignivorus_stomp", "config_key": "stomp", "damage": 6.7},
+    {"ability": "ignivorus_wing_swipe", "config_key": "wing_swipe", "damage": 5.6},
+    {"ability": "ignivorus_fire_breath", "config_key": "fire_breath", "damage": 29.7},
+    {"ability": "ignivorus_roar", "config_key": "magma_pillar", "damage": 6.7},
+    {"name": "leap slam, bulldoze, flames", "scale": 0.371}
+  ]
 }

@@ -6,5 +6,8 @@
   ],
   "health": 250,
   "armor": 8,
-  "attack_damage": 14
+  "attack_damage": 14,
+  "attacks": [
+    {"name": "infection", "type": "luminous_beasts:infection_damage", "scale": 1.4}
+  ]
 }

@@ -4,5 +4,8 @@
   ],
   "health": 1000,
   "armor": 12,
-  "attack_damage": 5.5
+  "attack_damage": 5.5,
+  "attacks": [
+    {"name": "supercool detonation (own value)", "ability": "SUPERCOOL_DETONATION", "damage": 40}
+  ]
 }

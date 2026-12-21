@@ -4,5 +4,8 @@
   ],
   "health": 1000,
   "armor": 12,
-  "attack_damage": 7.33
+  "attack_damage": 7.33,
+  "attacks": [
+    {"name": "seismic roar (own value)", "ability": "SEISMIC_ROAR", "damage": 40}
+  ]
 }

@@ -5,5 +5,8 @@
   ],
   "health": 150,
   "armor": 4,
-  "attack_damage": 10
+  "attack_damage": 10,
+  "attacks": [
+    {"name": "fireball explosion", "type": "minecraft:explosion", "no_entity": true, "scale": 0.35}
+  ]
 }

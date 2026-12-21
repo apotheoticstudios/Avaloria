@@ -29,6 +29,10 @@ public final class BossProbe {
 
     private static volatile boolean logging;
 
+    public static boolean logging() {
+        return logging;
+    }
+
     public static void onRegisterCommands(RegisterCommandsEvent event) {
         CommandDispatcher<CommandSourceStack> d = event.getDispatcher();
         d.register(Commands.literal("bossbalance").requires(s -> s.hasPermission(2))

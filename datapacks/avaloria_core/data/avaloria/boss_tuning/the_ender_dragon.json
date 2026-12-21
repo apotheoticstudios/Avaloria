@@ -3,5 +3,11 @@
     "bbv:the_ender_dragon"
   ],
   "health": 1300,
-  "armor": 12
+  "armor": 12,
+  "attacks": [
+    {"type": "minecraft:mob_attack", "amount": 40, "no_entity": true, "damage": 24},
+    {"type": "minecraft:mob_attack", "amount": 30, "no_entity": true, "damage": 18},
+    {"type": "minecraft:mob_attack", "amount": 20, "no_entity": true, "damage": 12},
+    {"type": "minecraft:generic", "amount": 5, "no_entity": true, "damage": 3}
+  ]
 }

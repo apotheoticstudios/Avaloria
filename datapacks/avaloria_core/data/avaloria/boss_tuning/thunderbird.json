@@ -4,5 +4,11 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 5.1
+  "attack_damage": 5.1,
+  "attacks": [
+    {"name": "tick attack", "type": "minecraft:mob_attack", "amount": 14, "damage": 18},
+    {"direct": "foolish:shock_charge", "scale": 1.29},
+    {"direct": "foolish:storm_mine", "scale": 1.29},
+    {"direct": "foolish:thunderbird_thunder", "scale": 1.29}
+  ]
 }

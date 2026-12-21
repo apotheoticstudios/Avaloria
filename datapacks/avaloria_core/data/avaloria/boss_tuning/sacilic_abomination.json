@@ -4,5 +4,10 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 10.8
+  "attack_damage": 10.8,
+  "attacks": [
+    {"amount": 10, "damage": 18},
+    {"amount": 5, "damage": 9},
+    {"amount": 4, "damage": 7.2}
+  ]
 }

@@ -5,5 +5,10 @@
   ],
   "health": 150,
   "armor": 4,
-  "attack_damage": 10
+  "attack_damage": 10,
+  "attacks": [
+    {"entities": ["luminous_beasts:luminous_moth"], "type": "luminous_beasts:moth_damage", "amount": 8, "no_entity": true, "damage": 10},
+    {"entities": ["luminous_beasts:albino_moth"], "type": "luminous_beasts:moth_damage", "amount": 14, "no_entity": true, "damage": 10},
+    {"entities": ["luminous_beasts:albino_moth"], "type": "luminous_beasts:moth_damage", "amount": 10, "no_entity": true, "damage": 7}
+  ]
 }

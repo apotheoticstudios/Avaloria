@@ -3,5 +3,8 @@
     "foolish:end_knight"
   ],
   "health": 400,
-  "armor": 10
+  "armor": 10,
+  "attacks": [
+    {"name": "aoe", "amount": 19, "damage": 16}
+  ]
 }

@@ -3,5 +3,14 @@
     "netherman:azazel"
   ],
   "health": 1200,
-  "armor": 12
+  "armor": 12,
+  "attacks": [
+    {"name": "launch", "ability": "12", "damage": 24},
+    {"name": "midas", "type": "minecraft:in_fire", "amount": 8, "no_entity": true, "damage": 24},
+    {"name": "pull", "ability": "11", "damage": 15},
+    {"name": "wind", "ability": "1", "damage": 15},
+    {"name": "wheel", "ability": "3", "damage": 12},
+    {"name": "fangs", "type": "minecraft:magic", "amount": 6, "damage": 18},
+    {"name": "laser", "type": "minecraft:magic", "amount": 5, "no_entity": true, "damage": 15}
+  ]
 }

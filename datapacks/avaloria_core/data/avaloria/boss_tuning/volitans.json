@@ -3,5 +3,16 @@
     "saintsdragons:volitans"
   ],
   "health": 250,
-  "armor": 6
+  "armor": 6,
+  "attacks": [
+    {"name": "poison ball", "direct": "saintsdragons:volitans_poison_ball", "config_key": "poison_ball", "damage": 9.6},
+    {"name": "spine", "direct": "saintsdragons:volitans_spine", "scale": 0.8},
+    {"ability": "volitans_bite", "config_key": "bite", "damage": 9.6},
+    {"ability": "volitans_claw", "config_key": "claw", "damage": 8.8},
+    {"ability": "volitans_horn_gore", "config_key": "horn_gore", "damage": 12},
+    {"ability": "volitans_roar", "scale": 0.8},
+    {"name": "burrow (own value)", "ability": "volitans_burrow", "config_key": "burrow", "damage": 12},
+    {"ability": "volitans_ultimate", "base": 24, "damage": 19.2},
+    {"ability": "volitans_breath", "scale": 0.8}
+  ]
 }

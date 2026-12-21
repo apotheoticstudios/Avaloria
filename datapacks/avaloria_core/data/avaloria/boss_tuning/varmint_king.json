@@ -4,5 +4,8 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 18
+  "attack_damage": 18,
+  "attacks": [
+    {"direct": "foolish:radium_charge", "scale": 2.57}
+  ]
 }

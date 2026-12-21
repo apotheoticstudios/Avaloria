@@ -3,5 +3,13 @@
     "netherman:azazel_human"
   ],
   "health": 1200,
-  "armor": 12
+  "armor": 12,
+  "attacks": [
+    {"name": "charge", "amount": 30, "damage": 24},
+    {"name": "stomp, scythe 2", "amount": 25, "damage": 20},
+    {"name": "spear, pull, splash", "amount": 20, "damage": 16},
+    {"name": "scythe 1", "amount": 15, "damage": 12},
+    {"name": "spike entity", "type": "minecraft:magic", "amount": 10, "no_entity": true, "damage": 8},
+    {"name": "push, spike projectile", "amount": 10, "damage": 8}
+  ]
 }

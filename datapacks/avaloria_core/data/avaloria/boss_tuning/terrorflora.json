@@ -4,5 +4,9 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 18
+  "attack_damage": 18,
+  "attacks": [
+    {"direct": "foolish:seedbomb", "scale": 3},
+    {"direct": "foolish:pollen_shoot", "scale": 3}
+  ]
 }

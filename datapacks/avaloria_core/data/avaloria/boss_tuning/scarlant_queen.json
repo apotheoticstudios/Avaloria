@@ -4,5 +4,8 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 18
+  "attack_damage": 18,
+  "attacks": [
+    {"name": "capsule", "direct": "foolish:scarlant_capsule_launched", "scale": 3.6}
+  ]
 }

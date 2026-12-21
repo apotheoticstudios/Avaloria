@@ -4,5 +4,13 @@
   ],
   "health": 100,
   "armor": 2,
-  "allow_full_resistance": true
+  "allow_full_resistance": true,
+  "attacks": [
+    {"name": "melee", "type": "minecraft:mob_attack", "amount": 9, "damage": 8},
+    {"name": "shockwave", "type": "minecraft:indirect_magic", "amount": 6, "damage": 5.5},
+    {"name": "melee magic", "type": "minecraft:indirect_magic", "amount": 5, "damage": 4.5},
+    {"name": "tendril", "direct": "theinkarena:blot_tendril", "amount": 8, "damage": 7},
+    {"name": "erupt", "direct": "theinkarena:bloterupt", "amount": 5, "damage": 4.5},
+    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.889}
+  ]
 }

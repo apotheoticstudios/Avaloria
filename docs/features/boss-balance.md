@@ -10,6 +10,9 @@ The core mod removes surprise damage immunities, random dodges and dropped hits 
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/StatApplier.java` — applies base attributes on join, `/reload` and after mod resets
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/compat/SaintsDragonsCompat.java` — Saints Dragons hooks (stats after config, taming, taming stun)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossStates.java` — a boss's current attack state, for rules and the probe
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/Attribution.java` — finds the boss behind a damage source
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/DamageTuner.java` — matches attack rules and scales the damage; unmatched log
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/compat/MonsterExpansionCompat.java`, `NethermanCompat.java` — attack states
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/data/` — `BossTuning`, `AttackRule` (codecs), `BossTuningData` (loader)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/mixin/bossbalance/` — boss mixins (listed under How it works)
 - `mod-src/avaloria/src/main/resources/avaloria.mixins.json` — lists the mixins as `bossbalance.<Class>`
@@ -44,6 +47,34 @@ Taming a dragon (`DragonEntityMixin`, TAIL on `tame`) restores the configured he
 
 [boss-progression](boss-progression.md)'s boss bars read `getMaxHealth()` every 10 ticks, so they follow.
 
+### Attack damage
+
+A file's `attacks` is a list of rules. **Match** fields, all optional and combined with AND (a rule with none matches every hit from the boss):
+
+| Field | Matches |
+| --- | --- |
+| `entities` | only these of the file's entities (normal and rare variants with different hardcoded amounts) |
+| `ability` | the boss's state when the hit lands (`BossStates`): Saints Dragons ability name (`volitans_bite`), Monster Expansion ability enum name (`SEISMIC_ROAR`), netherman state number (`"12"`: Azazel's `ATTACK_STATE`, True Azazel's `BOSS_STATE`) |
+| `direct` | entity type of `source.getDirectEntity()`: a projectile or summon |
+| `type` | damage type ID (`minecraft:mob_attack`) or tag (`#minecraft:is_explosion`) |
+| `amount` | the raw amount (before a player's difficulty scaling), within ±0.01 |
+| `no_entity` | `true`: only hits with neither attacker nor direct entity |
+
+**Result**: `damage` (the target value; factor = damage / base, where base is the Saints Dragons species config value of `config_key` when given — `abilityDamage(key)`, so the mod's hunger, supercharge and armour-pen multipliers stay — else `base`, else `amount`, else the raw amount, i.e. an absolute replacement), or `scale` (the factor itself). `max` caps the result (Raevyx dive impact: at most 14). `name` is for the log and this doc. The first matching rule wins, so specific rules go first. A hit no rule matches keeps the mod's value. The drafts follow the decision that a boss's other attacks scale by its strongest ordinary hit's ratio; the ×10 Monster Expansion attacks, the Ignivorus ultimate, Volitans burrow and Raevyx dive impact have their own values.
+
+Flow (`DamageTuner`):
+1. `LivingAttackEvent` (lowest priority, uncancelled; for players it is posted from `Player.hurt` with the raw amount): `Attribution.find` gets the boss, the first matching rule gives the factor, stored for this `DamageSource` instance.
+2. `LivingHurtEvent` (high priority): the amount (already difficulty-scaled for players) is multiplied by the stored factor. Easy/hard mode ratios are kept. Pending factors are cleared every server tick.
+
+`Attribution.find`, in order:
+1. the attacker (`getEntity()`) is a tuned boss;
+2. the direct entity is;
+3. the direct entity's owner is (`Projectile`, `TraceableEntity`, `OwnableEntity`);
+4. the attacker's or direct entity's type is named in some rule's `direct` (titan splotch, blot tendril, fire slime): the nearest tuned boss within 32 blocks of the victim whose file has such a rule; only `direct` rules can match;
+5. no entity at all, and some `no_entity` rule's `type` matches: the nearest tuned boss within 32 blocks whose file has one; only `no_entity` rules can match.
+
+A boss's plain melee (`doHurtTarget`) already uses the tuned `ATTACK_DAMAGE`, so it needs no rule. Boss damage no rule matches is logged once per distinct attack (until `/reload`): `[BossBalance] unmatched: boss=<id> ability=<state> direct=<id> type=<id> amount=<raw>`, except plain `mob_attack` melee from a file that sets `attack_damage`.
+
 ### Removed immunities
 
 Mixins in `mixin/bossbalance/` (all `@Pseudo`, `remap = false` with SRG names for the other mods' classes):
@@ -72,7 +103,7 @@ A player's TNT (owned by the igniter), creepers, end crystals and channeling tri
 
 ### Probe
 
-`/bossbalance probe` (permission 2) prints the nearest boss within 64 blocks that has a tuning file: file, whether it is tuned, health / max, base armor, toughness and attack damage (current value in brackets when modifiers change it), and its attack state. `/bossbalance probe on` logs every hurt event a boss deals or takes (`[BossBalance] hit: victim=… type=… attacker=… direct=… state=… amount=…`, final amount after all handlers); `off` stops it.
+`/bossbalance probe` (permission 2) prints the nearest boss within 64 blocks that has a tuning file: file, whether it is tuned, health / max, base armor, toughness and attack damage (current value in brackets when modifiers change it), and its attack state. `/bossbalance probe on` logs every hurt event a boss deals or takes (`[BossBalance] hit: victim=… type=… attacker=… direct=… state=… amount=…`, final amount after all handlers) and every matched rule (`[BossBalance] rule: boss=… rule='…' raw=… factor=…`); `off` stops it. Use it with the unmatched log to retune from play.
 
 ## Audit
 
@@ -190,10 +221,12 @@ None need a mixin:
 | --- | --- | --- | --- |
 | `entities` | `boss_tuning/<boss>.json` | required | Entity IDs the file covers |
 | `health`, `armor`, `armor_toughness`, `attack_damage` | same | mod value | Base attributes, applied on join and `/reload` (health percentage kept). Luminous Beasts and Monster Expansion attacks derive from `attack_damage` |
+| `attacks[]` | same | none | Per-attack damage rules (see Attack damage) |
 | `allow_full_resistance` | same | false | Allows self-applied Resistance IV or more (Blot intro) |
 
 ## Changes
 
+- 2026-12-21 — Per-attack damage rules for every boss (todo step 7). Headless (joined after 37 s, no `Unknown entity` or `Unknown direct entity` warnings, so every rule ID exists), player in survival without armor, `/damage @p …`: Blot `mob_attack` 9 → 12 taken on Hard and 8 on Normal (rule 9 → 8, difficulty kept); 8 `in_fire` with no source next to Azazel → 24 (midas, nearest-boss); 5 `magic` with no source next to Azazel → 15 (laser); 6 `magic` by Azazel → 27 on Hard (fangs 18); 8 `moth_damage` with no source next to a Luminous Moth → 10; 7 `magic` by Rakoth → unchanged (10.5 on Hard) and one `[BossBalance] unmatched: boss=monsterexpansion:rakoth ability=NONE …` line. Ability rules (Saints Dragons, Monster Expansion, Azazel states) need the bosses' AI: in-game check (todo step 8).
 - 2026-12-21 — Health, armor and attack damage from the tuning files, from the Stat targets curve (todo step 6; per-attack values follow in step 7). Headless (`saves/New World`): every file's first or last entity summoned and probed with `/bossbalance probe` shows the file's health (at full), armor and attack damage, e.g. Ink Titan 60/2/6, Skrythe 1000/12/7.33, Azazel 1200/12, Ignivorus 1500/14, bbv dragon 1300/12. `/reload` with Skrythe set to 900 took a 700/1000 Skrythe to 630/900 and back. A tamed Volitans (summoned with `Owner`) stays at 160. After quitting and reloading the world: Azazel 800/1200 and Skrythe 700/1000 kept; a wild Raevyx at 250/350 kept 250 (a first version healed it to full because Saints Dragons clamps health to its configured max while loading; the dragon mixin now re-applies during load). Taming stun and Ignathos tempering need the game: in-game check.
 - 2026-12-21 — Monster Expansion: every queued hit applies, projectiles hit stuck monsters (todo step 5). Headless (joined after 35 s, no mixin errors): an arrow-type `/damage` hurts Skrythe, cactus is still refused. Queued hits need an attacking monster and stuck projectiles a trapped one: in-game check (todo step 8). Queued hits go through `actuallyHurt`, so `LivingDamageEvent` and [boss-credit](boss-credit.md) see each one.
 - 2026-12-21 — Random dodges and attack invulnerability removed (todo step 4). Headless test (joined after 35 s, no mixin errors): 8 of 8 `/damage … 5 minecraft:player_attack by @p` hits landed on a wild Volitans and on a wild Raevyx. `/effect give` Resistance: amplifier 10 and 4 refused on Astralis, 2 applied; 4 applied on the Blot (`allow_full_resistance`). The Azazel shield-stun heal, True Azazel's jump attack, Raevyx's ground rend and the Ignivorus ultimate need the bosses' AI and are left for the in-game check (todo step 8).
@@ -207,4 +240,6 @@ None need a mixin:
 - A boss summoned into terrain loses health to `in_wall` unless its mod blocks it; `/bossbalance probe on` shows such hits.
 - Fire blocks a boss makes itself (Pyre, Ignivorus breath) can burn it: only its own damage, ownerless explosions, unowned lightning, and lava and hot floor for the lava-immune bosses are refused.
 
+- Nearest-boss attribution (32 blocks) can misattribute: unrelated no-entity damage of the same type and amount near a boss (Instant Damage is `magic` 6/12, Azazel's laser 5), beds and anchors near the Phoenix or Astralis (their explosion rules have no amount, so those blasts are scaled down too), and naturally spawned fire slimes or titan splotches fighting near a live Guzzler or Ink Titan. Delayed Luminous Beasts and bbv hits after the boss died, or victims more than 32 blocks away, stay unscaled.
+- Rules rely on `LivingAttackEvent` and `LivingHurtEvent` getting the same `DamageSource` instance (vanilla `hurt` → `actuallyHurt`). A mod that swaps the source in between leaves that hit unscaled.
 - Monster Expansion part-break and enrage thresholds are computed from the mod's health at construction, so retuned bosses break parts at the old absolute values.

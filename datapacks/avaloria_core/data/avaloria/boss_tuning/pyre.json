@@ -4,5 +4,9 @@
   ],
   "health": 600,
   "armor": 10,
-  "attack_damage": 9
+  "attack_damage": 9,
+  "attacks": [
+    {"name": "aoe", "amount": 10, "damage": 18},
+    {"direct": "foolish:incinerator_fire", "scale": 1.8}
+  ]
 }

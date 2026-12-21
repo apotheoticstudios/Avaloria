@@ -7,5 +7,10 @@
   ],
   "health": 250,
   "armor": 8,
-  "attack_damage": 14
+  "attack_damage": 14,
+  "attacks": [
+    {"entities": ["luminous_nether:the_furnace", "luminous_nether:soul_furnace"], "type": "luminous_nether:furnace_damage", "amount": 18, "no_entity": true, "damage": 14},
+    {"entities": ["luminous_nether:soul_furnace"], "type": "luminous_nether:furnace_damage", "amount": 8, "no_entity": true, "damage": 6.2},
+    {"entities": ["luminous_nether:the_furnace"], "type": "luminous_nether:furnace_damage", "amount": 6, "no_entity": true, "damage": 4.7}
+  ]
 }

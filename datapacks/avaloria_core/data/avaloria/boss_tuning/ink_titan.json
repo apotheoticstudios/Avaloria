@@ -4,5 +4,8 @@
   ],
   "health": 60,
   "armor": 2,
-  "attack_damage": 6
+  "attack_damage": 6,
+  "attacks": [
+    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.75}
+  ]
 }

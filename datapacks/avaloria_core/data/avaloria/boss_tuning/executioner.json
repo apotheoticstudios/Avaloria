@@ -7,5 +7,12 @@
   ],
   "health": 250,
   "armor": 8,
-  "attack_damage": 14
+  "attack_damage": 14,
+  "attacks": [
+    {"entities": ["luminous_nether:basalt_executioner"], "type": "luminous_nether:executioner_damage", "amount": 16, "no_entity": true, "damage": 14},
+    {"entities": ["luminous_nether:basalt_executioner"], "type": "luminous_nether:executioner_damage", "amount": 6, "no_entity": true, "damage": 5.25},
+    {"entities": ["luminous_nether:piglin_executioner"], "type": "luminous_nether:executioner_damage", "amount": 14, "no_entity": true, "damage": 14},
+    {"entities": ["luminous_nether:piglin_executioner"], "type": "luminous_nether:executioner_damage", "amount": 4, "no_entity": true, "damage": 4},
+    {"name": "retaliation", "entities": ["luminous_nether:piglin_executioner", "luminous_nether:basalt_executioner"], "type": "luminous_nether:executioner_damage", "amount": 10, "no_entity": true, "damage": 8.75}
+  ]
 }

@@ -3,5 +3,15 @@
     "saintsdragons:varasuchus"
   ],
   "health": 350,
-  "armor": 8
+  "armor": 8,
+  "attacks": [
+    {"ability": "varasuchus_bite", "config_key": "bite_phase1", "damage": 8.4},
+    {"ability": "varasuchus_bite2", "config_key": "bite_phase2", "damage": 14},
+    {"ability": "varasuchus_claw", "config_key": "claw_attack", "damage": 4.5},
+    {"ability": "varasuchus_tail_attack", "config_key": "tail_attack", "damage": 3.9},
+    {"ability": "varasuchus_horn_gore", "scale": 0.56},
+    {"ability": "varasuchus_slash_barrage", "base": 15, "damage": 8.4},
+    {"ability": "varasuchus_tailguard", "config_key": "tailguard_parry", "damage": 5.6},
+    {"name": "dash tail swipe and dash claw", "scale": 0.56}
+  ]
 }
