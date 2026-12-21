@@ -95,6 +95,7 @@ Fields of `datapacks/avaloria_core/data/avaloria/boss_guidance/<id>.json` (re-re
   - Ending guard: `effect give Developer minecraft:levitation 30 1 true` → `ending in progress`; with `fantasiaEndingCreditsPending` set in KubeJS persistent data (temporary KubeJS command, `/data get entity Developer KubeJSPersistentData` showed `{fantasiaEndingCreditsPending: 1b}`) → `ending in progress`; flag removed → `Showed`.
   - Through FTB Quests: `/ftbquests change_progress Developer reset|complete 7E9ACEFFDF18C895` (Coral Sea Viper) queued and showed `luminous_beast`; the same for the Cherry Tree Ent logged `already seen`. Re-granting `avaloria:beat_guzzler` after resetting the Guzzler quest completed it (once its Ink Membrane dependency was complete) and showed `guzzler`.
   - Not tested: the look on screen and the sound, a two-player team, the real ending (in game).
+- 2026-12-21: In-game test passed (checked by the user): every stage's title popup shows once per player, also for a two-player team, and none show during the ending. Closed the todo `docs/todo/boss-guidance-title-popups.md`.
 
 ## Gotchas
 
