@@ -16,7 +16,6 @@ Progress = done steps / total steps in the todo file (rough).
 | Title popups saying what to do after a boss dies | 2026-11-28 | 5/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
 | Cheaper potions, explained earlier | 2026-11-28 | 6/7 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 | JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 4/5 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |
-| Villager trade rerolling, transport and persistent zombie villagers | 2026-11-28 | 4/5 | [todo/villager-qol-trading-and-transport.md](todo/villager-qol-trading-and-transport.md) |
 | Remove armorer villagers so traded armor can't be scrapped for profit | 2026-11-28 | 4/5 | [todo/scrapping-remove-armorer-villagers.md](todo/scrapping-remove-armorer-villagers.md) |
 | Credit teammates for every boss kill | 2026-11-29 | 6/7 | [todo/boss-credit-teammates.md](todo/boss-credit-teammates.md) |
 | Move the boss filter, ambush and beast summoning scripts into the core mod | 2026-11-29 | 8/9 | [todo/boss-progression-port-to-core.md](todo/boss-progression-port-to-core.md) |

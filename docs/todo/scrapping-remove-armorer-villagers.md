@@ -36,7 +36,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 ## Notes
 
 - 2026-11-28: In vanilla, armorers sell diamond armor, and curing discounts can make it very cheap. Not checked against this pack's trade changes or tested in game.
-- 2026-11-28: [villager-qol-trading-and-transport](villager-qol-trading-and-transport.md) makes rerolling and discounts easier to get.
+- 2026-11-28: [villager-qol](../features/villager-qol.md) (done) makes rerolling and discounts easier to get.
 - 2026-11-29: Some structures place villagers that are already armorers, selling iron armor: `data/ocean_lily_pad_village/structures/forgev2.nbt`, `forgev3.nbt`, `oceanlillypad_forge.nbt`, and `data/epic/structures/epic_dungeon/sand_dungeon/large_sand_rooms/large_sand_room22.nbt`. Found in the mod jars; not seen in game.
 - 2026-11-29: Existing armorers: chose making them unemployed over leaving them (prebuilt and cured armorers would keep selling armor) and keeping the job with no trades (leaves villagers that can never trade).
 - 2026-11-29: Armor sellers found besides armorers: leatherworkers (leather); Ivy, for a Cindervane egg (iron pieces among several possible rewards) or a Varasuchus egg (diamond chestplate); and the Cult of Azazel netherite trader (diamond pieces, 4 of 35 loot weight; price not checked). Traders defined only in mod code were not checked.

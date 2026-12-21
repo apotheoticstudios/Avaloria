@@ -96,6 +96,7 @@ None.
 
 ## Gotchas
 
+- Quest, task and reward IDs are 16 hex digits that must fit a positive long: the first digit is 0–7. FTB Quests replaces any other ID with a new one when it loads the file (found with the [villager-qol](villager-qol.md) quest).
 - `minecraft:inventory_changed` only looks at the stack that changed, so a proof already in the inventory before the advancement existed counts only once it moves (picked up again, moved, or a new one added). The quest text tells players to drop it and pick it up. Seen headlessly: a `/give` that only grew an existing stack did not grant it.
 - The FTB Quests editor rewrites the chapter files when it saves. Edit them by hand only while no game is running, or the editor overwrites the edit.
 - Advancement tasks from hidden advancements (no `display`) show no icon or title; set `title` and `icon` on the task.

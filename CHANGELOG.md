@@ -6,6 +6,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Features:
 
+- villager-qol: an optional "Villager Tips" quest in the prologue explains villager pickup, trade rerolling and zombie villager persistence.
 - villager-qol: sneak and right-click an adult villager with an empty hand to pick it up as an item, then right-click a block to set it down. It keeps its profession, level, trades, prices and cure discounts, and forgets its bed and workstation. The item doesn't burn or despawn. Sneak-right-click no longer opens trades.
 - villager-qol: zombie villagers made from villagers, and those placed in abandoned villages and other structures, never despawn (also after they pick up an item). Naturally spawned ones still do.
 - villager-qol: new mod Trade Cycling (`trade-cycling-forge-1.20.1-1.0.7.jar`): a villager you haven't traded with yet can reroll its offers with the arrow button in its trade screen (or the C key).

@@ -193,6 +193,31 @@
 		}
 		{
 			dependencies: ["5FADC4BCE1607375"]
+			description: [
+				"&6Moving villagers:&r sneak and right-click an adult villager with an empty hand to pick it up. Right-click a block to set it down again."
+				""
+				"It keeps its job, level, trades, prices and cure discounts, but forgets its bed and workstation: give it new ones. A villager you have never traded with may lose its job if it finds no workstation."
+				""
+				"&6New trades:&r a villager you have never traded with can reroll its offers with the arrow button in its trade screen (or the C key)."
+				""
+				"&6Zombie villagers&r made from your villagers, and those in abandoned villages, never despawn, so you can cure them at your own pace."
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:villager_spawn_egg"
+			id: "45469CEF0B157972"
+			optional: true
+			subtitle: "Villagers, your way."
+			tasks: [{
+				id: "3CEDE21789C291B7"
+				title: "Got it"
+				type: "checkmark"
+			}]
+			title: "Villager Tips"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5FADC4BCE1607375"]
 			entity_vis_size: 1.0f
 			id: "5403865941F9DB96"
 			rewards: [{
