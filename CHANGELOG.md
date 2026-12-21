@@ -10,6 +10,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- boss-progression: rare Luminous beasts (Cherry Tree Ent, Arid Yeti, The Scarecrow and the other beast pit summons) no longer spawn naturally; the beast pit summons them. Their spawn eggs and `/summon` now always work. Boss spawn rules moved from KubeJS into the core mod.
 - packfinder: new mod `packfinder` 1.4.0 (`mods/packfinder-1.4.0.jar`) loads the resource packs from `resourcepacks/` and the datapacks from `datapacks/`, replacing Paxi's `config/paxi/` folders. Pack priority is unchanged, except that `avaloria_compat` now loads on top.
 - resource-packs: the newer CurseForge versions now load: Bibliophilia 1.17, Fantasy Ores++ v8, Fresh Animations 1.11.2, an updated Crimson Gui, newer Immersive Interfaces add-ons and Eating Animations More Compat. Immersive Interfaces itself stays at 0.8.2, because 0.8.3 crashes on macOS.
 - resource-packs: the Grimdark enchantment glint is VoidPurple instead of ShockGold.

@@ -19,6 +19,8 @@ public final class BossProgression {
 
         IEventBus bus = MinecraftForge.EVENT_BUS;
         bus.addListener(BossData::onAddReloadListeners);
+        bus.addListener(SpawnFilter::onFinalizeSpawn);
+        bus.addListener(SpawnFilter::onJoinLevel);
         bus.addListener(KillRecords::onLivingDeath);
         bus.addListener(KubeJsRecordMigration::onServerStarted);
         bus.addListener(KubeJsRecordMigration::onPlayerLoggedIn);

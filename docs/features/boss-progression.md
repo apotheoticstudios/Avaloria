@@ -8,6 +8,8 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/`: datapack records and loaders (`BossData`, `Ambush`, `BeastSummon`, `BossRestrictions`, `AmbushSettings`, `BiomeRule`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossKilledTrigger.java`: advancement criterion `avaloria:boss_killed`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: kill credit and record lookups.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/SpawnFilter.java`: the spawn filter.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/ManagedSpawner.java`: spawns a boss past the filter (was `global.spawnCustomBoss`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KubeJsRecordMigration.java`: imports the old KubeJS kill records.
 - `datapacks/avaloria_core/data/avaloria/ambushes/*.json`, `beast_summons/*.json`, `boss_restrictions.json`, `ambush_settings.json`: the lists and numbers below.
 - `datapacks/avaloria_core/data/avaloria/advancements/beat_*.json`: hidden kill record advancements.
@@ -17,7 +19,7 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 
 ## How it works
 
-The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records and the migration (core mod). Everything else still runs in the scripts.
+The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records, the migration and the spawn filter (core mod). Ambushes and the beast pit still run in the scripts.
 
 ### Data (core mod)
 
@@ -62,13 +64,15 @@ Hidden advancements `avaloria:beat_<entity path>` (no `display`, so no toast and
 
 ### Spawn filter
 
+Core mod: `SpawnFilter`. The lists come from `boss_restrictions.json` and the ambush files. Changed in the port: rare Luminous variants never spawn naturally and always get the egg/command bypass; only normal variants keep the unlock check, against the rare variant's kill record (`KillRecords.hasKilled`). Entities loaded from disk are never filtered (the script also filtered those). Script behaviour:
+
 1. On Forge `MobSpawnEvent.FinalizeSpawn` (KubeJS `checkSpawn`), only for ambush and ritual-only bosses: a `SPAWN_EGG` or `COMMAND` spawn gets ForgeData `allow_boss_spawn=true`; any other spawn type is cancelled.
 2. On `EntityJoinLevelEvent` (KubeJS `spawned`, which also sees entities loaded from disk): entities with `allow_boss_spawn` pass. Banned, ritual-only and ambush bosses are cancelled. A Luminous type (either side of a pair) is cancelled unless a player within ±128 x, ±64 y, ±128 z has killed its rare variant (`beasts_killed[uuid][rare]`, where `rare` is the pair's rare side, or the type itself).
 3. Luminous types never get the egg/command bypass, so their spawn eggs are blocked until unlocked.
 
 ### Managed spawner
 
-`global.spawnCustomBoss(level, id, x, y, z)`: creates the entity, positions it, sets `allow_boss_spawn`, calls `Mob.finalizeSpawn(level, difficulty, EVENT, null, null)` directly (no Forge event; Skyvern builds its body parts there), then `addFreshEntity`. Returns the entity, or null on any failure.
+Core mod: `ManagedSpawner.spawn` (same steps). Script: `global.spawnCustomBoss(level, id, x, y, z)`: creates the entity, positions it, sets `allow_boss_spawn`, calls `Mob.finalizeSpawn(level, difficulty, EVENT, null, null)` directly (no Forge event; Skyvern builds its body parts there), then `addFreshEntity`. Returns the entity, or null on any failure.
 
 ### Kill records
 
@@ -144,6 +148,7 @@ The scripts still use their own constants until their part is ported.
 
 ## Changes
 
+- 2026-12-20: Core mod: spawn filter and managed spawner; removed from `boss_filter.js` (the script keeps `global.spawnCustomBoss` for its ambushes and the beast pit). Rare Luminous variants no longer spawn naturally; their eggs and `/summon` always work. Tested headless: pass, joined after 58 s. `/summon` counted with `execute if entity`: `luminous_beasts:yeti` with `{}` and without NBT blocked, allowed after `/advancement grant ... avaloria:beat_arid_yeti`; `opposing_force:guzzler` blocked with `{}`, allowed without; `luminous_beasts:arid_yeti` blocked with `{}`, allowed without (`Allowed luminous_beasts:arid_yeti from COMMAND`). Natural spawns need ticking and weren't tested. 764 ERROR lines.
 - 2026-12-20: Core mod: datapack `datapacks/avaloria_core/` (9 ambushes, 14 beast summons, restrictions, settings, 26 kill record advancements), loaders, criterion `avaloria:boss_killed`, kill credit and the migration of old KubeJS records. The scripts still run everything else and keep writing their own records. Tested headless (`./run-pack.sh --headless --world "New World"`): pass, joined after 160 s, log shows `Loaded 9 ambushes`, `Loaded 14 beast_summons` and both single files; with a fake `kubejs_persistent_data.nbt` (Guzzler and Ignathos grid records, a scarecrow `beasts_killed` entry) the player got `avaloria:beat_guzzler` and `avaloria:beat_the_scarecrow` but not `beat_ignathos`; `/summon` a Skyvern plus `/damage ... by Developer` granted `avaloria:beat_skyvern`. 764 ERROR lines, none from the change.
 - 2026-12-20: Recorded what `boss_filter.js` and `beast_summoning.js` do, before porting them to the core mod. Read from code; not run.
 
@@ -151,8 +156,8 @@ The scripts still use their own constants until their part is ported.
 
 Bugs found while reading (ported unchanged, to be fixed separately):
 
-- `/summon <boss> ~ ~ ~ {nbt}` skips `FinalizeSpawn`, so it gets no bypass and an ambush boss summoned with NBT is blocked.
-- Luminous spawn eggs are blocked until the rare variant is unlocked.
+- `/summon <boss> ~ ~ ~ {nbt}` skips `FinalizeSpawn`, so it gets no bypass: ambush, ritual-only and rare Luminous bosses summoned with NBT are blocked. `/summon` still prints `Summoned new ...`, because vanilla ignores the failed add.
+- Normal Luminous variants' spawn eggs and `/summon` are blocked until the rare variant is unlocked (rare variants' are allowed since the port).
 - The beast pit's "block below must be solid" check reads properties KubeJS's block wrapper doesn't have, so it never rejects anything: land summons can pick a spot in mid-air.
 - The playsound at cinematic tick 95 uses the invalid source `host`, so it never plays.
 - `/checkbiometags id` takes a plain string (an unquoted `:` fails to parse) and looks up a `Biome`, not a holder, so it always reports no tags.
