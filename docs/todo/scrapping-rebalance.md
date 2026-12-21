@@ -4,7 +4,7 @@ Move armor scrapping from KubeJS into the core mod and make it always return les
 
 - **Feature:** `scrapping` (new; create `docs/features/scrapping.md`)
 - **Added:** 2026-11-28
-- **Progress:** 7/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 7/10 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -34,6 +34,8 @@ Settled on 2026-11-28. Change them here if the plan changes.
 | Unpacking | Inferred: the bundle unpacks in `Item#inventoryTick` on the server (mirrors the old `PlayerEvents.inventoryChanged` listener: whenever it is in the inventory). |
 | Unbreaking | Inferred: hammer wear uses `setDamageValue`, so Unbreaking doesn't reduce it (mirrors the decision that a hammer has exactly `hammer_uses` uses). |
 | Other routes | Inferred: only crafting and `monsterexpansion:foundry` recipes are read; armor made another way is out of scope (mirrors the Material costs decision). |
+| Bone chestplate gem | Drop the gem `philipsruins:broken_bone` (mod not installed) from the bone chestplate recipe in `kubejs/server_scripts/armor.js`, so the main material fills that slot. Settled 2026-12-20. |
+| Meteordrive tooltip | Change the "Never breaks" line on `foolish:meteordrive_hammer` so it matches scrapping using it up (e.g. via a lang override or a tooltip event in the core mod). Settled 2026-12-20. |
 
 ## Steps
 
@@ -49,6 +51,7 @@ Settled on 2026-11-28. Change them here if the plan changes.
 - [x] Show scrapping in JEI (same plugin as [jei-compat-foundry-transfer](jei-compat-foundry-transfer.md)).
 - [x] Reword the scrapping quest text in `config/ftbquests/quests/chapters/armor.snbt`.
 - [x] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
+- [ ] Drop the bone chestplate gem and change the meteordrive hammer's "Never breaks" tooltip (Decisions); headless test.
 
 ## Files
 
