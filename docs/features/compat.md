@@ -23,9 +23,9 @@ None.
 
 ## Changes
 
-- 2026-12-20: Moved from `config/paxi/datapacks/avaloria_compat/` and `config/paxi/resourcepacks/avaloria_compat/` (loaded by [Paxi](paxi.md)) to `datapacks/avaloria_compat/` and `resourcepacks/avaloria_compat/` (loaded by packfinder), unchanged. The resource pack moved from the middle of Paxi's alphabetical order to the top. Headless test with `New World`: `/datapack list` ends with `[avaloria_compat], [dont-unzip-more-armor-trims-datapack.zip]`, and `/recipe give Developer legionary:golden_cupric_lantern` answers `Unknown recipe`, so the datapack filter applies. The resource pack fixes were not checked in a running client.
+- 2026-12-20: Moved from `config/paxi/datapacks/avaloria_compat/` and `config/paxi/resourcepacks/avaloria_compat/` (loaded by Paxi) to `datapacks/avaloria_compat/` and `resourcepacks/avaloria_compat/` (loaded by packfinder), unchanged. The resource pack moved from the middle of Paxi's alphabetical order to the top. Headless test with `New World`: `/datapack list` ends with `[avaloria_compat], [dont-unzip-more-armor-trims-datapack.zip]`, and `/recipe give Developer legionary:golden_cupric_lantern` answers `Unknown recipe`, so the datapack filter applies. The resource pack fixes were not checked in a running client.
 
 ## Gotchas
 
 - `filter` blocks only hide files of packs *below*. Keep both packs on top (the resource pack last in packfinder's `loadOrder`).
-- Paxi and packfinder both give the datapack the ID `avaloria_compat`, so worlds created under Paxi keep it without a warning.
+- The datapack ID `avaloria_compat` is the one Paxi (the pack loader before packfinder) gave it, so older worlds keep it without a warning.

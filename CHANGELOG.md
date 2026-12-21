@@ -19,3 +19,5 @@ Newest first. One line per player-visible change, starting with the feature name
 - core: new core mod `avaloria` (`mods/avaloria-1.0.0.jar`). It only logs on load and hosts the dev command listener; no gameplay change.
 
 ### Removed:
+
+- packfinder: Paxi (`Paxi-1.20-Forge-4.0.jar`) is no longer part of the pack; packfinder loads all datapacks and resource packs. YUNG's API stays (YUNG's Bridges needs it).

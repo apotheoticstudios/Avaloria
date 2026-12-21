@@ -1,10 +1,10 @@
 # packfinder-migrate-from-paxi
 
-Replace Paxi with our own packfinder mod, so the in-house packs live in the template's `datapacks/` and `resourcepacks/` folders and third-party resource packs are loaded straight from `resourcepacks/`. That removes the second, out-of-date copy of each resource pack in `config/paxi/resourcepacks/` (see [paxi](../features/paxi.md#gotchas)).
+Replace Paxi with our own packfinder mod, so the in-house packs live in the template's `datapacks/` and `resourcepacks/` folders and third-party resource packs are loaded straight from `resourcepacks/`. That removes the second, out-of-date copy of each resource pack in `config/paxi/resourcepacks/`.
 
 - **Feature:** `packfinder` ([doc](../features/packfinder.md))
 - **Added:** 2026-11-28
-- **Progress:** 7/11 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 10/11 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Steps
 
@@ -13,12 +13,12 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - [x] Move the third-party datapack `dont-unzip-more-armor-trims-datapack` to `datapacks/`; pick zip or folder, not both. Do the same for the `[No Glow Version] More Armor Trim Materials` resource pack.
 - [x] Write `config/packfinder/resourcepack_order.json` (and `datapack_order.json` if any packs share paths), carrying over any priorities that matter from the Paxi setup.
 - [x] Build packfinder and track its jar (`mods/packfinder-1.4.0.jar`, `!mods/packfinder-*.jar` in `.gitignore`). Done 2026-12-20; packfinder stays in `SKIP_MODS` in `publish.sh` because upstream publishes it.
-- [ ] **User:** remove Paxi (`mods/Paxi-1.20-Forge-4.0.jar`) in the CurseForge app. Keep YUNG's API (`YungsBridges` needs it). Then delete `config/paxi/` (only the two empty order files are left).
-- [ ] `./fetch.sh --generate` and commit `mods.json` (adds `packfinder-1.4.0.jar` as `repo`, drops Paxi).
+- [x] **User:** remove Paxi (`mods/Paxi-1.20-Forge-4.0.jar`) in the CurseForge app. Keep YUNG's API (`YungsBridges` needs it). Then delete `config/paxi/` (only the two empty order files are left). Paxi removed by the user and `config/paxi/` deleted 2026-12-20.
+- [x] `./fetch.sh --generate` and commit `mods.json` (adds `packfinder-1.4.0.jar` as `repo`, drops Paxi).
 - [x] Point `python/worldgen/generate_structure_biome_compat.py` at `datapacks/` instead of `config/paxi/datapacks/`.
 - [x] Headless smoke test (`./run-pack.sh --headless --world "<save>"`): `[PackFinder]` lines in `logs/latest.log`, no missing-pack warnings, the compat datapack overrides apply (`/datapack list`).
 - [ ] Test in a running client: resource packs listed and in order (F3+T), the compat resource pack filters still hide the broken models.
-- [ ] Update docs: delete `docs/features/paxi.md` and its index and feature map rows, update packfinder.md, resource-packs.md, core.md, data-map.md, feature-map.md, README.md, AGENTS.md ("Where things go"), `publish.sh` (`DP`/`RP`), and the CHANGELOG. Everything but the paxi.md deletion and the `config/paxi/` mentions done 2026-12-20; those wait for Paxi's removal.
+- [x] Update docs: delete `docs/features/paxi.md` and its index and feature map rows, update packfinder.md, resource-packs.md, core.md, data-map.md, feature-map.md, README.md, AGENTS.md ("Where things go"), `publish.sh` (`DP`/`RP`), and the CHANGELOG. Everything but the paxi.md deletion and the `config/paxi/` mentions done 2026-12-20; those done after Paxi's removal, 2026-12-20.
 
 ## Files
 
@@ -45,6 +45,8 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - 2026-12-20: Inferred: no `datapack_order.json`. `datapacks/avaloria_compat` and the armor trim datapack share no path, and no `kubejs/data/` file shares a path with `avaloria_compat` (the KubeJS data shares the `epic` and `grim_kingdoms` namespaces, but not files).
 - 2026-12-20: Inferred: the compat packs get their own feature `compat` (`docs/features/compat.md`), named after the pack's area (mirrors the `avaloria_<area>` naming in AGENTS.md), so they don't stay under `paxi`.
 - 2026-12-20: Works before and after Paxi's removal: Paxi recreates `config/paxi/datapacks/` and `config/paxi/resourcepacks/` empty at launch and loads nothing from them, so no pack loads twice. The two empty order files stay tracked until Paxi is removed, so Paxi doesn't recreate them as untracked files.
+
+- 2026-12-20: Steps 6, 7 and 11 after the user removed Paxi: `config/paxi/` and `docs/features/paxi.md` deleted, Paxi dropped from `mods.json`, the remaining current-state Paxi mentions reworded (dated Changes entries, `CHANGELOG.md` history and the upstream `mod-src/packfinder/` files left as they are). `user-prefs.json` (the CurseForge app's export selection) still lists `config/paxi` paths; left alone, since the app writes it. Headless test with `New World`: pass, joined after 125 s, no `Paxi` lines, `/datapack list` ends with `[avaloria_compat], [avaloria_core], [dont-unzip-more-armor-trims-datapack.zip]`, 764 ERROR lines (765 before), 710 of them `citresewn`. Only step 10 (running client) is left.
 
 ## Open questions
 

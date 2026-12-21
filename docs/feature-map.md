@@ -36,7 +36,6 @@ Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both lo
 | fetch | `fetch.sh`, `mods.json`, `tools/fetch/` (Rust), `THIRD_PARTY_NOTICES.md` | Downloads and verifies `mods/` and `resourcepacks/` from the manifest; `--generate` rewrites it. |
 | resource-packs | `RP/*.zip`, `RP/[No Glow Version] More Armor Trim Materials/` | Third-party resource packs: fetched into `RP/` and loaded from there by packfinder. |
 | packfinder | `config/packfinder/resourcepack_order.json` | Resource pack priority and exclusions. |
-| paxi | `config/paxi/` | Paxi's empty order files. Paxi is installed but loads nothing; to be removed in the CurseForge app ([todo](todo/packfinder-migrate-from-paxi.md)). |
 | mod-configs | `config/`, `defaultconfigs/` | Mod settings. |
 | main-menu | `config/fancymenu/`, `config/drippyloadingscreen/` | Title screen and loading screen. _todo_ doc. |
 | shaderpacks | `shaderpacks/` | Shader packs and their settings. _todo_ doc. |

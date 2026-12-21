@@ -6,7 +6,7 @@ Settings for third-party mods.
 
 - `config/`: mod settings
 - `defaultconfigs/`: server config defaults copied into new worlds
-- `config/packfinder/`: resource pack order ([packfinder](packfinder.md)); `config/paxi/`: Paxi's unused order files ([paxi](paxi.md))
+- `config/packfinder/`: resource pack order ([packfinder](packfinder.md))
 
 ## How it works
 
