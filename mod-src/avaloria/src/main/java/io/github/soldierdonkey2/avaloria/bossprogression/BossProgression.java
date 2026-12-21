@@ -21,7 +21,9 @@ public final class BossProgression {
         bus.addListener(BossData::onAddReloadListeners);
         bus.addListener(SpawnFilter::onFinalizeSpawn);
         bus.addListener(SpawnFilter::onJoinLevel);
-        bus.addListener(KillRecords::onLivingDeath);
+        bus.addListener(BossCredit::onLivingDamage);
+        bus.addListener(BossCredit::onLivingDeath);
+        bus.addListener(BossCredit::onPlayerLoggedIn);
         bus.addListener(BossBars::onJoinLevel);
         bus.addListener(BossBars::onLivingDeath);
         bus.addListener(BossBars::onServerTick);

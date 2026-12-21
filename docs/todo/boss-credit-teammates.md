@@ -4,7 +4,7 @@ Credit teammates for every boss kill. Most progression is recorded only for the 
 
 - **Feature:** `boss-credit` (new; create `docs/features/boss-credit.md`)
 - **Added:** 2026-11-29
-- **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 1/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -25,7 +25,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 ## Steps
 
 - [ ] List every place that credits one player for a boss kill and record it in the feature doc.
-- [ ] Core mod: track every player who damages a listed boss, counting projectiles, summons, pets and mounts, and, when it dies, grant its hidden advancement, holding it in a pending list for offline players. Add the boss list datapack, reusing the advancement files the port created. Also grant `theinkarena:blot_defeated` for pet and mount damage, and credit the summoner when a summoned beast had no damager.
+- [x] Core mod: track every player who damages a listed boss, counting projectiles, summons, pets and mounts, and, when it dies, grant its hidden advancement, holding it in a pending list for offline players. Add the boss list datapack, reusing the advancement files the port created. Also grant `theinkarena:blot_defeated` for pet and mount damage, and credit the summoner when a summoned beast had no damager.
 - [ ] After [boss-progression-port-to-core](boss-progression-port-to-core.md), use the credit for ambush prerequisites and Luminous beast unlocks in the core mod, and switch the quest book's boss kill tasks to advancement tasks.
 - [ ] Use the same system for the unlocks in other todos that have landed: [Ink Arena](ftb-quests-group-ink-arena.md), [True Azazel](ftb-quests-azazel-true-form.md) and the [Nether gate](nether-gate-progression.md).
 - [ ] Test with two players: killer and helper (on one quest team and on two), a teammate who didn't fight, damage through a pet or mount, a player who dies or disconnects mid-fight, and an existing world. Headless smoke test.
@@ -53,3 +53,12 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-11-29: Storage: chose a hidden advancement per boss over a core mod world data table (needs its own commands) and data on each player (hard to read offline). It matches `avaloria:beat_ignathos` and can be fixed with `/advancement`.
 - 2026-11-29: Advancement tasks complete once their quest is available if the player already holds the advancement, so a boss beaten early should count later. Not tested; check it against [ftb-quests-miniboss-counts](ftb-quests-miniboss-counts.md) and [boss-guidance-title-popups](boss-guidance-title-popups.md).
 - 2026-11-29: The port now stores kills as advancements and converts old records, so those parts moved to [boss-progression-port-to-core](boss-progression-port-to-core.md).
+- 2026-12-20: Step 2 done ahead of step 1, in [ftb-quests-group-ink-arena](ftb-quests-group-ink-arena.md), so Ignathos credit needs no special code. `BossCredit` and `PendingCredit` in `bossprogression/`, `boss_credit.json` in `datapacks/avaloria_core/data/avaloria/`; tested headless ([boss-credit](../features/boss-credit.md#changes)). Left for the next agent: step 1 (list credit sites), the missing `beat_*` files and the kill-task conversion (step 3), steps 4–6.
+- 2026-12-20: Inferred: the tracked boss list is every entity type with a kill record advancement plus the `direct_awards` keys, so adding a `beat_*` file tracks a boss (mirrors `KillRecords`'s advancement index in `bossprogression/KillRecords.java`).
+- 2026-12-20: Inferred: damagers are stored on the boss as ForgeData `AvaloriaDamagers` (int-array UUIDs), so they survive unloads (mirrors the ForgeData keys `IsBeastSummon`/`SummonerUUID` in `KillRecords`).
+- 2026-12-20: Inferred: resolver chain, max 4 steps: player (not a `FakePlayer`), `OwnableEntity` owner (UUID if the owner is offline), player controlling a mount, `TraceableEntity` owner (mirrors the research brief's damage-path findings).
+- 2026-12-20: Inferred: credited set = damagers + the resolved killer + the resolved `getKillCredit()`; only if that is empty does a beast pit summon credit its `SummonerUUID`, online or not (mirrors `beast_summoning.js`'s summoner fallback, now in `KillRecords.creditedPlayer`, removed).
+- 2026-12-20: Inferred: the Blot keeps `theinkarena:blot_defeated` through a `direct_awards` map in `data/avaloria/boss_credit.json` (`{"theinkarena:blot": ["theinkarena:blot_defeated"]}`), granting every remaining criterion (mirrors the single-file loaders in `bossprogression/data/BossData.java`).
+- 2026-12-20: Inferred: pending credit is overworld `SavedData` `avaloria_boss_credit` (UUID → entity types), applied on `PlayerLoggedInEvent` with the current `beat_*` files and `direct_awards` (mirrors `KubeJsRecordMigration.onPlayerLoggedIn`).
+- 2026-12-20: Inferred: a tamed boss (an `OwnableEntity` with an owner) records no damage and credits nobody, not even its killer.
+- 2026-12-20: Inferred: `BossCredit.creditDamagers(LivingEntity)` is public, for bosses removed without a death event (True Azazel).

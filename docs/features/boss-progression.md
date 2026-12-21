@@ -7,7 +7,7 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossProgression.java`: registers the listeners below (called from the core mod's constructor).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/`: datapack records and loaders (`BossData`, `Ambush`, `BeastSummon`, `BossRestrictions`, `AmbushSettings`, `BiomeRule`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossKilledTrigger.java`: advancement criterion `avaloria:boss_killed`.
-- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: kill credit and record lookups.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: the kill record trigger and record lookups. Who gets credit: `BossCredit.java` ([boss-credit](boss-credit.md)).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/SpawnFilter.java`: the spawn filter.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/ManagedSpawner.java`: spawns a boss past the filter (was `global.spawnCustomBoss`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/AmbushManager.java`: ambush check, countdown and spawn; Ink Membrane.
@@ -26,12 +26,13 @@ The sections below were written from the two scripts (now deleted) and say where
 
 ### Data (core mod)
 
-`BossData` registers four reload listeners (`AddReloadListenerEvent`), so `/reload` re-reads everything:
+`BossData` registers five reload listeners (`AddReloadListenerEvent`), so `/reload` re-reads everything:
 
 - `data/<ns>/ambushes/<name>.json`, one ambush boss each: `boss`, `biome`, `requires` (advancement IDs), `stage`, `color` (a boss bar colour), `placement` (`ground` default, or `above_canopy` for Skyvern).
 - `data/<ns>/beast_summons/<name>.json`, one beast pit summon each: `entity`, `bait`, optional `catalyst`, `biome`, `radius`, `in_water`, `padding`.
 - `data/avaloria/boss_restrictions.json`: `banned`, `ritual_only`, `variants` (`{"rare": ..., "normal": [...]}`, the Luminous pairs) and `variant_unlock_range` (`horizontal` 128, `vertical` 64).
 - `data/avaloria/ambush_settings.json`: see Config.
+- `data/avaloria/boss_credit.json`: `direct_awards`, see [boss-credit](boss-credit.md).
 
 Biome rules are an ID or, with `#`, a tag (`BiomeRule`). Entries that fail to parse are skipped with a warning naming the file; a missing single file falls back to defaults. The ambush boss list is the set of `boss` fields.
 
@@ -39,7 +40,7 @@ Biome rules are an ID or, with `#`, a tag (`BiomeRule`). Entries that fail to pa
 
 Hidden advancements `avaloria:beat_<entity path>` (no `display`, so no toast and not in the advancement screen), one per boss that progression looks at: every ambush boss and prerequisite (`ink_titan`, `astralis`, `end_knight`, ...) and every rare Luminous variant, 26 in all. Each has one criterion `killed` of type `avaloria:boss_killed` with an `entity` field; that field, not the file name, says which entity it records, because some paths repeat across mods (`luminous_beasts:basalt_executioner` vs `luminous_nether:basalt_executioner`).
 
-`KillRecords` handles `LivingDeathEvent`: the credited player is the killer (`DamageSource.getEntity()` is a player), or for a beast pit summon (`IsBeastSummon`) killed by anything else, its online summoner (`SummonerUUID`). The trigger then completes every kill record advancement for that entity type. One advancement per rare beast serves both its ambush prerequisite and its natural spawn unlock. Lookups: `hasKilled(player, entity)` (any record for that type) and `hasAdvancement(player, id)`. Records can be fixed with `/advancement grant|revoke <player> only avaloria:beat_<boss>`.
+Who is credited is decided by [boss-credit](boss-credit.md): every player who damaged the boss (through pets, mounts and projectiles too), offline ones on their next login; for a beast pit summon nobody damaged, its summoner (`SummonerUUID`). `KillRecords.credit` fires the trigger, which then completes every kill record advancement for that entity type. One advancement per rare beast serves both its ambush prerequisite and its natural spawn unlock. Lookups: `hasKilled(player, entity)` (any record for that type) and `hasAdvancement(player, id)`. Records can be fixed with `/advancement grant|revoke <player> only avaloria:beat_<boss>`.
 
 ### Old KubeJS records (core mod)
 
@@ -102,7 +103,7 @@ Core mod: `AmbushManager.onRightClickItem` (`PlayerInteractEvent.RightClickItem`
 
 ### Beast pit
 
-Core mod: `BeastPit` (`PlayerInteractEvent.RightClickBlock`, server side), same steps and messages; the summons come from `beast_summons/`, the Ignivorus ritual is hardcoded. The cinematic schedules its lightning on `TickScheduler`, and the beast's bar is a `BossBars` bar (red, 60 blocks, `BossBars.BEAST_BAR_RANGE`), re-attached from `IsBeastSummon`/`BeastMobId` when the beast loads from disk. At server start the old `/bossbar` bars `beast_bar_*` are deleted. Kill credit for summons is in `KillRecords` (killer, else the online summoner). In the data the scarecrow's biome is written `#kubejs:wildlife_spawns/temperate_forests`: the script also accepted it without `#`, which no other entry relied on. Script behaviour:
+Core mod: `BeastPit` (`PlayerInteractEvent.RightClickBlock`, server side), same steps and messages; the summons come from `beast_summons/`, the Ignivorus ritual is hardcoded. The cinematic schedules its lightning on `TickScheduler`, and the beast's bar is a `BossBars` bar (red, 60 blocks, `BossBars.BEAST_BAR_RANGE`), re-attached from `IsBeastSummon`/`BeastMobId` when the beast loads from disk. At server start the old `/bossbar` bars `beast_bar_*` are deleted. Kill credit for summons is in [boss-credit](boss-credit.md) (damagers, else the summoner). In the data the scarecrow's biome is written `#kubejs:wildlife_spawns/temperate_forests`: the script also accepted it without `#`, which no other entry relied on. Script behaviour:
 
 Right-clicking `luminous_beasts:beast_pit` with the main hand. All messages go to the action bar.
 

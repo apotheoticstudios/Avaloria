@@ -33,6 +33,7 @@ public final class BossData {
     private static volatile BossRestrictions restrictions = BossRestrictions.EMPTY;
     private static volatile Derived derived = Derived.of(BossRestrictions.EMPTY, List.of());
     private static volatile AmbushSettings settings = AmbushSettings.DEFAULT;
+    private static volatile BossCreditSettings credit = BossCreditSettings.EMPTY;
 
     /** Lookups computed once per reload. */
     public record Derived(Set<ResourceLocation> banned, Set<ResourceLocation> ritualOnly, Set<ResourceLocation> ambushBosses,
@@ -57,6 +58,7 @@ public final class BossData {
     public static BossRestrictions restrictions() { return restrictions; }
     public static Derived derived() { return derived; }
     public static AmbushSettings settings() { return settings; }
+    public static BossCreditSettings credit() { return credit; }
 
     public static void onAddReloadListeners(AddReloadListenerEvent event) {
         event.addListener(new EntryLoader<>("ambushes", Ambush.CODEC, list -> {
@@ -69,6 +71,7 @@ public final class BossData {
             derived = Derived.of(r, ambushes);
         }));
         event.addListener(new SingleFileLoader<>("ambush_settings.json", AmbushSettings.CODEC, AmbushSettings.DEFAULT, s -> settings = s));
+        event.addListener(new SingleFileLoader<>("boss_credit.json", BossCreditSettings.CODEC, BossCreditSettings.EMPTY, c -> credit = c));
     }
 
     /** One JSON file per entry in `data/<ns>/<folder>/`; entries sorted by file ID. */

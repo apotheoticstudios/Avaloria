@@ -64,3 +64,4 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-12-20: Inferred: no creative/operator bypass; operators grant `avaloria:beat_ignathos` instead (mirrors the kill records, which are fixed with `/advancement`).
 - 2026-12-20: Inferred: Ignathos credit uses the general `BossCredit` damage tracker (boss-credit step 2, built here), so `beat_ignathos` needs no Ignathos-specific code (mirrors the research brief's orchestrator decision).
 - 2026-12-20: Step 3, lock part, done and tested headless (see [dimension-locks](../features/dimension-locks.md#changes)).
+- 2026-12-20: Ignathos credit via the general tracker landed ([boss-credit](../features/boss-credit.md)): every player who damaged an Ignathos gets `avaloria:beat_ignathos`, offline ones on login. Tested headless.

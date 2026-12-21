@@ -18,7 +18,7 @@ The quest book (FTB Quests): chapters in SNBT, one file per chapter, with all qu
 - `quest_links: [{id, linked_quest, x, y}]` shows a quest from another chapter.
 - `images: [...]` are decorations; an image with `entity_vis_enabled: true` renders an entity.
 - Text (`title`, `subtitle`, `description`) is inline, with `&` colour codes. There is no `lang/` folder.
-- Kill tasks (`type: "kill"`) credit the killer's quest team. Advancement tasks (`type: "advancement"`, `advancement`, `criterion: ""`) complete for anyone holding the advancement, so they follow the core mod's kill records ([boss-progression](boss-progression.md#kill-records-core-mod)).
+- Kill tasks (`type: "kill"`) credit the killer's quest team. Advancement tasks (`type: "advancement"`, `advancement`, `criterion: ""`) complete for anyone holding the advancement, so they follow the core mod's shared credit ([boss-credit](boss-credit.md)).
 
 ### Ink Arena chain (Act I)
 
