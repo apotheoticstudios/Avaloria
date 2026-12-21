@@ -6,6 +6,8 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Features:
 
+- villager-qol: sneak and right-click an adult villager with an empty hand to pick it up as an item, then right-click a block to set it down. It keeps its profession, level, trades, prices and cure discounts, and forgets its bed and workstation. The item doesn't burn or despawn. Sneak-right-click no longer opens trades.
+- villager-qol: zombie villagers made from villagers, and those placed in abandoned villages and other structures, never despawn (also after they pick up an item). Naturally spawned ones still do.
 - villager-qol: new mod Trade Cycling (`trade-cycling-forge-1.20.1-1.0.7.jar`): a villager you haven't traded with yet can reroll its offers with the arrow button in its trade screen (or the C key).
 - potions: JEI has information pages on crafted potions and on Nether Wart and Brown Mushroom explaining raw potions, upgrades, splash and lingering conversions and fermenting.
 - boss-guidance: after each boss stage, a title (with a sound and a copy in chat) tells you what to do next: where the next boss hunts, which beasts to summon, where to go. Each popup shows once per player, only once you've beaten what that stage needs, and never during the ending. On an existing world, the popups for stages you already finished show once on your first login.

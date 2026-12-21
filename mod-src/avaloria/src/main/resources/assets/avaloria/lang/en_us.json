@@ -20,5 +20,11 @@
   "jei.avaloria.potion.ferment.1": "Fermenting makes a potion usable and locks it: it can't be upgraded or converted afterwards.",
   "jei.avaloria.potion.ferment.2": "At a crafting table, put a stack of identical raw potions (up to 16) and one Nether Wart or Brown Mushroom anywhere in the grid. The whole stack ferments for that one item.",
   "jei.avaloria.potion.ferment.3": "Holding a fermented potion in your offhand slowly lengthens its stored duration, up to double after 5 minutes. It gives no effect until you drink or throw it. Healing, Saturation and Harming don't grow.",
-  "jei.avaloria.potion.ferment.4": "Each potion keeps its own growth: one you swap in starts from where it left off."
+  "jei.avaloria.potion.ferment.4": "Each potion keeps its own growth: one you swap in starts from where it left off.",
+  "item.avaloria.villager": "Villager",
+  "tooltip.avaloria.villager.profession": "%s · %s",
+  "tooltip.avaloria.villager.place": "Right-click a block to set it down",
+  "tooltip.avaloria.villager.empty": "Empty",
+  "message.avaloria.villager.busy": "This villager is busy",
+  "message.avaloria.villager.blocked": "Not enough room here"
 }

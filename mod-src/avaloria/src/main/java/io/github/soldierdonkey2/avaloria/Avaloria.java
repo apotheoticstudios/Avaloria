@@ -5,6 +5,7 @@ import io.github.soldierdonkey2.avaloria.bossprogression.BossProgression;
 import io.github.soldierdonkey2.avaloria.dimensionlocks.DimensionLocks;
 import io.github.soldierdonkey2.avaloria.remote.DevRcon;
 import io.github.soldierdonkey2.avaloria.scrapping.Scrapping;
+import io.github.soldierdonkey2.avaloria.villagerqol.VillagerQol;
 import com.mojang.logging.LogUtils;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
@@ -18,7 +19,8 @@ import org.slf4j.Logger;
  * run-pack's single-player command listener. See docs/features/core.md; boss progression is in
  * {@code bossprogression/} (docs/features/boss-progression.md), scrapping in {@code scrapping/}
  * (docs/features/scrapping.md), dimension locks in {@code dimensionlocks/} (docs/features/dimension-locks.md),
- * boss guidance popups in {@code bossguidance/} (docs/features/boss-guidance.md).
+ * boss guidance popups in {@code bossguidance/} (docs/features/boss-guidance.md), villager pickup and
+ * persistent zombie villagers in {@code villagerqol/} (docs/features/villager-qol.md).
  */
 @Mod(Avaloria.MOD_ID)
 public class Avaloria {
@@ -28,6 +30,7 @@ public class Avaloria {
     public Avaloria() {
         BossProgression.register(FMLJavaModLoadingContext.get().getModEventBus());
         Scrapping.register(FMLJavaModLoadingContext.get().getModEventBus());
+        VillagerQol.register(FMLJavaModLoadingContext.get().getModEventBus());
         DimensionLocks.register();
         BossGuidance.register();
         if (FMLEnvironment.dist == Dist.CLIENT) {
