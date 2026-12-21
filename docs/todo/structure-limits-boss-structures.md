@@ -6,11 +6,15 @@ Stop Foolish boss structures generating in the overworld, and remove the empty d
 - **Added:** 2026-11-28
 - **Progress:** 0/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Which Foolish structures count.** Recommended: the eight quest bosses' structures (`foolish:scarlant_colony`, `ashen_temple`, `archaic_library`, `abandoned_bunker`, `kappa_kolosseum`, `sacilite_palace`, `thunder_tower`, `plateau_garden`) plus any other structure holding one of those bosses (check `foolish:sacilic_den`). Decide separately on minor arenas such as `rattling_arena` and `wendigo_ritual`.
-- **Which dragon structures go.** Recommended: remove `saintsdragons:ignivorus_roost` and `saintsdragons:varasuchus_roost`; keep `ivy_house` (dragon merchant) and `draconian_nucleus`.
+Settled on 2026-12-20. Change them here if the plan changes.
 
+| Topic | Decision |
+| --- | --- |
+| Which Foolish structures | Only the eight quest-boss structures, allowed only in `foolish:stellar_hollow`: `foolish:scarlant_colony`, `plateau_garden`, `sacilite_palace`, `archaic_library`, `thunder_tower`, `ashen_temple`, `kappa_kolosseum`, `abandoned_bunker`. No other structure holds those bosses; minor ones (`sacilic_den`, `rattling_arena`, ...) stay. Never list overworld-native ones (`wendigo_ritual`, `explorers_house`, `stellar_portal_structure`, ...). |
+| Dragon nests | Set `ignivorusSpawningEnabled` and `varasuchusSpawningEnabled` to `false` (removes both roosts everywhere, Stellar Hollow included). Delete `kubejs/data/saintsdragons/tags/worldgen/biome/has_igni_roost.json` and the two roost entries in `config/structurify.json`. Keep `ivy_house` and `draconian_nucleus`. The ambush and ritual still spawn their dragons through `ManagedSpawner`. |
+| Hook | Inferred: filter `ChunkGeneratorStructureState.possibleStructureSets` per dimension from a `ServerLevel.<init>` mixin, using an allowlist in `datapacks/avaloria_core/data/avaloria/structure_limits.json` (`only_in`). `/locate` and Explorer's Compass then report not found. Changes need a restart (mirrors saintsdragons' `ChunkGeneratorStructureStateMixin`). |
 ## Steps
 
 - [ ] Core mod: block listed structures in listed dimensions, from a JSON list in `datapacks/avaloria_core/`.
@@ -36,3 +40,6 @@ Stop Foolish boss structures generating in the overworld, and remove the empty d
 - 2026-11-28: Likely cause of empty nests: `boss_filter.js` cancels Varasuchus and Ignivorus spawns that the pack didn't start, including the ones placed with the structure.
 - 2026-11-28: Rejected: removing the Biome Replacer rules, which would change overworld terrain.
 - 2026-11-28: Chunks already generated keep their structures.
+- 2026-12-20: Correction: Structurify adds `whitelisted_biomes` to the default biomes, so Ashen Temple and Kappa Kolosseum do generate in the Stellar Hollow; the overrides only add overworld spots.
+- 2026-12-20: Which structures: chose the eight boss structures over all Hollow-biome Foolish structures (more thematic, less overworld variety).
+- 2026-12-20: Nests: chose the saintsdragons spawning toggles over blocking the roosts only in the overworld through the core mod list.
