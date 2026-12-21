@@ -6,12 +6,18 @@ After a boss dies, show an on-screen title that tells the player what to do next
 - **Added:** 2026-11-28
 - **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Trigger.** Recommended: an auto-claimed FTB Quests command reward on each boss quest that runs `/title`. It follows team progress and quest order, needs no code, and also covers fights that fire no death event (both Azazel forms). Alternative: a core mod death listener with a JSON list, which also fires for kills made out of order.
-- **Who sees it.** Recommended: every member of the quest team.
-- **Partial stages.** When more kills are needed (for example one of two), recommended: say how many are left through the next quest's text and show the popup only when the stage completes.
-- **Existing worlds.** Auto-claimed rewards on already completed quests all fire at once. Recommended: accept it, since there is no release to protect yet; otherwise decide how to skip them.
+Settled on 2026-12-20. Change them here if the plan changes. Research facts for implementing: `four-todos-brief` in the orchestrator scratchpad (summarised in Notes where needed).
+
+| Topic | Decision |
+| --- | --- |
+| Trigger | Auto-claimed, invisible FTB Quests command rewards (`elevate_perms:true`, `team_reward:false`) that run a new core mod command `/avaloria guidance <player> <id>`. It reads `datapacks/avaloria_core/data/avaloria/boss_guidance/<id>.json`: title, subtitle, chat copy, sound, `delay_ticks`, the shared `requires`/`requires_any`, and `once` (stored on the player). Delay through the core mod `TickScheduler`. |
+| Who sees it | Every online member of the quest team (a non-team reward is claimed by each member). |
+| Partial stages | The popup shows only once its stage's requirements are met, once per player, so the same reward can sit on every contributing quest (9 beasts, 2 dragons, ...). |
+| Existing worlds | Accept the burst of popups for finished stages on first login. |
+| Delay | Inferred: 80 ticks. |
+| Endings | Inferred: no popup on the Ignivorus or heart quests; the command skips players with `fantasiaEndingCreditsPending` or the ritual's levitation. |
 
 ## Steps
 
@@ -31,3 +37,5 @@ After a boss dies, show an on-screen title that tells the player what to do next
 ## Notes
 
 - 2026-11-28: The first Azazel and the True Azazel are discarded after their death scenes. See [ftb-quests-azazel-true-form](ftb-quests-azazel-true-form.md).
+- 2026-12-20: Trigger: chose quest rewards calling a core mod command over plain `/title` rewards (no delay, no once, no ending guard) and a death listener (ignores quest order; Azazel forms fire no death event).
+- 2026-12-20: Draft titles per stage are in the orchestrator brief; the implementing agent copies them into the feature doc table for review.
