@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Fixes:
 
+- boss-balance: hits landing on a Monster Expansion monster (Ignathos, Rakoth, Skrythe, Leivekilth) during its attacks are no longer lost when several land close together; all of them apply once the attack ends. Arrows and other projectiles hit these monsters even when they have been stuck for a while.
 - scrapping: the Bone Chestplate recipe no longer has an empty centre slot (it asked for an item from a mod that isn't installed); it takes Heavy Bone there instead.
 - kubejs: the Axolotl, Gatesentry, Plague Doctor and Swampland Folks armor recipes now ask for Axolotl Iron and Treated Leather; a typo had left those slots empty, so the pieces were far too cheap (the Axolotl helmet took one Flowering Azalea).
 - boss-progression: `/checkbiometags id <biome>` accepts IDs like `minecraft:swamp` and lists their tags; it used to fail or report no tags.
