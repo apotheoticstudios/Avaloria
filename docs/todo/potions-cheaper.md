@@ -18,6 +18,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | Offhand effect | Remove the free effect. Keep duration growth while a fermented potion is held in the offhand, capped at ×2 (5 minutes); the timer resets when the held potion changes. |
 | Where the logic lives | Inferred: edit `kubejs/server_scripts/potions.js` in place (existing script); the JEI information pages are a `PotionInfoJei` module in the core mod JEI plugin (`compat/jei/`), text in the core mod `en_us.json` (repo rule: new logic in the mod). |
 | Potion quest | Optional Act I branch after the Ink Titan quest `47E8009EB42D5D94`: Raw potion → Splash/Lingering → Strong → Ferment, each with its crafting layout. Replaces quest `431C8B0D36ED21B0` (Act II) and drops its offhand text. |
+| Offhand timer | Growth progress is stored on each potion stack (`OffhandTicks`), capped at ×2; stacks grown past ×2 before the cap are clamped when used. |
+| Ferment quest task | Weak NBT match on `{IsFermenting:1b}` (the script stores it as a byte). |
 
 ## Steps
 
@@ -44,3 +46,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
   - Ferment: smithing table with 2 nether wart per potion.
 - 2026-12-20: Fermenting before the Nether: chose brown mushroom as a second ferment ingredient over a one-off quest reward of wart and soul sand, and over keeping fermenting Nether-only.
 - 2026-12-20: Offhand: found that the growth was uncapped (13× after an hour), saved onto the stack, and that the free effect applied to splash and lingering potions too.
+- 2026-12-20: Recommended answers accepted by the user.
