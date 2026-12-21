@@ -1,0 +1,11 @@
+# IDE / OS
+.DS_Store
+.idea/
+*.iml
+
+# Gradle build output
+build/
+.gradle/
+bin/
+out/
+run/

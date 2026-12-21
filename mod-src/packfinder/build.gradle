@@ -55,12 +55,16 @@ repositories {
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
 
     // Add dependencies here. Mods on Modrinth (maven.modrinth) need fg.deobf(...) and the matching
     // `content { includeGroup }` repository above. Optional mods: compileOnly, and touch them only behind
     // ModList.isLoaded. Jars in the instance's mods/ folder can be used with
     // compileOnly fileTree(dir: '../../mods', include: 'SomeMod-*.jar') when no maven has them.
 }
+
+tasks.named('test', Test).configure { useJUnitPlatform() }
 
 tasks.named('processResources', ProcessResources).configure {
     var replaceProperties = [
@@ -78,6 +82,7 @@ tasks.named('processResources', ProcessResources).configure {
 }
 
 tasks.named('jar', Jar).configure {
+    from('LICENSE')
     manifest {
         attributes([
                 'Specification-Title'     : mod_id,

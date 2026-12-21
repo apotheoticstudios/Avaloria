@@ -14,7 +14,7 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - [ ] Write `config/packfinder/resourcepack_order.json` (and `datapack_order.json` if any packs share paths), carrying over any priorities that matter from the Paxi setup.
 - [ ] Build packfinder (`cd mod-src/packfinder && ./gradlew build`), remove `packfinder` from `SKIP_MODS` in `publish.sh`, and add `!mods/packfinder-*.jar` back to `.gitignore`.
 - [ ] Remove Paxi (`mods/Paxi-1.20-Forge-4.0.jar`) in the CurseForge app, and YUNG's API if no other mod needs it. Delete `config/paxi/`.
-- [ ] `./fetch.sh --generate` and commit `mods.json` (adds `packfinder-1.0.0.jar` as `repo`, drops Paxi).
+- [ ] `./fetch.sh --generate` and commit `mods.json` (adds `packfinder-1.4.0.jar` as `repo`, drops Paxi).
 - [ ] Point `python/worldgen/generate_structure_biome_compat.py` at `datapacks/` instead of `config/paxi/datapacks/`.
 - [ ] Headless smoke test (`./run-pack.sh --headless --world "<save>"`): `[PackFinder]` lines in `logs/latest.log`, no missing-pack warnings, the compat datapack overrides apply (`/datapack list`).
 - [ ] Test in a running client: resource packs listed and in order (F3+T), the compat resource pack filters still hide the broken models.
@@ -25,7 +25,7 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - `config/paxi/`
 - `datapacks/`, `resourcepacks/`
 - `config/packfinder/resourcepack_order.json`
-- `mod-src/packfinder/`, `mods/packfinder-1.0.0.jar`
+- `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar`
 - `mods.json`, `.gitignore`, `publish.sh`
 - `python/worldgen/generate_structure_biome_compat.py`
 - `docs/features/paxi.md`, `docs/features/packfinder.md`, `docs/features/resource-packs.md`, `docs/features/core.md`, `docs/data-map.md`, `docs/feature-map.md`, `docs/README.md`, `README.md`, `AGENTS.md`
