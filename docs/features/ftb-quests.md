@@ -96,6 +96,7 @@ None.
 - 2026-12-21: In-game test passed (checked by the user): the Ink Arena chain ends with the Blot, and the Stellar Hollow lock and Ignathos credit work with two players. Closed the todo `docs/todo/ftb-quests-group-ink-arena.md`.
 - 2026-12-21: In-game test passed (checked by the user): the True Azazel maze, mask, dialogue, fight and death-scene credit work, as does the cult path, and the Act V quests are laid out right. Closed the todo `docs/todo/ftb-quests-azazel-true-form.md`.
 - 2026-12-21: In-game test passed (checked by the user): the "N of M" quest text, optional markers and the Leivekilth quest in Act IV read right, and the Starforge proofs accept a boss weapon. Closed the todo `docs/todo/ftb-quests-miniboss-counts.md`.
+- 2026-12-21: Act I: moved Splash and Lingering, Stronger Potions and Fermentation up in the potion branch (layout only), edited in game by the user. Saving from the in-game editor also rewrote Act III's `foolish:stellar_hollow` task and reward and Act V's `netherman:azazel_spear` icon into the long item form (`Count`, `tag: {Damage: 0}`) and reordered some keys; no behaviour change.
 
 ## Gotchas
 

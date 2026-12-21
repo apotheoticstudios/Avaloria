@@ -712,8 +712,8 @@
 				type: "item"
 			}]
 			title: "Splash and Lingering"
-			x: -2.0d
-			y: 4.5d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4CFD5C715836CF74"]
@@ -742,8 +742,8 @@
 				type: "checkmark"
 			}]
 			title: "Stronger Potions"
-			x: -2.0d
-			y: 6.5d
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["6923261A0CB5D3E1"]
@@ -777,7 +777,7 @@
 			}]
 			title: "Fermentation"
 			x: -2.0d
-			y: 8.5d
+			y: 4.5d
 		}
 	]
 	title: "Act I"

@@ -52,7 +52,13 @@
 			id: "532D91FBFE0D64E6"
 			rewards: [{
 				id: "15FF94971CF8941C"
-				item: "foolish:stellar_hollow"
+				item: {
+					Count: 1
+					id: "foolish:stellar_hollow"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
 			}]
 			tasks: [{
@@ -105,17 +111,23 @@
 				"532D91FBFE0D64E6"
 				"6B278F815CFC604B"
 			]
-			entity_vis_size: 1.0f
-			id: "16CD578BDF31BC4B"
 			description: [
 				"Use a Stellar Lighter on the portal frame. You can also craft a replacement from Stardust and a Hollowstone Rod."
 				""
 				"The &5Stellar Hollow&r only lets in players who have damaged an Ignathos before it died. This is checked for each player, even when your team has completed this quest."
 			]
+			entity_vis_size: 1.0f
+			id: "16CD578BDF31BC4B"
 			subtitle: "Light the portal!"
 			tasks: [{
 				id: "1E3162DFB6AC67EB"
-				item: "foolish:stellar_hollow"
+				item: {
+					Count: 1
+					id: "foolish:stellar_hollow"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
 			}]
 			x: 1.5d
@@ -173,13 +185,13 @@
 		}
 		{
 			dependencies: ["16CD578BDF31BC4B"]
-			entity_vis_size: 1.0f
-			hide_dependent_lines: true
-			id: "3B06890258D9B8CC"
 			description: [
 				"Bring 8 of 8 proofs to the Starforge: one Stellar Stone, boss weapon or charm from each of the Hollow's eight boss regions."
 				"The forge keeps those items intact, so you can reuse them after making your Stellar Catalyst. Repair the broken forge with a Star Shard."
 			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "3B06890258D9B8CC"
 			tasks: [{
 				dimension: "foolish:stellar_hollow"
 				id: "7362BC105837E197"

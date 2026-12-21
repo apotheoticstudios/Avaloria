@@ -134,7 +134,13 @@
 				"He cannot truly die: at the end he falls, speaks, and leaves a barrel behind. Everyone who damaged him gets the credit."
 			]
 			entity_vis_size: 1.0f
-			icon: "netherman:azazel_spear"
+			icon: {
+				Count: 1
+				id: "netherman:azazel_spear"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "633629B4A103C30A"
 			rewards: [{
 				auto: "invisible"
