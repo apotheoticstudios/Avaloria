@@ -31,6 +31,7 @@ public final class BossProgression {
         bus.addListener(TickScheduler::onServerStopped);
         bus.addListener(AmbushManager::onServerTick);
         bus.addListener(AmbushManager::onRightClickItem);
+        bus.addListener(BeastPit::onRightClickBlock);
         bus.addListener(BossCommands::onRegisterCommands);
         bus.addListener(KubeJsRecordMigration::onServerStarted);
         bus.addListener(KubeJsRecordMigration::onPlayerLoggedIn);

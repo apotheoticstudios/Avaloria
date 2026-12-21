@@ -4,7 +4,7 @@ Move `boss_filter.js` and `beast_summoning.js` into the core mod and delete both
 
 - **Feature:** `boss-progression` (new; create `docs/features/boss-progression.md`)
 - **Added:** 2026-11-29
-- **Progress:** 4/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 8/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -30,6 +30,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Beast bar range | Inferred: the 60-block beast bar range stays a constant (recommendation 10). |
 | Debug command | Inferred: `/avaloria ambush <player> [now]` (permission 2) forces an ambush check for testing; `now` skips the countdown (recommendation 11). |
 | Ignathos migration | Inferred: Ignathos records are skipped by the migration, as decided (recommendation 12). |
+| Biome rule syntax | Inferred: one rule format for ambushes and summons (`#` = tag, else ID); the scarecrow's `kubejs:wildlife_spawns/temperate_forests` became `#kubejs:...`, the same match as the script's tag-or-ID check (mirrors `boss_filter.js`). |
+| Pack files | Inferred: `datapacks/avaloria_core/pack.properties` with `pack_name=Avaloria Core`, `pack_version=1.0.0` and an empty `curseforge_project_id` (mirrors `docs/features/mod-publishing.md`). |
 
 ## Steps
 
@@ -37,10 +39,11 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - [x] Core mod: define the datapack JSON under `datapacks/avaloria_core/data/avaloria/`: `ambushes/`, `beast_summons/`, `boss_restrictions.json` and `ambush_settings.json`.
 - [x] Core mod: port the spawn filter and custom boss spawning (today `global.spawnCustomBoss`). Block every natural spawn of rare Luminous variants, and always allow their spawn eggs and `/summon`.
 - [x] Core mod: store ambush and beast kill records as hidden advancements, and port selection, countdown, boss bars and the Ink Membrane.
-- [ ] Core mod: port beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
-- [ ] Keep existing worlds working: on join, turn `grid_prereq_killed_*` and `beasts_killed` from the server's KubeJS data into advancements (not Ignathos), and keep bosses already summoned working.
-- [ ] Delete both scripts and check that `ending.js` and `boss_crafting.js` still work.
-- [ ] Test every summon and ambush in game, and that rare beasts don't spawn naturally but eggs and `/summon` work; headless smoke test; update feature docs, feature map, docs index and CHANGELOG.md.
+- [x] Core mod: port beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
+- [x] Keep existing worlds working: on join, turn `grid_prereq_killed_*` and `beasts_killed` from the server's KubeJS data into advancements (not Ignathos), and keep bosses already summoned working.
+- [x] Delete both scripts and check that `ending.js` and `boss_crafting.js` still work.
+- [x] Headless smoke test; update feature docs, feature map, docs index and CHANGELOG.md.
+- [ ] Test every summon and ambush in game, and that rare beasts don't spawn naturally but eggs and `/summon` work (needs a player; checklist in Notes).
 
 ## Files
 
@@ -50,6 +53,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - `docs/features/boss-progression.md`, `docs/features/kubejs.md`
 
 ## Notes
+
+- 2026-12-20: In-game checklist for the last step (not possible headless, which can't right-click or look at the screen): (1) Ink Membrane: right-click gives Bad Omen, uses one membrane, shows the dark red message; again with Bad Omen shows the yellow one. (2) Ambush: the INCOMING bar counts down with chat, then the boss appears with lightning, the wither sound and a coloured health bar that follows its health and hides past 64 blocks; walking more than 64 blocks away or drinking milk during the countdown cancels it silently. (3) Skyvern ambush under a jungle canopy. (4) Every beast pit summon (bait, catalyst, biome, messages, bait and pit used up, lightning, red bar at about 5 s) and a wrong bait/biome/catalyst. (5) Ignivorus ritual in `bbv:endnew` on two bedrock. (6) A summoned beast killed by its own fall or another mob credits the summoner (`/advancement` shows `avaloria:beat_<beast>`). (7) Rare Luminous beasts don't appear naturally; their spawn eggs work; a normal variant spawns near a player with the rare's record. (8) Load a world with a boss summoned before the port: its bar comes back, no stale `/bossbar list` entries.
 
 - 2026-12-20: Kill records and the migration landed with the datapack step, because the spawn filter (next step) needs them. Step 6's import is done; "keep bosses already summoned working" lands with the boss bars and the beast pit.
 

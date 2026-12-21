@@ -8,6 +8,8 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Fixes:
 
+- boss-progression: `/checkbiometags id <biome>` accepts IDs like `minecraft:swamp` and lists their tags; it used to fail or report no tags.
+
 ### Changed:
 
 - boss-progression: rare Luminous beasts (Cherry Tree Ent, Arid Yeti, The Scarecrow and the other beast pit summons) no longer spawn naturally; the beast pit summons them. Their spawn eggs and `/summon` now always work. Boss spawn rules moved from KubeJS into the core mod.

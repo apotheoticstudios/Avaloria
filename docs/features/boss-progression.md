@@ -1,6 +1,6 @@
 # boss-progression
 
-Controls how bosses enter the world: blocks their natural spawns, starts Bad Omen ambushes for the next boss in the progression, summons Luminous beasts from a beast pit, and runs the Ignivorus ritual. Being moved from KubeJS into the core mod ([todo](../todo/boss-progression-port-to-core.md)).
+Controls how bosses enter the world: blocks their natural spawns, starts Bad Omen ambushes for the next boss in the progression, summons Luminous beasts from a beast pit, and runs the Ignivorus ritual. Lives in the core mod (`avaloria`) and its datapack `datapacks/avaloria_core/`; ported from the KubeJS scripts `boss_filter.js` and `beast_summoning.js` ([todo](../todo/boss-progression-port-to-core.md)).
 
 ## Files
 
@@ -13,16 +13,16 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/AmbushManager.java`: ambush check, countdown and spawn; Ink Membrane.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossBars.java`: boss health bars.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/TickScheduler.java`: delayed tasks (countdowns).
-- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossCommands.java`: `/avaloria ambush <player> [now]`.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BeastPit.java`: beast pit summons, the Ignivorus ritual, the position search and the summon cinematic.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossCommands.java`: `/avaloria ambush <player> [now]` and `/checkbiometags`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KubeJsRecordMigration.java`: imports the old KubeJS kill records.
 - `datapacks/avaloria_core/data/avaloria/ambushes/*.json`, `beast_summons/*.json`, `boss_restrictions.json`, `ambush_settings.json`: the lists and numbers below.
 - `datapacks/avaloria_core/data/avaloria/advancements/beat_*.json`: hidden kill record advancements.
 - `datapacks/avaloria_core/pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`: the pack.
-- `kubejs/server_scripts/boss_progression/beast_summoning.js`: `global.spawnCustomBoss` (moved here from the deleted `boss_filter.js`), beast pit summons, the Ignivorus ritual, beast boss bars and kill records, `/checkbiometags`.
 
 ## How it works
 
-The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records, the migration, the spawn filter, ambushes and the Ink Membrane (core mod). The beast pit still runs in `beast_summoning.js`.
+The sections below were written from the two scripts (now deleted) and say where the core mod differs; message strings are exact. The port keeps the behaviour unchanged except where a section says otherwise. Every listener is registered in `BossProgression.register`.
 
 ### Data (core mod)
 
@@ -102,6 +102,8 @@ Core mod: `AmbushManager.onRightClickItem` (`PlayerInteractEvent.RightClickItem`
 
 ### Beast pit
 
+Core mod: `BeastPit` (`PlayerInteractEvent.RightClickBlock`, server side), same steps and messages; the summons come from `beast_summons/`, the Ignivorus ritual is hardcoded. The cinematic schedules its lightning on `TickScheduler`, and the beast's bar is a `BossBars` bar (red, 60 blocks, `BossBars.BEAST_BAR_RANGE`), re-attached from `IsBeastSummon`/`BeastMobId` when the beast loads from disk. At server start the old `/bossbar` bars `beast_bar_*` are deleted. Kill credit for summons is in `KillRecords` (killer, else the online summoner). In the data the scarecrow's biome is written `#kubejs:wildlife_spawns/temperate_forests`: the script also accepted it without `#`, which no other entry relied on. Script behaviour:
+
 Right-clicking `luminous_beasts:beast_pit` with the main hand. All messages go to the action bar.
 
 1. **Ignivorus ritual:** in `bbv:endnew`, holding `minecraft:dragon_egg`, with bedrock 1 and 2 blocks below the pit. Ignivorus spawns 20 blocks above the pit (block centre) through the cinematic below. Failure: `§cIgnivorus could not be summoned. Your ritual items were not consumed.§r`. Success: one dragon egg cleared (not in creative), pit set to air, `§6The skies tear open... Ignivorus descends!§r`. Without the pillar it falls through to the normal summons.
@@ -136,7 +138,7 @@ Items are `minecraft:`.
 
 ### `/checkbiometags`
 
-Permission 2, players only. `current` lists the tags of the biome at the player; `id <biome>` those of a named biome. Chat: `§b--- Tags for Biome: [<id>] ---§r`, then `§e#<tag>§r` per tag, or `§7No tags found on this biome.§r`; unknown ID: `§cCould not find biome registry for ID: <id>§r`.
+Core mod: `BossCommands`. Fixed in the port: `id` takes a resource location (with suggestions) and lists the tags. Script behaviour: permission 2, players only. `current` lists the tags of the biome at the player; `id <biome>` those of a named biome. Chat: `§b--- Tags for Biome: [<id>] ---§r`, then `§e#<tag>§r` per tag, or `§7No tags found on this biome.§r`; unknown ID: `§cCould not find biome registry for ID: <id>§r`.
 
 ## Config / tunables
 
@@ -149,10 +151,11 @@ Permission 2, players only. `current` lists the tags of the biome at the player;
 | `newest_stage_chance` | same | 0.9 | Chance to pick the highest stage (`LATEST_UNLOCKED_BOSS_CHANCE`) |
 | `variant_unlock_range` | `.../boss_restrictions.json` | 128 / 64 | Distance to a player with the rare variant's record |
 
-The scripts still use their own constants until their part is ported.
+The beast bar range (60) and the ritual (dimension `bbv:endnew`, height 20) are constants in `BossBars` and `BeastPit`.
 
 ## Changes
 
+- 2026-12-20: Core mod: beast pit summons, the Ignivorus ritual, beast bars and `/checkbiometags`; `beast_summoning.js` deleted, so the port is complete. `ending.js`, `boss_crafting.js` and `blot_thing.js` don't use either script (no `spawnCustomBoss`, no shared ForgeData); KubeJS logs `Loaded 9/9 KubeJS server scripts ... with 0 errors`. Tested headless: pass, joined after 117 s, 764 ERROR lines, none from the change. `execute as Developer run checkbiometags current` and `id minecraft:swamp` printed the swamp's tags (including `#kubejs:wildlife_spawns/wetlands`), `id minecraft:nope` the not-found message; a `/summon`ed Arid Yeti killed by `/damage ... by Developer` granted `beat_arid_yeti`. The beast pit and ritual need a right-click and were not tested headlessly.
 - 2026-12-20: Core mod: ambushes, ambush boss bars and the Ink Membrane; `boss_filter.js` deleted (`global.spawnCustomBoss` moved to `beast_summoning.js` for the beast pit; the script's `grid_prereq_killed_*` writes are gone, the advancements replace them). Tested headless with `--keep-running` and `--send` (the hidden client kept the server ticking): pass, joined after 48 s. With Bad Omen, `beat_ink_titan` and the biome around the player set to `minecraft:swamp` (`/fillbiome`): `/avaloria ambush Developer now` spawned a Guzzler with ForgeData `IsGridAmbushBoss`, `GridBossBarId`, `GridBossBarColor: "green"`, `GridBossBarName: "GUZZLER"` and removed Bad Omen; `/avaloria ambush Developer` spawned one after the 5 s countdown; the timed 2400-tick check spawned a third without a command. Before that, the command reported no Bad Omen, then no matching biome. Killing one with `/damage ... by Developer` granted `beat_guzzler`. 805 ERROR lines after 3 minutes running, the extra ones `Hanging entity at invalid position` from chunk generation. Not tested headless: the Ink Membrane (needs a right-click), how the bars and chat look, and the countdown abort.
 - 2026-12-20: Core mod: spawn filter and managed spawner; removed from `boss_filter.js` (the script keeps `global.spawnCustomBoss` for its ambushes and the beast pit). Rare Luminous variants no longer spawn naturally; their eggs and `/summon` always work. Tested headless: pass, joined after 58 s. `/summon` counted with `execute if entity`: `luminous_beasts:yeti` with `{}` and without NBT blocked, allowed after `/advancement grant ... avaloria:beat_arid_yeti`; `opposing_force:guzzler` blocked with `{}`, allowed without; `luminous_beasts:arid_yeti` blocked with `{}`, allowed without (`Allowed luminous_beasts:arid_yeti from COMMAND`). Natural spawns need ticking and weren't tested. 764 ERROR lines.
 - 2026-12-20: Core mod: datapack `datapacks/avaloria_core/` (9 ambushes, 14 beast summons, restrictions, settings, 26 kill record advancements), loaders, criterion `avaloria:boss_killed`, kill credit and the migration of old KubeJS records. The scripts still run everything else and keep writing their own records. Tested headless (`./run-pack.sh --headless --world "New World"`): pass, joined after 160 s, log shows `Loaded 9 ambushes`, `Loaded 14 beast_summons` and both single files; with a fake `kubejs_persistent_data.nbt` (Guzzler and Ignathos grid records, a scarecrow `beasts_killed` entry) the player got `avaloria:beat_guzzler` and `avaloria:beat_the_scarecrow` but not `beat_ignathos`; `/summon` a Skyvern plus `/damage ... by Developer` granted `avaloria:beat_skyvern`. 764 ERROR lines, none from the change.
@@ -160,12 +163,15 @@ The scripts still use their own constants until their part is ported.
 
 ## Gotchas
 
-Bugs found while reading (ported unchanged, to be fixed separately):
+Bugs found while reading the scripts (ported unchanged unless noted, to be fixed separately):
 
 - `/summon <boss> ~ ~ ~ {nbt}` skips `FinalizeSpawn`, so it gets no bypass: ambush, ritual-only and rare Luminous bosses summoned with NBT are blocked. `/summon` still prints `Summoned new ...`, because vanilla ignores the failed add.
 - Normal Luminous variants' spawn eggs and `/summon` are blocked until the rare variant is unlocked (rare variants' are allowed since the port).
 - The beast pit's "block below must be solid" check reads properties KubeJS's block wrapper doesn't have, so it never rejects anything: land summons can pick a spot in mid-air.
-- The playsound at cinematic tick 95 uses the invalid source `host`, so it never plays.
-- `/checkbiometags id` takes a plain string (an unquoted `:` fails to parse) and looks up a `Biome`, not a holder, so it always reports no tags.
+- The playsound at cinematic tick 95 uses the invalid source `host`, so it never plays. The port leaves it out.
+- `/checkbiometags id` took a plain string (an unquoted `:` failed to parse) and looked up a `Biome`, not a holder, so it always reported no tags. Fixed in the port.
 - The Ink Membrane's sound goes through `Player.playSound`, which skips the player who used it.
 - `luminous_beasts:basalt_executioner` and `luminous_beasts:soul_furnace` exist as separate entities from their `luminous_nether:` namesakes. The pairs treat them as normal variants.
+- `kubejs:` biome tags used by the ambush and summon rules still come from `kubejs/data/kubejs/tags/worldgen/biome/wildlife_spawns/`. If KubeJS goes, move them first.
+- The ForgeData keys (`allow_boss_spawn`, `IsGridAmbushBoss`, `GridBossBar*`, `IsBeastSummon`, `BeastMobId`, `SummonerUUID`) are the scripts' names, kept so bosses summoned before the port keep working. `GridBossBarId` is still written but nothing reads it.
+- The headless client doesn't pause with this setup: `--keep-running` plus `--send` let the 2400-tick check and countdowns run.

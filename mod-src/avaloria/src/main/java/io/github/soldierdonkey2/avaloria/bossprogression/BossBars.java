@@ -63,7 +63,7 @@ public final class BossBars {
         if (tracked != null) tracked.bar.removeAllPlayers();
     }
 
-    /** Re-attaches the bar of an ambush boss or beast pit summon loaded from disk. */
+    /** Re-attaches the bar of an ambush boss or beast pit summon (including Ignivorus) loaded from disk. */
     public static void onJoinLevel(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide() || !event.loadedFromDisk()) return;
         Entity entity = event.getEntity();
@@ -71,6 +71,9 @@ public final class BossBars {
         if (data.getBoolean(AMBUSH_BOSS)) {
             BossEvent.BossBarColor color = BossEvent.BossBarColor.byName(data.getString(AMBUSH_BAR_COLOR));
             attach(entity, data.getString(AMBUSH_BAR_NAME), color, BossData.settings().bossBarRange());
+        } else if (data.getBoolean(KillRecords.BEAST_SUMMON)) {
+            ResourceLocation id = ResourceLocation.tryParse(data.getString(KillRecords.BEAST_MOB_ID));
+            if (id != null) attach(entity, displayName(id), BossEvent.BossBarColor.RED, BEAST_BAR_RANGE);
         }
     }
 
@@ -108,7 +111,7 @@ public final class BossBars {
         CustomBossEvents events = event.getServer().getCustomBossEvents();
         for (CustomBossEvent bar : new ArrayList<>(events.getEvents())) {
             String path = bar.getTextId().getPath();
-            if (path.startsWith("grid_bar_") || path.startsWith("ambush_warn_")) {
+            if (path.startsWith("grid_bar_") || path.startsWith("ambush_warn_") || path.startsWith("beast_bar_")) {
                 bar.removeAllPlayers();
                 events.remove(bar);
             }

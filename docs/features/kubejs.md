@@ -10,7 +10,7 @@ KubeJS scripts and data that predate the template layout: recipes, armor and pot
 - `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`: potion recipes (`POTION_CONFIG`) and their list.
 - `kubejs/server_scripts/misc_recipes.js`, `kubejs/server_scripts/MultiMachineRecipe.js`: recipe additions and changes.
 - `kubejs/server_scripts/durability_fix.js`: durability handling on entity death.
-- `kubejs/server_scripts/boss_progression/`: boss summoning, crafting and the ending (`beast_summoning.js`, `blot_thing.js`, `boss_crafting.js`, `ending.js`). The boss filter and ambushes moved to the core mod ([boss-progression](boss-progression.md)).
+- `kubejs/server_scripts/boss_progression/`: boss crafting, the Blot lock and the ending (`blot_thing.js`, `boss_crafting.js`, `ending.js`). The boss filter, ambushes and beast summoning moved to the core mod ([boss-progression](boss-progression.md)).
 - `kubejs/client_scripts/RemoveCratesJEI.js`: hides items from JEI. `kubejs/client_scripts/example.js`: KubeJS's example.
 - `kubejs/config/`: KubeJS settings.
 - `kubejs/assets/minecraft/textures/models/armor/`: leather armor texture overrides.
