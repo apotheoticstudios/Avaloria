@@ -19,6 +19,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | compat | [features/compat.md](features/compat.md) | `datapacks/avaloria_compat/`, `resourcepacks/avaloria_compat/` |
 | packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar`, `config/packfinder/` |
 | kubejs | [features/kubejs.md](features/kubejs.md) | `kubejs/` |
+| potions | [features/potions.md](features/potions.md) | `kubejs/server_scripts/potions.js`, `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json` |
 | boss-progression | [features/boss-progression.md](features/boss-progression.md) | `mod-src/avaloria/.../bossprogression/`, `datapacks/avaloria_core/` |
 | boss-credit | [features/boss-credit.md](features/boss-credit.md) | `mod-src/avaloria/.../bossprogression/BossCredit.java`, `datapacks/avaloria_core/data/avaloria/boss_credit.json` |
 | dimension-locks | [features/dimension-locks.md](features/dimension-locks.md) | `mod-src/avaloria/.../dimensionlocks/`, `datapacks/avaloria_core/data/avaloria/dimension_locks/` |

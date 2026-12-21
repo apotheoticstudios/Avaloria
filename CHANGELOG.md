@@ -17,6 +17,8 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- potions: Strong upgrades take a Gold Ingot and Mighty upgrades a Diamond (were a Diamond and Netherite Scrap); the Paralysis, Harming, Decay and Creeping Shadow recipes take a Diamond instead of Netherite Scrap.
+- potions: fermenting moved to the crafting table: a stack of raw potions (up to 16) plus one Nether Wart or Brown Mushroom ferments the whole stack (was 2 Nether Wart per potion at a smithing table), so you can ferment before reaching the Nether.
 - ftb-quests: The True Azazel is now part of Act V, between Azazel and the Eyes of Ender: find the maze under the Overworld, then defeat him. An optional quest explains his mask and where to find another. Beating him before the quest unlocks counts. The Azazel quest now completes for everyone who damaged him (it used to need the Staff of Manipulation picked up) and warns against sparing him.
 - boss-credit: The Divine Chariot Azazel and The True Azazel now credit everyone who damaged them when their death scene ends (they never truly die). Joining the True Azazel's cult, or sparing the first Azazel, credits nobody.
 - nether-gate: the Nether only lets in players who have beaten Raevyx or Varasuchus (dealt damage before it died); others get a message naming the dragons and stay put. A teammate's kill doesn't count. Leaving the Nether always works. Opposing Force Dicers, which wait for the first Nether visit, come later as a result.

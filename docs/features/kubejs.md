@@ -6,7 +6,7 @@ KubeJS scripts and data that predate the template layout: recipes, armor and pot
 
 - `kubejs/startup_scripts/potion_stacking.js`: makes potions stackable.
 - `kubejs/server_scripts/armor.js`, `kubejs/server_scripts/armor_helper.js`: armor recipes (`armor_sets`, crafting and Foundry) and each set's scrapping tier (`SYSTEM_CONFIG.tiers`, read by `python/scrapping/generate_scrappable_tags.py`). Scrapping itself is in the core mod ([scrapping](scrapping.md)).
-- `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`: potion recipes (`POTION_CONFIG`) and their list.
+- `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`: potion recipes (`POTION_CONFIG`), fermenting and offhand growth, and their list. Documented in [potions](potions.md).
 - `kubejs/server_scripts/misc_recipes.js`, `kubejs/server_scripts/MultiMachineRecipe.js`: recipe additions and changes.
 - `kubejs/server_scripts/durability_fix.js`: durability handling on entity death.
 - `kubejs/server_scripts/boss_progression/`: boss crafting and the ending (`boss_crafting.js`, `ending.js`). The boss filter, ambushes and beast summoning moved to the core mod ([boss-progression](boss-progression.md)); the Blot's Stellar Lighter lock (`blot_thing.js`) was replaced by [dimension-locks](dimension-locks.md).
