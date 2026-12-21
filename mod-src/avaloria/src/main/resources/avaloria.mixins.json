@@ -6,7 +6,8 @@
   "refmap": "avaloria.refmap.json",
   "mixins": [
     "ChunkGeneratorStructureStateAccessor",
-    "ServerLevelMixin"
+    "ServerLevelMixin",
+    "itemstats.TrimEffectsMixin"
   ],
   "client": [],
   "server": [],

@@ -37,7 +37,7 @@ Set up like [packfinder](packfinder.md)'s:
 
 Adding a mixin: put the class in the `mixin` package (a subpackage per feature is fine, listed as `sub.ClassName`), add it to `avaloria.mixins.json`, prefix handler and accessor names with `avaloria$`, and keep the logic in the feature's own package (the mixin just calls it). Forge ships Mixin 0.8.5 without MixinExtras, so don't use `@WrapOperation` and friends; in a constructor `@Inject` only works at `RETURN` (use `@Redirect` or `@ModifyArg` elsewhere). For a mixin into another mod's class, compile against the jar (`compileOnly fg.deobf(...)` as for Monster Expansion), use `@Mixin(targets = "...", remap = false)` (or `@Pseudo` if the mod is optional) and `remap = false` on members that aren't Minecraft names, so the annotation processor doesn't look for mappings that don't exist.
 
-Current mixins: `ServerLevelMixin` and `ChunkGeneratorStructureStateAccessor` ([structure-limits](structure-limits.md)).
+Current mixins: `ServerLevelMixin` and `ChunkGeneratorStructureStateAccessor` ([structure-limits](structure-limits.md)); `itemstats.TrimEffectsMixin`, a `@Pseudo` mixin into Functional Armor Trim ([item-stats](item-stats.md)).
 
 When the core mod grows, list each package here and give each separate behaviour its own feature doc.
 
