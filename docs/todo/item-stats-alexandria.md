@@ -6,12 +6,16 @@ Rebalance item stats with The Config of Alexandria, our own item and mob config 
 - **Added:** 2026-11-28
 - **Progress:** 0/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Scope.** Armor, weapons, tools, Curios items, boss drops. Recommended: armor and weapons first.
-- **Stat targets.** Needs a target per tier. Recommended: use the tiers in `SYSTEM_CONFIG` (`kubejs/server_scripts/armor.js`) as the ladder, so crafting cost and stats agree.
-- **Disabling items.** Alexandria can also hide and disable items. Recommended: out of scope here.
-- **Mob entries.** Recommended: leave `entities/` untouched unless [boss-balance-rebalance](boss-balance-rebalance.md) chooses Alexandria for boss health.
+Settled on 2026-12-20. Change them here if the plan changes. Research facts for implementing: `four-todos-brief` in the orchestrator scratchpad (summarised in Notes where needed).
+
+| Topic | Decision |
+| --- | --- |
+| Scope | Armor and weapons first. Tools, Curios and boss drops later. |
+| Stat targets | The agent drafts a target table per tier of `SYSTEM_CONFIG` in `kubejs/server_scripts/armor.js` (armor and toughness per piece, weapon damage and speed), placing boss drop weapons on the ladder by hand, and stops for the user's review before applying any stats. |
+| Disabling items | Inferred: out of scope. |
+| Mob entries | Inferred: leave `entities/` untouched (boss tuning is in the core mod, [boss-balance-rebalance](boss-balance-rebalance.md)). |
 
 ## Steps
 
@@ -35,3 +39,4 @@ Rebalance item stats with The Config of Alexandria, our own item and mob config 
 - 2026-11-28: Soulrend-Development ships `the_config_of_alexandria-1.2.12-1.20.1.jar`. It needs Forge 47.4.10 or later (we use 47.4.15); Curios and JEI are optional.
 - 2026-11-28: An edited `attributes` list replaces the item's default attributes. Edited values stay when mods update; untouched entries follow the game.
 - 2026-11-28: Attributes don't cover everything. Some abilities have their own numbers, for example the damage multipliers in `config/saintsdragons/server/tools_and_armor.toml`.
+- 2026-12-20: Scope: chose armor and weapons on the `SYSTEM_CONFIG` ladder over everything at once and over armor only matched to the boss curve.
