@@ -6,6 +6,15 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - **Added:** 2026-11-28
 - **Progress:** 10/11 (keep in sync with the row in [../TODO.md](../TODO.md))
 
+## Decisions
+
+Settled on 2026-12-20. Change them here if the plan changes.
+
+| Topic | Decision |
+| --- | --- |
+| Immersive Interfaces version | Ship 0.8.2. The CurseForge app already lists `§6Immersive§8_§6Interfaces§8.zip` (0.8.2) as installed, so drop the orphan 0.8.3 zip `resourcepacks/6Immersive8_6Interfaces8.zip` and its packfinder `exclude`, and re-run `./fetch.sh --generate` so `mods.json` takes the app's entry. |
+| Grimdark glint colour | VoidPurple (what the app installed). |
+
 ## Steps
 
 - [x] Check that the packs in `resourcepacks/` (the CurseForge-updated versions) are the ones to ship, and that the older copies in `config/paxi/resourcepacks/` hold nothing that isn't also in `resourcepacks/` (e.g. `Os' Colorful Grasses (Short).zip` is only in Paxi's folder).
@@ -47,9 +56,4 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - 2026-12-20: Works before and after Paxi's removal: Paxi recreates `config/paxi/datapacks/` and `config/paxi/resourcepacks/` empty at launch and loads nothing from them, so no pack loads twice. The two empty order files stay tracked until Paxi is removed, so Paxi doesn't recreate them as untracked files.
 
 - 2026-12-20: Steps 6, 7 and 11 after the user removed Paxi: `config/paxi/` and `docs/features/paxi.md` deleted, Paxi dropped from `mods.json`, the remaining current-state Paxi mentions reworded (dated Changes entries, `CHANGELOG.md` history and the upstream `mod-src/packfinder/` files left as they are). `user-prefs.json` (the CurseForge app's export selection) still lists `config/paxi` paths; left alone, since the app writes it. Headless test with `New World`: pass, joined after 125 s, no `Paxi` lines, `/datapack list` ends with `[avaloria_compat], [avaloria_core], [dont-unzip-more-armor-trims-datapack.zip]`, 764 ERROR lines (765 before), 710 of them `citresewn`. Only step 10 (running client) is left.
-
-## Open questions
-
-- **Immersive Interfaces version.** 0.8.3 crashes macOS clients (GLSL 460). Options: (a) keep 0.8.2 from Modrinth and exclude the app's 0.8.3, as now; (b) downgrade the pack to 0.8.2 in the CurseForge app, then drop the extra zip and the `exclude`; (c) ship 0.8.3 and hide its shaders with a packfinder `filter` (GUI effects that need the shaders break); (d) drop Immersive Interfaces. Recommended: (b), so the app and `mods.json` agree, or (a) until then. Blocks nothing.
-- **Grimdark glint colour.** Paxi loaded ShockGold; the CurseForge app has VoidPurple, which now loads. Options: keep VoidPurple, or switch back to ShockGold in the app. Recommended: VoidPurple (the app's choice is the newer one). Blocks nothing.
-
+- 2026-12-20: Immersive Interfaces: the user reports the CurseForge app shows 0.8.2 installed; `minecraftinstance.json` tracks `§6Immersive§8_§6Interfaces§8.zip`. The 0.8.3 zip is left over and goes.
