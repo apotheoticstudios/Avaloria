@@ -33,9 +33,11 @@ Mixins in `mixin/bossbalance/` (all `@Pseudo`, `remap = false` with SRG names fo
 | `McreatorBossHurtMixin` | `hurt` (`m_6469_`) of the Ink Arena, Foolish, Luminous Beasts, Luminous Nether and bbv bosses in the audit | Redirects `source.is(ResourceKey)` to `BossDefences.checkType`: the types in `BossDefences.REMOVED` (in fire, on fire, lava, hot floor, explosion, player explosion, lightning, dragon breath, wither, wither skull, trident, anvil, magic, indirect magic) never match, kept ones (fall, drowning, cactus) still do. Redirects `getDirectEntity()` to null for thrown potions, effect clouds and arrows, which these methods only use for immunity checks. The mods' own hurt procedures still run. |
 | `EntityFireMixin` | vanilla `Entity.fireImmune`, `Entity.lavaHurt` | A tuned boss whose type is fire immune isn't any more. Bosses that keep lava immunity (below) aren't hurt or set alight by lava. |
 | `BbvDragonMixin` | bbv `TheEnderDragonEntity` `fireImmune`, `ignoreExplosion` | Both false while tuned. |
-| `VolitansMixin` | Volitans `hurt`, `canBeAffected` | Wild only: takes magic damage while poisoned, accepts Poison. |
-| `RaevyxMixin` | Raevyx `hurt` | Wild only: lightning hurts it. |
-| `IgnivorusMixin` | Ignivorus `hurt` | Wild only: in fire and on fire hurt it; lava and hot floor still don't. |
+| `VolitansMixin` | Volitans `hurt`, `canBeAffected` | Wild only: takes magic damage while poisoned, accepts Poison, no 35% reactive evade (`tryReactiveHitEvade`). |
+| `RaevyxMixin` | Raevyx `hurt` | Wild only: lightning hurts it; no dodge i-frames (`dodgeIFramesTicks` reads 0), no invulnerability during ground rend, no 35% reactive dodge (`tryReactiveHitDodge`). Fall stays off. |
+| `IgnivorusMixin` | Ignivorus `hurt` | Wild only: in fire and on fire hurt it, lava and hot floor still don't; the ultimate is hittable (`isAbilityActive` in `hurt` reads false). |
+| `AzazelEntityMixin` | netherman `AzazelEntity.startDefenseStun` | The shield stun no longer heals 20. The stun itself (state 2), the scenes (7–10) and the hold at 1 health from 5% stay. |
+| `AzazelHumanEntityMixin` | netherman `AzazelHumanEntity` `hurt` | The jump attack (boss state 13) is hittable (`@ModifyConstant` on the one `13` in `hurt`) and the 25% dodge is gone (the one `0.25f`). Guard (11, 12, 22), phase change (70), intro and death states stay invulnerable. |
 | `LargeMonsterMixin` | Monster Expansion `AbstractLargeMonster.canBeAffected` | Harmful effects (`MobEffectCategory.HARMFUL`) apply from any source; other effects stay blocked. |
 
 `BossDefences.onLivingAttack` (`LivingAttackEvent`, high priority) then refuses, for a tuned boss:
@@ -43,6 +45,8 @@ Mixins in `mixin/bossbalance/` (all `@Pseudo`, `remap = false` with SRG names fo
 - **ownerless explosions** (`explode(null, …)`: Astralis, the Phoenix fireball, beds and anchors);
 - **lightning no player caused**: a bolt counts as player-caused when `EntityStruckByLightningEvent` saw it with a `getCause()` (a channeling trident) that tick, or when the source's entity is a player. The Thunderbird's own bolts and its lightning heal are untouched;
 - **lava and hot floor** for bosses that keep lava immunity: every tuned boss whose entity type is fire immune (Ink Titan, Blot, Guzzler, Pyre, Thunderbird, Varmint King, End Knight, Astralis, both Azazels, bbv's dragon, the four Monster Expansion bosses, and the Luminous executioners, furnaces, Headsman, Scarecrow, phoenixes and moths) and Ignivorus. Fire a player causes (fire aspect, flame, flint and steel) still burns them.
+
+`BossDefences.onEffectApplicable` (`MobEffectEvent.Applicable`) refuses Resistance at amplifier 4 or more (80%+ reduction, i.e. invulnerability) on a tuned boss unless its file sets `allow_full_resistance` (the Blot, for Resistance V while it emerges). This removes Astralis's 1-in-10 Resistance XI; the Resistance II–III buffs of Terrorflora, Astralis and the Scarlant Queen stay.
 
 A player's TNT (owned by the igniter), creepers, end crystals and channeling tridents still hurt bosses.
 
@@ -162,10 +166,14 @@ None need a mixin:
 
 ## Config / tunables
 
-None yet.
+| Key | File | Default | Effect |
+| --- | --- | --- | --- |
+| `entities` | `boss_tuning/<boss>.json` | required | Entity IDs the file covers |
+| `allow_full_resistance` | same | false | Allows self-applied Resistance IV or more (Blot intro) |
 
 ## Changes
 
+- 2026-12-21 — Random dodges and attack invulnerability removed (todo step 4). Headless test (joined after 35 s, no mixin errors): 8 of 8 `/damage … 5 minecraft:player_attack by @p` hits landed on a wild Volitans and on a wild Raevyx. `/effect give` Resistance: amplifier 10 and 4 refused on Astralis, 2 applied; 4 applied on the Blot (`allow_full_resistance`). The Azazel shield-stun heal, True Azazel's jump attack, Raevyx's ground rend and the Ignivorus ultimate need the bosses' AI and are left for the in-game check (todo step 8).
 - 2026-12-21 — Immunities to player damage removed (todo step 3). Headless test in `saves/New World` (`--keep-running`/`--send`): joined after 34 s, `Loaded 39 boss_tuning files for 58 entities`, no mixin errors. `/damage <boss> 10 <type> by @p` (after 1.2 s, past the hurt cooldown): explosion and in fire now hurt the Pyre, Astralis, Blot, Soul Furnace (Luminous Nether), bbv dragon, Rakoth, Ignivorus and Guzzler; on fire hurts the Blot; lightning hurts Astralis and Raevyx; magic hurts a poisoned Volitans. Still refused: fall (Pyre, Raevyx), lava (Soul Furnace, Rakoth, Ignivorus, Guzzler), hot floor and everything else on True Azazel (his intro state lasts while `NoAI`, so he could not be tested headless), explosion without `by` on Astralis, lightning without `by` on the Thunderbird. Effects: Poison applies to Rakoth and Volitans, Speed is refused on Rakoth. `/bossbalance probe on` showed that the slow health loss of summoned dragons was `in_wall` (summoned into terrain), not from the change.
 - 2026-12-21 — Audit recorded from decompiled jars (todo step 1). Not checked in game.
 

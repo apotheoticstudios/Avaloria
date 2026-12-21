@@ -4,7 +4,7 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 
 - **Feature:** `boss-balance` (new; create `docs/features/boss-balance.md`)
 - **Added:** 2026-11-28
-- **Progress:** 3/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 4/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -63,7 +63,7 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - [x] Finish the audit below for every boss in the questline and ambush list, including event handlers and rare variants. Record it in the feature doc, with each attack and any attacks that match rules can't tell apart.
 - [x] Add mixin support to the core mod. An override that returns `false` from `hurt` never reaches Forge's damage events.
 - [x] Remove immunities to player-dealt damage types (wild dragons only for `saintsdragons`). Keep terrain protections.
-- [ ] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
+- [x] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
 - [ ] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
 - [ ] Core mod boss tuning JSON in `datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
 - [ ] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.

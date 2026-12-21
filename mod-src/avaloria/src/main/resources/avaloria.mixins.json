@@ -8,6 +8,8 @@
     "ChunkGeneratorStructureStateAccessor",
     "ServerLevelMixin",
     "itemstats.TrimEffectsMixin",
+    "bossbalance.AzazelEntityMixin",
+    "bossbalance.AzazelHumanEntityMixin",
     "bossbalance.BbvDragonMixin",
     "bossbalance.EntityFireMixin",
     "bossbalance.IgnivorusMixin",

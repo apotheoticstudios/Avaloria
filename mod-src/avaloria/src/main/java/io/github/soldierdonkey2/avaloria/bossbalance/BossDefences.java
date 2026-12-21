@@ -21,12 +21,15 @@ import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.entity.projectile.ThrownPotion;
 import net.minecraftforge.event.entity.EntityStruckByLightningEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.minecraftforge.event.entity.living.MobEffectEvent;
+import net.minecraftforge.eventbus.api.Event;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraftforge.registries.ForgeRegistries;
 
 /**
  * Boss defences: which immunities the boss mixins remove, which bosses count as tuned, the self-hazard guard
  * (a boss ignores its own damage, ownerless explosions and lightning no player caused) and the lava rule
- * (bosses that were fire immune keep lava and hot-floor immunity). See docs/features/boss-balance.md.
+ * (bosses that were fire immune keep lava and hot-floor immunity), and the veto on self-applied Resistance IV+. See docs/features/boss-balance.md.
  */
 public final class BossDefences {
     private BossDefences() {}
@@ -102,5 +105,12 @@ public final class BossDefences {
             if (tick == null || tick != victim.level().getGameTime()) return true;
         }
         return (source.is(DamageTypes.LAVA) || source.is(DamageTypes.HOT_FLOOR)) && keepsLavaImmunity(victim);
+    }
+
+    /** Resistance at amplifier 4 or more (80%+ damage reduction) counts as invulnerability: refused unless the file allows it. */
+    public static void onEffectApplicable(MobEffectEvent.Applicable event) {
+        if (event.getEffectInstance().getEffect() != MobEffects.DAMAGE_RESISTANCE || event.getEffectInstance().getAmplifier() < 4) return;
+        BossTuning tuning = tuning(event.getEntity());
+        if (tuning != null && !tuning.allowFullResistance()) event.setResult(Event.Result.DENY);
     }
 }
