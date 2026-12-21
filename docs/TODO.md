@@ -6,7 +6,6 @@ Progress = done steps / total steps in the todo file (rough).
 
 | Todo | Added | Progress | File |
 | --- | --- | --- | --- |
-| Move armor scrapping to the core mod and make it net-negative | 2026-11-28 | 8/10 | [todo/scrapping-rebalance.md](todo/scrapping-rebalance.md) |
 | Remove gotcha boss immunities and damage caps; normalize boss health and damage | 2026-11-28 | 8/9 | [todo/boss-balance-rebalance.md](todo/boss-balance-rebalance.md) |
 | Item stats, second pass: tools, Curios, off-ladder boss armor and leftover weapons | 2026-12-21 | 0/6 | [todo/item-stats-tools-curios-boss-drops.md](todo/item-stats-tools-curios-boss-drops.md) |
 | Group the Ink Arena quests, including the Blot | 2026-11-28 | 4/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
