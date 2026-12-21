@@ -4,7 +4,7 @@ Make it clear how many minibosses each stage needs, and make the quest book and 
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -17,21 +17,27 @@ Settled on 2026-12-20. Change them here if the plan changes. Ambush gates now li
 | Side beasts | Soul Furnace `4B8C3A106EF06E5D` and Warped Mushlin King `426100535F0325FF` stay, with `optional: true` and "Optional: unlocks nothing." |
 | Act III proof items | Datapack only: 8 item tags `avaloria:starforge/<region>` listing what the Starforge accepts per slot (`StarforgeItemFilteringProcedure`), 8 hidden advancements (`minecraft:inventory_changed` with the tag), and the 8 item tasks become advancement tasks with the stone as icon. The quest text also says the boss weapons and charms count. |
 | Leivekilth | `leivekilth.json` requires `avaloria:beat_astralis` at stage 6 (End Knight is unreachable because BBV redirects the End). Add an optional Act IV quest after Astralis `1EA046F5540281D0`, with the cold_waters biome list and "Optional: not needed for Azazel." No End Knight quest. |
+| Starforge names | Inferred: tags and advancements are named after the boss, `avaloria:starforge/<boss path>` (`scarlant_queen`, `timewelder`, `pyre`, `sacilic_abomination`, `thunderbird`, `thrasher`, `terrorflora`, `varmint_king`), not the Hollow biome, because `abandoned_bunker` spans two biomes (mirrors the `avaloria:beat_<boss>` kill records). Task IDs are kept, so completed item tasks stay complete. |
+| Optional text | Inferred: "Optional: unlocks nothing." is the last description line; subtitles keep their flavour text (mirrors the beast quests' description layout in `act_1.snbt`). |
 | Counts | Keep: Volitans 1 of 9 beasts, Nether 1 of 2 dragons, Ignathos 2 of 2 beasts, Starforge 8 of 8, Azazel 2 of 2. |
 ## Steps
 
-- [ ] Confirm the counts per stage.
-- [ ] Update dependencies, minimum dependency counts and optional flags in the chapters.
-- [ ] Change the `prereq` rules in `boss_filter.js` to match.
+- [x] Confirm the counts per stage.
+- [ ] Update dependencies, minimum dependency counts and optional flags in the chapters; add the optional Leivekilth quest; turn the 8 Act III proof item tasks into advancement tasks on `avaloria:starforge/<boss>`.
+- [x] Change the ambush prerequisites to match: shared `Requirements` record with `requires_any` in the core mod, used in `volitans.json`, `ignathos.json` and `leivekilth.json` (was `boss_filter.js`).
 - [ ] Reword each affected quest to state the number ("Defeat 1 of 9") in its subtitle or first line.
-- [ ] Test the chain in game, including an ambush after exactly the minimum kills.
+- [x] Test an ambush after exactly the minimum kills (headless, `/avaloria ambush Developer now`).
+- [ ] In game: walk the quest chain (the "N of M" text, optional markers, the Leivekilth quest's place in Act IV) and the full Starforge flow with a boss weapon instead of the stone.
 - [ ] Update feature docs and CHANGELOG.md.
 
 ## Files
 
 - `config/ftbquests/quests/chapters/act_1.snbt`, `act_2.snbt`, `act_iii.snbt`, `act_iv.snbt`
-- `kubejs/server_scripts/boss_progression/boss_filter.js`
-- `docs/features/ftb-quests.md`, `docs/features/kubejs.md`
+- `config/ftbquests/quests/chapters/act_v.snbt` (Azazel text)
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/Requirements.java`, `Ambush.java`, `../AmbushManager.java`
+- `datapacks/avaloria_core/data/avaloria/ambushes/volitans.json`, `ignathos.json`, `leivekilth.json`
+- `datapacks/avaloria_core/data/avaloria/tags/items/starforge/*.json`, `advancements/starforge/*.json`
+- `docs/features/ftb-quests.md`, `docs/features/boss-progression.md`
 
 ## Notes
 

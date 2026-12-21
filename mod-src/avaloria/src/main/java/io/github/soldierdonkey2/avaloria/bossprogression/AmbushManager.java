@@ -67,13 +67,12 @@ public final class AmbushManager {
         Holder<Biome> biome = level.getBiome(player.blockPosition());
         List<Ambush> ambushes = BossData.ambushes();
 
-        boolean anyPrerequisite = ambushes.stream().flatMap(a -> a.requires().stream())
-                .anyMatch(id -> KillRecords.hasAdvancement(player, id));
+        boolean anyPrerequisite = ambushes.stream().anyMatch(a -> a.requirements().anyMet(player));
         if (!anyPrerequisite) return "No ambush: no prerequisite kill records";
 
         List<Ambush> available = new ArrayList<>();
         for (Ambush a : ambushes) {
-            if (a.requires().stream().allMatch(id -> KillRecords.hasAdvancement(player, id)) && a.biome().matches(biome)) {
+            if (a.requirements().test(player) && a.biome().matches(biome)) {
                 available.add(a);
             }
         }

@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- boss-progression: Volitans ambushes also need 1 of the 9 Act I Luminous beasts beaten, and Ignathos ambushes also need Raevyx or Varasuchus, matching the quest book. Leivekilth ambushes unlock after Astralis (they needed the unreachable End Knight).
 - kubejs: holding or using a Stellar Lighter before beating the Blot no longer cancels the action or gives Darkness and Inked; the Stellar Hollow's entry check (Ignathos) replaces it.
 - ftb-quests: every boss quest in Acts I–IV and the epilogue completes for everyone who damaged the boss (and their quest team), not only the killer's team. A boss you beat before its quest unlocks counts as soon as it does. Existing quest progress is kept.
 - boss-credit: everyone who damages a boss gets credit when it dies, not only the killer: hits from your pets, tamed dragons, mounts and arrows count, and players who died or logged out mid-fight get it on their next login. This covers ambush unlocks, Luminous beast unlocks, the Stellar Hollow (Ignathos) and the Blot's advancement. A summoned beast nobody hurt still credits its summoner. A tamed boss gives no credit.

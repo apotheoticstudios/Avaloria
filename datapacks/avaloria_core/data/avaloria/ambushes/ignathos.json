@@ -5,6 +5,13 @@
     "avaloria:beat_the_scarecrow",
     "avaloria:beat_basalt_executioner"
   ],
+  "requires_any": {
+    "count": 1,
+    "of": [
+      "avaloria:beat_raevyx",
+      "avaloria:beat_varasuchus"
+    ]
+  },
   "stage": 5,
   "color": "red"
 }

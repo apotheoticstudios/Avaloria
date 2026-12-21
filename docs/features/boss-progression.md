@@ -5,7 +5,7 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 ## Files
 
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossProgression.java`: registers the listeners below (called from the core mod's constructor).
-- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/`: datapack records and loaders (`BossData`, `Ambush`, `BeastSummon`, `BossRestrictions`, `AmbushSettings`, `BiomeRule`).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/data/`: datapack records and loaders (`BossData`, `Ambush`, `BeastSummon`, `BossRestrictions`, `AmbushSettings`, `BiomeRule`, `Requirements`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossKilledTrigger.java`: advancement criterion `avaloria:boss_killed`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: the kill record trigger and record lookups. Who gets credit: `BossCredit.java` ([boss-credit](boss-credit.md)).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/SpawnFilter.java`: the spawn filter.
@@ -28,13 +28,30 @@ The sections below were written from the two scripts (now deleted) and say where
 
 `BossData` registers five reload listeners (`AddReloadListenerEvent`), so `/reload` re-reads everything:
 
-- `data/<ns>/ambushes/<name>.json`, one ambush boss each: `boss`, `biome`, `requires` (advancement IDs), `stage`, `color` (a boss bar colour), `placement` (`ground` default, or `above_canopy` for Skyvern).
+- `data/<ns>/ambushes/<name>.json`, one ambush boss each: `boss`, `biome`, `requires` and `requires_any` (see [Requirements](#requirements-core-mod)), `stage`, `color` (a boss bar colour), `placement` (`ground` default, or `above_canopy` for Skyvern).
 - `data/<ns>/beast_summons/<name>.json`, one beast pit summon each: `entity`, `bait`, optional `catalyst`, `biome`, `radius`, `in_water`, `padding`.
 - `data/avaloria/boss_restrictions.json`: `banned`, `ritual_only`, `variants` (`{"rare": ..., "normal": [...]}`, the Luminous pairs) and `variant_unlock_range` (`horizontal` 128, `vertical` 64).
 - `data/avaloria/ambush_settings.json`: see Config.
 - `data/avaloria/boss_credit.json`: `direct_awards`, see [boss-credit](boss-credit.md).
 
 Biome rules are an ID or, with `#`, a tag (`BiomeRule`). Entries that fail to parse are skipped with a warning naming the file; a missing single file falls back to defaults. The ambush boss list is the set of `boss` fields.
+
+### Requirements (core mod)
+
+`bossprogression/data/Requirements` is the one record for "which advancements does a player need", shared by every data file that gates something on progress. Ambushes use it now; dimension locks and boss guidance are meant to reuse it ([nether-gate-progression](../todo/nether-gate-progression.md), [boss-guidance-title-popups](../todo/boss-guidance-title-popups.md)) rather than add their own. Two optional fields, inlined into the owning JSON object:
+
+```json
+"requires": ["avaloria:beat_skyvern"],
+"requires_any": {"count": 1, "of": ["avaloria:beat_red_mummy", "avaloria:beat_arid_yeti"]}
+```
+
+- `requires`: advancement IDs the player must all have (default none).
+- `requires_any`: at least `count` (default 1) of the IDs in `of`. A `count` below 1 or above the list size fails to parse, and the file is skipped with a warning.
+- Both must hold; with neither field everyone passes. A file with only `requires` reads as before.
+
+Java: `Requirements.MAP_CODEC` (inline into another `RecordCodecBuilder` with `.forGetter(...)`), `Requirements.CODEC` (standalone object), `test(ServerPlayer)` (both fields hold), `anyMet(ServerPlayer)` (holds any listed ID; the ambush check's early exit), `all()`, `isEmpty()`. Lookups go through `KillRecords.hasAdvancement`, so any advancement works, not only kill records.
+
+"N of M" is a count over separate advancements on purpose: one advancement with OR criteria would break `KillRecords.hasKilled`, which indexes every `avaloria:boss_killed` criterion per entity and so would mark every listed boss as killed.
 
 ### Kill records (core mod)
 
@@ -56,13 +73,13 @@ Who is credited is decided by [boss-credit](boss-credit.md): every player who da
 | --- | --- | --- | --- | --- |
 | `opposing_force:guzzler` | `#kubejs:wildlife_spawns/wetlands` | `theinkarena:blot_defeated` (the Blot) | 1 | green |
 | `opposing_force:skyvern` | `#kubejs:wildlife_spawns/jungles_tropics` | `opposing_force:guzzler` | 2 | blue |
-| `saintsdragons:volitans` | `#kubejs:wildlife_spawns/volitans` | `opposing_force:skyvern` | 3 | blue |
+| `saintsdragons:volitans` | `#kubejs:wildlife_spawns/volitans` | `opposing_force:skyvern` and 1 of the 9 Act I Luminous beasts (`requires_any`: `coral_sea_viper`, `cherry_tree_ent`, `golden_hermit_king`, `bogged_bone_stalker`, `arid_yeti`, `frigid_gator`, `red_mummy`, `wind_phoenix`, `albino_moth`) | 3 | blue |
 | `saintsdragons:raevyx` | `#kubejs:wildlife_spawns/flower_meadows` | `saintsdragons:volitans` | 4 | red |
 | `saintsdragons:varasuchus` | `#kubejs:wildlife_spawns/flower_meadows` | `saintsdragons:volitans` | 4 | purple |
-| `monsterexpansion:ignathos` | `#kubejs:wildlife_spawns/arid_wildlands` | `luminous_beasts:the_scarecrow`, `luminous_nether:basalt_executioner` | 5 | red |
+| `monsterexpansion:ignathos` | `#kubejs:wildlife_spawns/arid_wildlands` | `luminous_beasts:the_scarecrow`, `luminous_nether:basalt_executioner`, and 1 of `saintsdragons:raevyx` / `saintsdragons:varasuchus` (`requires_any`) | 5 | red |
 | `monsterexpansion:rakoth` | `#kubejs:wildlife_spawns/arid_wildlands` | `foolish:astralis` | 6 | yellow |
 | `monsterexpansion:skrythe` | `#kubejs:wildlife_spawns/mountain_peaks` | `foolish:astralis` | 6 | white |
-| `monsterexpansion:leivekilth` | `#kubejs:wildlife_spawns/cold_waters` | `foolish:end_knight` | 7 | blue |
+| `monsterexpansion:leivekilth` | `#kubejs:wildlife_spawns/cold_waters` | `foolish:astralis` | 6 | blue |
 
 - **Luminous pairs** (normal → rare): `tree_ent` → `cherry_tree_ent`, `hermit_king` → `golden_hermit_king`, `mummy` → `red_mummy`, `sea_viper` → `coral_sea_viper`, `yeti` → `arid_yeti`, `vile_gator` → `frigid_gator`, `bone_stalker` → `bogged_bone_stalker`, `horseless_headsman` → `the_scarecrow`, `witch_doctor` → `woodland_witch_doctor`, `phoenix` → `wind_phoenix`, `crimson_mushlin_king` → `warped_mushlin_king`, `luminous_moth` → `albino_moth` (all `luminous_beasts:`); `luminous_beasts:piglin_executioner`, `luminous_beasts:basalt_executioner`, `luminous_nether:piglin_executioner` → `luminous_nether:basalt_executioner`; `luminous_beasts:the_furnace`, `luminous_beasts:soul_furnace`, `luminous_nether:the_furnace` → `luminous_nether:soul_furnace`.
 
@@ -87,10 +104,10 @@ Stored in the server's KubeJS persistent data (`<world>/kubejs_persistent_data.n
 
 ### Ambushes
 
-Core mod: `AmbushManager`, same steps and messages, with the numbers from `ambush_settings.json` and the prerequisites as advancement IDs (`requires`). "Hasn't killed" means no kill record for the boss's entity type. The countdown runs on `TickScheduler`. `/avaloria ambush <player>` (permission 2) runs the check for one player at once and says why nothing happened; `now` skips the countdown. Script behaviour:
+Core mod: `AmbushManager`, same steps and messages, with the numbers from `ambush_settings.json` and the prerequisites as advancement IDs (`requires`, `requires_any`; checked by `Requirements.test`). A player with none of the IDs named in any ambush gets `No ambush: no prerequisite kill records`. "Hasn't killed" means no kill record for the boss's entity type. The countdown runs on `TickScheduler`. `/avaloria ambush <player>` (permission 2) runs the check for one player at once and says why nothing happened; `now` skips the countdown. Script behaviour:
 
 1. Every 2400 server ticks, each player who is alive, not a spectator and has `minecraft:bad_omen` is checked.
-2. A boss qualifies when the player has every prerequisite kill and the biome at the player matches (exact ID, or a tag when the rule starts with `#`).
+2. A boss qualifies when the player has every prerequisite kill and the biome at the player matches (exact ID, or a tag when the rule starts with `#`). Core mod: and enough of `requires_any`.
 3. Candidates are the qualifying bosses the player hasn't killed, or all qualifying bosses when there are none. The highest stage among them is chosen; with chance 0.10 the lower stages are chosen instead (if any). Then one boss is picked at random.
 4. Placement: the player's block centre at the player's Y. Skyvern: `y = min(maxBuildHeight - 8, max(canopy + 12, playerY + 24))`, canopy from the `MOTION_BLOCKING` heightmap. If `y < canopy + 4` (only when the ceiling cuts it off), yellow chat `Skyvern needs room above the canopy. Move to a lower clearing and try again.` and Bad Omen is kept.
 5. Countdown: a boss bar `INCOMING: <PATH IN CAPS, _ as spaces>` in the boss's colour, full at 5, shown to that player only, and red chat `Something ancient stirs in the area... Spawning in 5 seconds!`. Every 20 ticks it aborts silently (bar removed) if the player is offline, dead, a spectator, lost Bad Omen, changed dimension, or is more than 64 blocks away horizontally from the target. Otherwise the bar counts down with yellow chat `Spawning in N...`.
@@ -156,6 +173,7 @@ The beast bar range (60) and the ritual (dimension `bbv:endnew`, height 20) are 
 
 ## Changes
 
+- 2026-12-20: Shared [Requirements](#requirements-core-mod) record with `requires_any` (`{"count", "of"}`), used by ambushes ([todo](../todo/ftb-quests-miniboss-counts.md)). Volitans also needs 1 of the 9 Act I Luminous beasts, Ignathos also needs 1 of Raevyx/Varasuchus, and Leivekilth unlocks after Astralis at stage 6 (it required the End Knight, which can't be reached because BBV redirects the End). Tested headless (`--keep-running`/`--send`, joined after 36 and 49 s; `Loaded 9 ambushes`, nothing skipped; 1017 ERROR lines at join, none from the change). With Bad Omen and every advancement revoked: `beat_skyvern` alone in `minecraft:deep_ocean` gave `No ambush: no unlocked boss matches biome`, adding `beat_red_mummy` started a Volitans; scarecrow and basalt executioner alone in `/fillbiome`d `eroded_badlands` gave no ambush, adding `beat_varasuchus` started an Ignathos; `beat_astralis` alone in `cold_ocean` started a Leivekilth. The test world's player had been saved dead (Health 0); its `level.dat` Health was set to 20 first.
 - 2026-12-20: 10 more kill records for the quest book's bosses: `beat_scarlant_queen`, `beat_pyre`, `beat_timewelder`, `beat_varmint_king`, `beat_thrasher`, `beat_sacilic_abomination`, `beat_thunderbird`, `beat_terrorflora`, `beat_ignivorus`, `beat_the_ender_dragon` ([boss-credit](boss-credit.md#changes)).
 - 2026-12-20: The Guzzler ambush (`ambushes/guzzler.json`) requires `theinkarena:blot_defeated` instead of `avaloria:beat_ink_titan`, so the whole Ink Arena, ending with the Blot, unlocks ambushes ([ftb-quests-group-ink-arena](../todo/ftb-quests-group-ink-arena.md)). Tested headless: `Loaded 9 ambushes`, nothing skipped.
 - 2026-12-20: Core mod: beast pit summons, the Ignivorus ritual, beast bars and `/checkbiometags`; `beast_summoning.js` deleted, so the port is complete. `ending.js`, `boss_crafting.js` and `blot_thing.js` don't use either script (no `spawnCustomBoss`, no shared ForgeData); KubeJS logs `Loaded 9/9 KubeJS server scripts ... with 0 errors`. Tested headless: pass, joined after 117 s, 764 ERROR lines, none from the change. `execute as Developer run checkbiometags current` and `id minecraft:swamp` printed the swamp's tags (including `#kubejs:wildlife_spawns/wetlands`), `id minecraft:nope` the not-found message; a `/summon`ed Arid Yeti killed by `/damage ... by Developer` granted `beat_arid_yeti`. The beast pit and ritual need a right-click and were not tested headlessly.
