@@ -15,6 +15,9 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | Rerolling | Trade Cycling (`mods/trade-cycling-forge-1.20.1-1.0.7.jar`, added by the user in the CurseForge app). Run `./fetch.sh --generate` and commit `mods.json`. |
 | Transport | A minimal in-house core mod feature: pick up a villager as an item and place it back, nothing else (no farms, breeders or trader blocks). The item keeps the villager's full data (profession, level, trades, gossip). No other mod for transport. |
 | Which zombie villagers persist | Those converted from villagers and those placed by village generation. Naturally spawned ones still despawn. |
+| Structure zombie villagers | Any zombie villager placed by a structure template (Forge spawn type STRUCTURE), including modded villages and ruins, persists; also guarded with `MobSpawnEvent.AllowDespawn` because `letmedespawn` resets the persistence flag. |
+| Villager item | Fire-resistant and never despawns when dropped. |
+| JEI | No JEI entry for the villager item. |
 
 ## Steps
 
@@ -35,3 +38,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 
 - 2026-11-28: A web search found 1.20.1 Forge builds of Easy Villagers and Trade Cycling listed on Modrinth. No 1.20.1 file was confirmed for Carry On. No files were downloaded.
 - 2026-12-20: Mods: chose Trade Cycling plus an in-house pickup over Easy Villagers (rerolling only in its trader block, unused blocks) and Carry On (pack-wide carrying, no confirmed 1.20.1 file).
+- 2026-12-20: Recommended answers accepted by the user.
