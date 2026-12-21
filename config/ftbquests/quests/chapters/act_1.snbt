@@ -47,21 +47,12 @@
 			entity_vis_size: 1.0f
 			id: "47E8009EB42D5D94"
 			tasks: [{
-				entity: "theinkarena:ink_titan"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_ink_titan"
+				criterion: ""
+				icon: "theinkarena:natural_ink_titan_spawn_egg"
 				id: "7F91D9221D2DF3A3"
 				title: "Fell the TITAN"
-				type: "kill"
-				value: 1L
+				type: "advancement"
 			}]
 			x: -2.0d
 			y: 0.5d
@@ -100,20 +91,12 @@
 			id: "02F4E0B9F92B8F2F"
 			subtitle: "Found in jungles."
 			tasks: [{
-				entity: "opposing_force:skyvern"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_skyvern"
+				criterion: ""
+				icon: "opposing_force:skyvern_spawn_egg"
 				id: "41E137467D2E9BB3"
-				type: "kill"
-				value: 1L
+				title: "Defeat Skyvern"
+				type: "advancement"
 			}]
 			x: 8.0d
 			y: 0.5d
@@ -131,20 +114,12 @@
 			id: "5AAFD59DF249101E"
 			subtitle: "Found in the swamp."
 			tasks: [{
-				entity: "opposing_force:guzzler"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_guzzler"
+				criterion: ""
+				icon: "opposing_force:guzzler_spawn_egg"
 				id: "148E2A67028901D5"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Guzzler"
+				type: "advancement"
 			}]
 			x: 5.0d
 			y: 0.5d
@@ -175,20 +150,12 @@
 			id: "6EA6A2BBB9187EDF"
 			subtitle: "Found on the coasts..."
 			tasks: [{
-				entity: "saintsdragons:volitans"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_volitans"
+				criterion: ""
+				icon: "saintsdragons:volitans_spawn_egg"
 				id: "72670AFD48363846"
-				type: "kill"
-				value: 1L
+				title: "Defeat Volitans"
+				type: "advancement"
 			}]
 			x: 12.5d
 			y: 0.5d
@@ -210,20 +177,12 @@
 			subtitle: "Found in the sea."
 			tasks: [
 				{
-					entity: "luminous_beasts:coral_sea_viper"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_coral_sea_viper"
+					criterion: ""
+					icon: "luminous_beasts:coral_sea_viper_spawn_egg"
 					id: "302F4D22FCD0E63A"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Coral Sea Viper"
+					type: "advancement"
 				}
 				{
 					id: "57FB1AE83470EE49"
@@ -249,20 +208,12 @@
 			subtitle: "I wonder where I could find this beast..."
 			tasks: [
 				{
-					entity: "luminous_beasts:cherry_tree_ent"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_cherry_tree_ent"
+					criterion: ""
+					icon: "luminous_beasts:cherry_tree_ent_spawn_egg"
 					id: "4D74B7C990D05AE1"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Cherry Tree Ent"
+					type: "advancement"
 				}
 				{
 					id: "5713499C264C01F8"
@@ -290,20 +241,12 @@
 			subtitle: "Found along the coasts"
 			tasks: [
 				{
-					entity: "luminous_beasts:golden_hermit_king"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_golden_hermit_king"
+					criterion: ""
+					icon: "luminous_beasts:golden_hermit_king_spawn_egg"
 					id: "0E8E9C6EF18C46EC"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Golden Hermit King"
+					type: "advancement"
 				}
 				{
 					id: "0FAF7DBE2F4BB927"
@@ -331,20 +274,12 @@
 			subtitle: "Found in wetlands."
 			tasks: [
 				{
-					entity: "luminous_beasts:bogged_bone_stalker"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_bogged_bone_stalker"
+					criterion: ""
+					icon: "luminous_beasts:bogged_bone_stalker_spawn_egg"
 					id: "31CF2E1FD3F8FE37"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Bogged Bone Stalker"
+					type: "advancement"
 				}
 				{
 					id: "14ACB7AB265EA24D"
@@ -371,20 +306,12 @@
 			subtitle: "Found in arid wildlands."
 			tasks: [
 				{
-					entity: "luminous_beasts:arid_yeti"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_arid_yeti"
+					criterion: ""
+					icon: "luminous_beasts:arid_yeti_spawn_egg"
 					id: "1EA713D32416AA3B"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Arid Yeti"
+					type: "advancement"
 				}
 				{
 					id: "1AF7B987E50AC9E8"
@@ -412,20 +339,12 @@
 			subtitle: "Found in oceans."
 			tasks: [
 				{
-					entity: "luminous_beasts:frigid_gator"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_frigid_gator"
+					criterion: ""
+					icon: "luminous_beasts:frigid_gator_spawn_egg"
 					id: "147F165D09FA1EAD"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Frigid Gator"
+					type: "advancement"
 				}
 				{
 					id: "41B8BAD793CD3606"
@@ -452,20 +371,12 @@
 			subtitle: "Found in the dryest parts of the overworld."
 			tasks: [
 				{
-					entity: "luminous_beasts:red_mummy"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_red_mummy"
+					criterion: ""
+					icon: "luminous_beasts:red_mummy_spawn_egg"
 					id: "0D3F58C8A0A6030C"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Red Mummy"
+					type: "advancement"
 				}
 				{
 					id: "15462F236E7E3D51"
@@ -494,20 +405,12 @@
 			subtitle: "Found in dark taigas."
 			tasks: [
 				{
-					entity: "luminous_beasts:wind_phoenix"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_wind_phoenix"
+					criterion: ""
+					icon: "luminous_beasts:wind_phoenix_spawn_egg"
 					id: "17BDFD24A8109176"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Wind Phoenix"
+					type: "advancement"
 				}
 				{
 					id: "5BD74DA8C8D49247"
@@ -536,20 +439,12 @@
 			subtitle: "Found in dark taigas."
 			tasks: [
 				{
-					entity: "luminous_beasts:albino_moth"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_albino_moth"
+					criterion: ""
+					icon: "luminous_beasts:albino_moth_spawn_egg"
 					id: "6E02882DF637BA9D"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Albino Moth"
+					type: "advancement"
 				}
 				{
 					id: "5714852F17EFC187"

@@ -61,20 +61,12 @@
 			size: 6.0d
 			subtitle: "Slay the final beast remaining in the world!"
 			tasks: [{
-				entity: "saintsdragons:ignivorus"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_ignivorus"
+				criterion: ""
+				icon: "saintsdragons:ignivorus_spawn_egg"
 				id: "7AAE83C3C4B93E7F"
-				type: "kill"
-				value: 1L
+				title: "Defeat Ignivorus"
+				type: "advancement"
 			}]
 			title: "Defeat &l&6Ignivorus"
 			x: 0.0d
@@ -88,20 +80,12 @@
 			size: 7.0d
 			subtitle: "Kill them all!"
 			tasks: [{
-				entity: "bbv:the_ender_dragon"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "FORCE_ON"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_the_ender_dragon"
+				criterion: ""
+				icon: "bbv:the_ender_dragon_spawn_egg"
 				id: "01F65EF002501EB1"
-				type: "kill"
-				value: 1L
+				title: "Slay the Ender Dragon"
+				type: "advancement"
 			}]
 			title: "Slay &l&5The Ender Dragon"
 			x: 0.0d

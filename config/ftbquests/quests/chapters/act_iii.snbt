@@ -152,20 +152,12 @@
 			size: 4.0d
 			subtitle: "Tyrant of the Stellar Hollows..."
 			tasks: [{
-				entity: "foolish:astralis"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_astralis"
+				criterion: ""
+				icon: "foolish:astralis_spawn_egg"
 				id: "7299B2FA38D995ED"
-				type: "kill"
-				value: 1L
+				title: "Defeat Astralis"
+				type: "advancement"
 			}]
 			x: 13.0d
 			y: 0.0d
@@ -204,20 +196,12 @@
 			entity_vis_size: 1.0f
 			id: "4A25DF0E981BD44B"
 			tasks: [{
-				entity: "foolish:scarlant_queen"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_scarlant_queen"
+				criterion: ""
+				icon: "foolish:scarlant_queen_spawn_egg"
 				id: "118EC00907A0D8E4"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Scarlant Queen"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: -4.0d
@@ -239,20 +223,12 @@
 			entity_vis_size: 1.0f
 			id: "3B9455F4ECA20EC1"
 			tasks: [{
-				entity: "foolish:pyre"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_pyre"
+				criterion: ""
+				icon: "foolish:pyre_spawn_egg"
 				id: "149A9380F9272FAE"
-				type: "kill"
-				value: 1L
+				title: "Defeat Pyre"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: -1.0d
@@ -274,20 +250,12 @@
 			entity_vis_size: 1.0f
 			id: "6543D03D918B53B1"
 			tasks: [{
-				entity: "foolish:timewelder"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_timewelder"
+				criterion: ""
+				icon: "foolish:timewelder_spawn_egg"
 				id: "6C4D5B6BDA4EA9B4"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Timewelder"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: -2.5d
@@ -309,20 +277,12 @@
 			entity_vis_size: 1.0f
 			id: "7FC1289C2C064E45"
 			tasks: [{
-				entity: "foolish:varmint_king"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_varmint_king"
+				criterion: ""
+				icon: "foolish:varmint_king_spawn_egg"
 				id: "2203C0CBE7607290"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Varmint King"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: 1.0d
@@ -344,20 +304,12 @@
 			entity_vis_size: 1.0f
 			id: "2C0C8DFBA101642C"
 			tasks: [{
-				entity: "foolish:thrasher"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_thrasher"
+				criterion: ""
+				icon: "foolish:thrasher_spawn_egg"
 				id: "7053D8DEC496595D"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Thrasher"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: 4.0d
@@ -379,20 +331,12 @@
 			entity_vis_size: 1.0f
 			id: "6F78131C7BCD2180"
 			tasks: [{
-				entity: "foolish:sacilic_abomination"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_sacilic_abomination"
+				criterion: ""
+				icon: "foolish:sacilic_abomination_spawn_egg"
 				id: "1894C40FD398BDA7"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Sacilic Abomination"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: 2.5d
@@ -414,20 +358,12 @@
 			entity_vis_size: 1.0f
 			id: "057E86F909F16B49"
 			tasks: [{
-				entity: "foolish:thunderbird"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_thunderbird"
+				criterion: ""
+				icon: "foolish:thunderbird_spawn_egg"
 				id: "2ADEAC42221BA555"
-				type: "kill"
-				value: 1L
+				title: "Defeat the Thunderbird"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: 5.5d
@@ -449,20 +385,12 @@
 			entity_vis_size: 1.0f
 			id: "10C805861BF4B108"
 			tasks: [{
-				entity: "foolish:terrorflora"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_terrorflora"
+				criterion: ""
+				icon: "foolish:terrorflora_spawn_egg"
 				id: "2B04112409DC44EF"
-				type: "kill"
-				value: 1L
+				title: "Defeat Terrorflora"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: -5.5d

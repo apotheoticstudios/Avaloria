@@ -144,20 +144,12 @@
 			id: "253C7CD0AE3C4E35"
 			subtitle: "Flowers will mark your grave..."
 			tasks: [{
-				entity: "saintsdragons:raevyx"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_raevyx"
+				criterion: ""
+				icon: "saintsdragons:raevyx_spawn_egg"
 				id: "7E91DA4D16522842"
-				type: "kill"
-				value: 1L
+				title: "Defeat Raevyx"
+				type: "advancement"
 			}]
 			x: 4.0d
 			y: -1.0d
@@ -176,20 +168,12 @@
 			id: "00551D267A9B3AA4"
 			subtitle: "Flowers will mark your grave..."
 			tasks: [{
-				entity: "saintsdragons:varasuchus"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_varasuchus"
+				criterion: ""
+				icon: "saintsdragons:varasuchus_spawn_egg"
 				id: "3A10650F992D471D"
-				type: "kill"
-				value: 1L
+				title: "Defeat Varasuchus"
+				type: "advancement"
 			}]
 			x: 4.0d
 			y: 1.0d
@@ -206,20 +190,12 @@
 			subtitle: "Found in the valley of lost souls."
 			tasks: [
 				{
-					entity: "luminous_nether:soul_furnace"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_soul_furnace"
+					criterion: ""
+					icon: "luminous_nether:soul_furnace_spawn_egg"
 					id: "2299916016319A65"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Soul Furnace"
+					type: "advancement"
 				}
 				{
 					id: "5747BF2FA0AA7FF0"
@@ -242,20 +218,12 @@
 			subtitle: "Found in the deltas."
 			tasks: [
 				{
-					entity: "luminous_nether:basalt_executioner"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_basalt_executioner"
+					criterion: ""
+					icon: "luminous_nether:basalt_executioner_spawn_egg"
 					id: "0993306EEB6D0871"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Basalt Executioner"
+					type: "advancement"
 				}
 				{
 					id: "6C239F5A90483810"
@@ -281,20 +249,12 @@
 			subtitle: "Found in temperate forests."
 			tasks: [
 				{
-					entity: "luminous_beasts:the_scarecrow"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_the_scarecrow"
+					criterion: ""
+					icon: "luminous_beasts:the_scarecrow_spawn_egg"
 					id: "76C15ECC0BA5B5BF"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Scarecrow"
+					type: "advancement"
 				}
 				{
 					id: "0C086A17AF466BE5"
@@ -323,20 +283,12 @@
 			id: "6B278F815CFC604B"
 			subtitle: "King of the wildlands."
 			tasks: [{
-				entity: "monsterexpansion:ignathos"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_ignathos"
+				criterion: ""
+				icon: "monsterexpansion:ignathos_spawn_egg"
 				id: "539A5A05F0D5D5BE"
-				type: "kill"
-				value: 1L
+				title: "Defeat Ignathos"
+				type: "advancement"
 			}]
 			x: 10.0d
 			y: 0.0d
@@ -370,20 +322,12 @@
 			subtitle: "Take a wild guess..."
 			tasks: [
 				{
-					entity: "luminous_beasts:warped_mushlin_king"
-					entity_use_tag: false
-					entity_vis_idle_mode: "USE_GLOBAL"
-					entity_vis_offset_x: 0.0f
-					entity_vis_offset_y: 0.0f
-					entity_vis_rotation: 0.0f
-					entity_vis_silhouette_mode: "NONE"
-					entity_vis_size: 1.0f
-					entity_vis_spin_mode: "USE_GLOBAL"
-					entity_vis_use_as_quest_icon: false
-					entity_vis_walk_mode: "USE_GLOBAL"
+					advancement: "avaloria:beat_warped_mushlin_king"
+					criterion: ""
+					icon: "luminous_beasts:warped_mushlin_king_spawn_egg"
 					id: "71F66AF3B4946E63"
-					type: "kill"
-					value: 1L
+					title: "Defeat the Warped Mushlin King"
+					type: "advancement"
 				}
 				{
 					id: "1265607998E090F8"

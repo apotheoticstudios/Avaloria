@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "avaloria:boss_killed",
+      "conditions": {
+        "entity": "foolish:thrasher"
+      }
+    }
+  }
+}

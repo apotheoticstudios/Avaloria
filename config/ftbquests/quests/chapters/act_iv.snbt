@@ -40,20 +40,12 @@
 			size: 4.0d
 			subtitle: "Found in the wildlands..."
 			tasks: [{
-				entity: "monsterexpansion:rakoth"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_rakoth"
+				criterion: ""
+				icon: "monsterexpansion:rakoth_spawn_egg"
 				id: "4B6E7A5BD9388493"
-				type: "kill"
-				value: 1L
+				title: "Defeat Rakoth"
+				type: "advancement"
 			}]
 			x: -2.0d
 			y: 0.0d
@@ -73,20 +65,12 @@
 			size: 4.0d
 			subtitle: "Found in the highest peaks of this world!"
 			tasks: [{
-				entity: "monsterexpansion:skrythe"
-				entity_use_tag: false
-				entity_vis_idle_mode: "USE_GLOBAL"
-				entity_vis_offset_x: 0.0f
-				entity_vis_offset_y: 0.0f
-				entity_vis_rotation: 0.0f
-				entity_vis_silhouette_mode: "NONE"
-				entity_vis_size: 1.0f
-				entity_vis_spin_mode: "USE_GLOBAL"
-				entity_vis_use_as_quest_icon: false
-				entity_vis_walk_mode: "USE_GLOBAL"
+				advancement: "avaloria:beat_skrythe"
+				criterion: ""
+				icon: "monsterexpansion:skrythe_spawn_egg"
 				id: "386AF5A8FF94746C"
-				type: "kill"
-				value: 1L
+				title: "Defeat Skrythe"
+				type: "advancement"
 			}]
 			x: 6.0d
 			y: 0.0d

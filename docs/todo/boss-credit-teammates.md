@@ -4,7 +4,7 @@ Credit teammates for every boss kill. Most progression is recorded only for the 
 
 - **Feature:** `boss-credit` (new; create `docs/features/boss-credit.md`)
 - **Added:** 2026-11-29
-- **Progress:** 1/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 6/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -24,18 +24,22 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 ## Steps
 
-- [ ] List every place that credits one player for a boss kill and record it in the feature doc.
+- [x] List every place that credits one player for a boss kill and record it in the feature doc ([Credit sites](../features/boss-credit.md#credit-sites)).
 - [x] Core mod: track every player who damages a listed boss, counting projectiles, summons, pets and mounts, and, when it dies, grant its hidden advancement, holding it in a pending list for offline players. Add the boss list datapack, reusing the advancement files the port created. Also grant `theinkarena:blot_defeated` for pet and mount damage, and credit the summoner when a summoned beast had no damager.
-- [ ] After [boss-progression-port-to-core](boss-progression-port-to-core.md), use the credit for ambush prerequisites and Luminous beast unlocks in the core mod, and switch the quest book's boss kill tasks to advancement tasks.
-- [ ] Use the same system for the unlocks in other todos that have landed: [Ink Arena](ftb-quests-group-ink-arena.md), [True Azazel](ftb-quests-azazel-true-form.md) and the [Nether gate](nether-gate-progression.md).
-- [ ] Test with two players: killer and helper (on one quest team and on two), a teammate who didn't fight, damage through a pet or mount, a player who dies or disconnects mid-fight, and an existing world. Headless smoke test.
-- [ ] Update feature doc, feature map, docs index and CHANGELOG.md.
+- [x] After [boss-progression-port-to-core](boss-progression-port-to-core.md), use the credit for ambush prerequisites and Luminous beast unlocks in the core mod, and switch the quest book's boss kill tasks to advancement tasks.
+  - Ambushes and Luminous unlocks needed no change: `AmbushManager.check` and `SpawnFilter.variantUnlocked` read the kill record advancements (`KillRecords.hasAdvancement`/`hasKilled`) that `BossCredit` grants.
+  - Added the 10 missing `beat_*` files and converted all 33 boss kill tasks (same task IDs); the prologue zombies stay a kill task.
+- [x] Use the same system for the unlocks in other todos that have landed: [Ink Arena](ftb-quests-group-ink-arena.md) (Stellar Hollow lock on `beat_ignathos`, Blot via `direct_awards`). [True Azazel](ftb-quests-azazel-true-form.md) and the [Nether gate](nether-gate-progression.md) haven't landed; their Decisions already say to credit through `BossCredit`, so that work is theirs.
+- [x] Headless smoke test, and an existing world: quest progress made before the kill-task conversion survives it (see [boss-credit](../features/boss-credit.md#changes)).
+- [ ] Test with two players: killer and helper (on one quest team and on two), a teammate who didn't fight, damage through a pet or mount in a real fight, a player who dies or disconnects mid-fight. Needs two real players in game.
+- [x] Update feature doc, feature map, docs index and CHANGELOG.md.
 
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
 - `datapacks/avaloria_core/`
 - `config/ftbquests/quests/chapters/`
+- `datapacks/avaloria_core/data/avaloria/advancements/beat_*.json`
 - `docs/features/boss-credit.md`
 
 ## Notes
@@ -62,3 +66,8 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-12-20: Inferred: pending credit is overworld `SavedData` `avaloria_boss_credit` (UUID → entity types), applied on `PlayerLoggedInEvent` with the current `beat_*` files and `direct_awards` (mirrors `KubeJsRecordMigration.onPlayerLoggedIn`).
 - 2026-12-20: Inferred: a tamed boss (an `OwnableEntity` with an owner) records no damage and credits nobody, not even its killer.
 - 2026-12-20: Inferred: `BossCredit.creditDamagers(LivingEntity)` is public, for bosses removed without a death event (True Azazel).
+- 2026-12-20: `saintsdragons:ignivorus` and `bbv:the_ender_dragon` both fire `LivingDeathEvent` (killed headlessly with `/damage ... by Developer`), so their epilogue quests use advancement tasks too.
+- 2026-12-20: Inferred: converted task titles are "Defeat <name>", with "the" for creature names (the Guzzler, the Coral Sea Viper, the Scarlant Queen) and without for proper names (Skyvern, Volitans, Ignathos, Pyre, Terrorflora); the Ink Titan keeps "Fell the TITAN" and the Ender Dragon reads "Slay the Ender Dragon" (mirrors the Blot task's "Defeat the Blot" in `act_1.snbt` and the epilogue quest titles).
+- 2026-12-20: Inferred: task icons are the boss's spawn egg (`<entity>_spawn_egg`; the Ink Titan's is `theinkarena:natural_ink_titan_spawn_egg`) (mirrors the Azazel quest's `icon: "netherman:azazel_spawn_egg"` in `act_v.snbt`).
+- 2026-12-20: Advancement tasks complete when their quest becomes available if the player already holds the advancement: tested headless (Pyre quest completed the moment its dependency did). This answers the 2026-11-29 note for [ftb-quests-miniboss-counts](ftb-quests-miniboss-counts.md) and [boss-guidance-title-popups](boss-guidance-title-popups.md).
+- 2026-12-20: Azazel's quest task `netherman:kill_azazel` is granted for picking up the `netherman:manipulator_stick`, not for the kill, so it goes to whoever takes a staff. Left as is (listed in the feature doc's credit sites).

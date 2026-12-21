@@ -19,6 +19,7 @@ The quest book (FTB Quests): chapters in SNBT, one file per chapter, with all qu
 - `images: [...]` are decorations; an image with `entity_vis_enabled: true` renders an entity.
 - Text (`title`, `subtitle`, `description`) is inline, with `&` colour codes. There is no `lang/` folder.
 - Kill tasks (`type: "kill"`) credit the killer's quest team. Advancement tasks (`type: "advancement"`, `advancement`, `criterion: ""`) complete for anyone holding the advancement, so they follow the core mod's shared credit ([boss-credit](boss-credit.md)).
+- Every boss task is an advancement task on the boss's kill record `avaloria:beat_*` (the Blot: `theinkarena:blot_defeated`), with an explicit `title` ("Defeat ...") and spawn egg `icon`, because the kill records have no display. The only kill task is the prologue's 3 zombies (`5403865941F9DB96`). A new boss quest needs a `beat_*` file first ([boss-progression](boss-progression.md#kill-records-core-mod)).
 
 ### Ink Arena chain (Act I)
 
@@ -34,6 +35,7 @@ None.
 
 ## Changes
 
+- 2026-12-20: The 33 boss kill tasks (Acts I–IV and the epilogue) became advancement tasks on the `avaloria:beat_*` kill records, keeping their task IDs, so every player credited by [boss-credit](boss-credit.md) completes them for their team ([todo](../todo/boss-credit-teammates.md)). Dropped `entity`, `value` and the `entity_vis_*` fields; added `title` and `icon` (spawn eggs; the Ink Titan's is `theinkarena:natural_ink_titan_spawn_egg`; its title stays "Fell the TITAN"). Existing progress survives: quests completed before the edit stayed complete. Tested headless, see [boss-credit](boss-credit.md#changes).
 - 2026-12-20: Ink Arena grouped in Act I ([todo](../todo/ftb-quests-group-ink-arena.md)): the Blot quest moved from Act II (after Ignathos) to after the Ink Titan, with an advancement task on `theinkarena:blot_defeated` instead of a kill task (same task ID); the Ink Titan, its image and the arena link moved 2.5 left to make room; the Act II Blot entity image was removed. The Ink Membrane depends on the Blot; the three Act III Stellar Hollow quests depend on Ignathos. Reworded the arena (new description), Ink Titan, Blot, Ink Membrane, Guzzler, Ignathos and portal-lighting quests. The Guzzler ambush now requires `theinkarena:blot_defeated` (was `avaloria:beat_ink_titan`). Tested headless (`./run-pack.sh --headless --world "New World"`): pass, joined after 97 s, no FTB Quests errors in `logs/latest.log`, `Loaded 9 ambushes` with no skipped file, 764 ERROR lines (765 before).
 
 ## Gotchas
