@@ -25,6 +25,11 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Beast variants | Normal and rare Luminous variants share their stage's health, armor and strongest hit. |
 | Monster Expansion dropped hits | Keep the queue that holds hits during attacks, and apply every queued hit: remove the 2-tick check in `applyQueuedDamage`. |
 | Azazel shield stun heal | Removed: the shield stun no longer restores 20 health. |
+| Monster Expansion effects | Large monsters accept harmful effects (`MobEffectCategory.HARMFUL`) from any source; other effects stay blocked. |
+| Monster Expansion ×10 attacks | Skrythe's Seismic Roar and Leivekilth's Supercool Detonation get their own listed damage values in the boss JSON; the stage's strongest hit is set from the ordinary top attacks. |
+| Self-applied Resistance | Resistance at amplifier 4 or higher counts as invulnerability: Astralis's 1-in-10 Resistance XI is removed; the Blot's Resistance V while emerging stays (intro). Resistance II–III buffs (Terrorflora, Astralis, Scarlant Queen) stay as visible defences. |
+| Taming stun | The wild-dragon taming-stun health threshold scales by the same ratio as the dragon's retuned health. |
+| Boss heals | Kept: Mummy lifesteal and Thunderbird lightning healing (visible, with counterplay). |
 | Reload | `/reload` also updates bosses that already exist, keeping their health percentage. |
 
 ## Stat targets
@@ -114,3 +119,4 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - 2026-11-29: Attack matching: chose rules plus a few mixins over rules alone (identical attacks can't be separated) and a mixin for every attack (very large and fragile). The mods contain about 550 damage calls, including those of non-boss mobs.
 - 2026-11-29: Blot stats changed from stage 3 to between stages 1 and 2, because it is now required before the Guzzler.
 - 2026-11-29: The Ink Titan became a miniboss (60 health, 2 armor, hit 6) and the Blot took the stage 1 values (100 health, 2 armor, hit 8).
+- 2026-12-20: Monster Expansion effects: chose harmful effects from any source over only player-sourced harmful effects (needs an `addEffect` hook, unclear cloud sources) and allowing every effect (buffs could help the boss).
