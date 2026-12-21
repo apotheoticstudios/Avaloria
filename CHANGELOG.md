@@ -10,6 +10,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Fixes:
 
+- scrapping: the Bone Chestplate recipe no longer has an empty centre slot (it asked for an item from a mod that isn't installed); it takes Heavy Bone there instead.
 - kubejs: the Axolotl, Gatesentry, Plague Doctor and Swampland Folks armor recipes now ask for Axolotl Iron and Treated Leather; a typo had left those slots empty, so the pieces were far too cheap (the Axolotl helmet took one Flowering Azalea).
 - boss-progression: `/checkbiometags id <biome>` accepts IDs like `minecraft:swamp` and lists their tags; it used to fail or report no tags.
 
@@ -20,7 +21,7 @@ Newest first. One line per player-visible change, starting with the feature name
 - dimension-locks: the Stellar Hollow only lets in players who have beaten an Ignathos (`avaloria:beat_ignathos`); others get a message naming Ignathos and stay put. Leaving the Hollow always works. Players already in Act III must fight an Ignathos again to re-enter.
 - ftb-quests: the Blot quest moved from Act II to Act I, right after the Ink Titan: the Ink Arena is one fight, ending with the Blot. It completes for everyone who earns the Blot's advancement. The Ink Membrane quest now follows the Blot, and the Act III Stellar Hollow quests follow Ignathos instead.
 - boss-progression: Guzzler ambushes need the Blot beaten (`theinkarena:blot_defeated`) instead of the Ink Titan. Players who only beat the Ink Titan must beat the Blot first.
-- scrapping: scrapping armor now gives an Equipment Scrap bundle whose tooltip lists exactly what you get back: up to three quarters of each material the armor cost, less the more damaged it is. It opens by itself in your inventory. Each material returned costs the hammer one use (32 per hammer); a hammer that runs out still gives the full return, then breaks. The Meteordrive hammer shows "Scrap uses left". JEI lists each armor piece's scrapping recipe. Unopened old scrap boxes disappear.
+- scrapping: scrapping armor now gives an Equipment Scrap bundle whose tooltip lists exactly what you get back: up to three quarters of each material the armor cost, less the more damaged it is. It opens by itself in your inventory. Each material returned costs the hammer one use (32 per hammer); a hammer that runs out still gives the full return, then breaks. The Meteordrive hammer shows "Scrap uses left" in place of "Never breaks". JEI lists each armor piece's scrapping recipe. Unopened old scrap boxes disappear.
 - scrapping: anvils can repair armor and tools with leather, planks, cobblestone, iron, gold, diamonds and netherite again.
 - boss-progression: rare Luminous beasts (Cherry Tree Ent, Arid Yeti, The Scarecrow and the other beast pit summons) no longer spawn naturally; the beast pit summons them. Their spawn eggs and `/summon` now always work. Boss spawn rules moved from KubeJS into the core mod.
 - packfinder: new mod `packfinder` 1.4.0 (`mods/packfinder-1.4.0.jar`) loads the resource packs from `resourcepacks/` and the datapacks from `datapacks/`, replacing Paxi's `config/paxi/` folders. Pack priority is unchanged, except that `avaloria_compat` now loads on top.

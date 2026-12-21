@@ -72,7 +72,7 @@ var armor_sets = {
     gatesentry: new ArmorSet("lowlands_clothing", "gatesentry_armor", "chestplate").setTier("LEATHER").withCrafting("lowlands_clothing:treatedleather", "minecraft:iron_ingot", "minecraft:lantern"),
 
     // --- Opposing Force ---
-    bone: new ArmorSet("opposing_force", "bone", "chestplate").setTier("BONE").withCrafting("opposing_force:heavy_bone", "foolish:elongated_bone", "philipsruins:broken_bone"),
+    bone: new ArmorSet("opposing_force", "bone", "chestplate").setTier("BONE").withCrafting("opposing_force:heavy_bone", "foolish:elongated_bone"),
     slug_baron: new ArmorSet("opposing_force", "slug_baron", "chestplate").setTier("NETHERITE").withFoundry("minecraft:copper_block", "opposing_force:slug_eggs", "minecraft:netherite_scrap", "minecraft:moss_block"),
     deepwoven: new ArmorSet("opposing_force", "deepwoven", "tunic").setTier("LEATHER").withCrafting("opposing_force:deep_silk", "opposing_force:umber_fang"),
     recon_knight: new ArmorSet("opposing_force", "recon_knight", "chestplate").setTier("GOLD").withCrafting("opposing_force:electric_alloy", "opposing_force:electric_charge"),
