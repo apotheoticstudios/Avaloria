@@ -16,6 +16,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | The cult choice | The quest text warns the player to refuse. If they join, the fight after the cult quota (same death scene) also counts. No mixin; the free armor set from joining stays. |
 | Credit hook | Inferred: on `EntityLeaveLevelEvent` for `netherman:azazel_human` with removal reason `DISCARDED` and NBT `BossState` 100 or 101, call `BossCredit.creditDamagers` (everyone who damaged him; the join path discards in state 3 and is excluded). Replaces the plan's "nearby players". |
 | Lost mask or empty throne | Inferred: the quest text points to other mazes (each has a mask) and the craftable `netherman:nether_spawner` route (first Azazel's barrel has a mask), and warns that a worn mask breaks after saving the player 3 times. |
+| Mask quest | The "offer the mask" quest is optional and off the main chain, so a player who beat him early (and used the mask) is not blocked. |
+| Azazel quest credit | Inferred: the first Azazel quest's `netherman:kill_azazel` task (granted on picking up the manipulator staff) is reviewed here; convert it to `avaloria:beat_azazel` via `BossCredit` if that works headlessly. |
 
 ## Steps
 
@@ -42,3 +44,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - 2026-11-28: His dodge and invulnerable states are covered by [boss-balance-rebalance](boss-balance-rebalance.md).
 - 2026-12-20: Cult choice: chose a warning plus counting the quota fight over blocking the join with a mixin on the mod's network handler and over removing the free armor from the join barrel.
 - 2026-12-20: `maze_lpart2.nbt` holds the boss and a barrel with the mask; `netherman:enter_maze` (location trigger) can be the "find the throne" task. Its note names the wrong item ID (`azazel_mask`).
+- 2026-12-20: Recommended answer accepted by the user.
