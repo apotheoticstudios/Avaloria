@@ -4,7 +4,7 @@ Rebalance item stats with The Config of Alexandria, our own item and mob config 
 
 - **Feature:** `item-stats` (new; create `docs/features/item-stats.md`)
 - **Added:** 2026-11-28
-- **Progress:** 5/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 6/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -32,7 +32,7 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - [x] Decide what git tracks under `config/the_config_of_alexandria/`: `items/`, `entities/`, `settings/` and `.cache/` (its README says to ship `.cache/`); ignore `backups/`. Fill in `settings/dev_team.json`.
 - [x] Write the stat target table in the feature doc.
 - [x] Apply armor stats.
-- [ ] Apply weapon, tool and Curios stats.
+- [x] Apply weapon stats (tools, Curios and boss drops: later pass, per Scope).
 - [ ] `/alexandria reload` and `/alexandria verify`; check tooltips in game; headless smoke test.
 - [ ] Update feature doc, feature map, docs index, mod-configs doc and CHANGELOG.md.
 

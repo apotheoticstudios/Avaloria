@@ -287,7 +287,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 13.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -357,7 +357,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "avaloria:starforge/thrasher", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -409,7 +409,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/pyre", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 14.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -599,7 +599,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 5.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.2, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -615,7 +615,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -1.7, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -685,7 +685,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -887,7 +887,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/thunderbird", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 11.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.6, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -1985,7 +1985,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/terrorflora", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2217,7 +2217,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/timewelder", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2227,7 +2227,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/timewelder", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 17.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.2, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2369,7 +2369,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2495,7 +2495,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2601,7 +2601,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.5, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -2741,7 +2741,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 35.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 40.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.7, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3009,7 +3009,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 22.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 21.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.3, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3255,7 +3255,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3307,7 +3307,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3767,7 +3767,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 10.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3847,7 +3847,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "avaloria:starforge/sacilic_abomination", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 13.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 16.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.3, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3905,7 +3905,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -3991,7 +3991,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 14.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -4129,7 +4129,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 12.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -4539,7 +4539,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 16.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 18.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -4599,7 +4599,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 13.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 16.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -4657,7 +4657,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 12.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5234,7 +5234,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5440,7 +5440,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:enchantable/durability"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 15.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 10.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5478,7 +5478,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 12.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5584,7 +5584,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/varmint_king", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5648,7 +5648,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -1.5, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -5658,7 +5658,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 3.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
     ]
   }

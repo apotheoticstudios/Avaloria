@@ -29,7 +29,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -61,7 +61,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -71,7 +71,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -151,7 +151,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.5, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -167,7 +167,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -213,7 +213,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -337,7 +337,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 10.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
     ]
@@ -425,7 +425,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" },
       { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
     ]
@@ -508,7 +508,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -524,7 +524,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -646,7 +646,7 @@
     "apotheosis_tag": "",
     "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -696,7 +696,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -724,7 +724,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -740,7 +740,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -762,7 +762,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -778,7 +778,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -833,7 +833,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -849,7 +849,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -865,7 +865,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -875,7 +875,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -941,7 +941,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -1067,7 +1067,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -1271,7 +1271,7 @@
     "apotheosis_tag": "",
     "tags": [],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 10.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_knockback", "amount": 2.0, "operation": "addition", "slot": "mainhand" }
     ]
@@ -1414,7 +1414,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   },
@@ -1488,7 +1488,7 @@
     "apotheosis_tag": "",
     "tags": ["opposing_force:laser_blades"],
     "attributes": [
-      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
       { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
     ]
   }
