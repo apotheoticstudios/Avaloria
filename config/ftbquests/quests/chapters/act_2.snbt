@@ -138,7 +138,7 @@
 				"Cherry Grove, Flower Forest, Meadow, Sunflower Plains, Autumnal Grove,"
 				"Lavender Meadow, Strawberry Fields, Overgrowth, and Sacilite Bloom."
 				""
-				"Only one of the two blossoming-field bosses is required here."
+				"Defeat 1 of 2: Raevyx or Varasuchus. Either one opens the Nether."
 			]
 			entity_vis_size: 1.0f
 			id: "253C7CD0AE3C4E35"
@@ -162,7 +162,7 @@
 				"Cherry Grove, Flower Forest, Meadow, Sunflower Plains, Autumnal Grove,"
 				"Lavender Meadow, Strawberry Fields, Overgrowth, and Sacilite Bloom."
 				""
-				"Only one of the two blossoming-field bosses is required here."
+				"Defeat 1 of 2: Raevyx or Varasuchus. Either one opens the Nether."
 			]
 			entity_vis_size: 1.0f
 			id: "00551D267A9B3AA4"
@@ -184,9 +184,12 @@
 				"Use Cooked Beef on a lit Beast Pit with Nether Quartz in your offhand."
 				""
 				"Valid biome: Soul Sand Valley."
+				""
+				"Optional: unlocks nothing."
 			]
 			entity_vis_size: 1.0f
 			id: "4B8C3A106EF06E5D"
+			optional: true
 			subtitle: "Found in the valley of lost souls."
 			tasks: [
 				{
@@ -271,7 +274,7 @@
 				"43C201CFFB2A94E2"
 			]
 			description: [
-				"With Bad Omen active after defeating the Scarecrow and Basalt Executioner,"
+				"With Bad Omen active after defeating 2 of 2 beasts, the Scarecrow and the Basalt Executioner,"
 				"it can be summoned in:"
 				""
 				"Eroded Badlands, Fantasy Savanna, Lush Oasis,"
@@ -298,10 +301,10 @@
 				"253C7CD0AE3C4E35"
 				"00551D267A9B3AA4"
 			]
-			dependency_requirement: "one_completed"
 			entity_vis_size: 1.0f
 			id: "432874174B22DA10"
-			subtitle: "Not required to kill those dragons before going here, but you really should give them a try. You'll have to kill them some time either way."
+			min_required_dependencies: 1
+			subtitle: "Requires 1 of 2 dragons: Raevyx or Varasuchus."
 			tasks: [{
 				dimension: "minecraft:the_nether"
 				id: "74B1CA9615647B49"
@@ -316,9 +319,12 @@
 				"Use Warped Fungus on a lit Beast Pit with Nether Quartz in your offhand."
 				""
 				"Valid biome: Warped Forest."
+				""
+				"Optional: unlocks nothing."
 			]
 			entity_vis_size: 1.0f
 			id: "426100535F0325FF"
+			optional: true
 			subtitle: "Take a wild guess..."
 			tasks: [
 				{

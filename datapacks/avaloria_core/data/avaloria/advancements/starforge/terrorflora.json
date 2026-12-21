@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "has_proof": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "avaloria:starforge/terrorflora"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -168,7 +168,7 @@
 			hide_dependent_lines: true
 			id: "3B06890258D9B8CC"
 			description: [
-				"Keep one Stellar Stone or boss weapon from each of the Hollow's eight boss regions for the Starforge."
+				"Bring 8 of 8 proofs to the Starforge: one Stellar Stone, boss weapon or charm from each of the Hollow's eight boss regions."
 				"The forge keeps those items intact, so you can reuse them after making your Stellar Catalyst. Repair the broken forge with a Star Shard."
 			]
 			tasks: [{
@@ -397,96 +397,152 @@
 		}
 		{
 			dependencies: ["4A25DF0E981BD44B"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "00DB52C2AEB54047"
 			tasks: [{
+				advancement: "avaloria:starforge/scarlant_queen"
+				criterion: ""
+				icon: "foolish:scarlet_talisman"
 				id: "0BB90CBA488DC3BC"
-				item: "foolish:scarlet_talisman"
-				type: "item"
+				title: "Scarlet Talisman, Scarlant Scepter or Scarlet Crown"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: -2.5d
 		}
 		{
 			dependencies: ["6543D03D918B53B1"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "6AF1F2CDE1D215EE"
 			tasks: [{
+				advancement: "avaloria:starforge/timewelder"
+				criterion: ""
+				icon: "foolish:chronos_solitaire"
 				id: "1C7DB3DFD0BE5AD9"
-				item: "foolish:chronos_solitaire"
-				type: "item"
+				title: "Chronos Solitaire, Timewelder Spear or Hand(s) of Time"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["3B9455F4ECA20EC1"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "684439622ED920FA"
 			tasks: [{
+				advancement: "avaloria:starforge/pyre"
+				criterion: ""
+				icon: "foolish:white_hot_pearl"
 				id: "3336C83E8FA9D84E"
-				item: "foolish:white_hot_pearl"
-				type: "item"
+				title: "White Hot Pearl, Blazing Pitchfork or Incinerator"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["6F78131C7BCD2180"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "1DD2E6ABF827CFB6"
 			tasks: [{
+				advancement: "avaloria:starforge/sacilic_abomination"
+				criterion: ""
+				icon: "foolish:sacilic_heart"
 				id: "19FA0F9767093125"
-				item: "foolish:sacilic_heart"
-				type: "item"
+				title: "Sacilic Heart, Sacilite Hammer or Sacilite Charm"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["057E86F909F16B49"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "148262083B77AF0C"
 			tasks: [{
+				advancement: "avaloria:starforge/thunderbird"
+				criterion: ""
+				icon: "foolish:thunder_core"
 				id: "4D2F3A12BCE73879"
-				item: "foolish:thunder_core"
-				type: "item"
+				title: "Thunder Core, Thunder Caduceus or Charged Gauntlet"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: 3.5d
 		}
 		{
 			dependencies: ["2C0C8DFBA101642C"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "5D724EF120503F9A"
 			tasks: [{
+				advancement: "avaloria:starforge/thrasher"
+				criterion: ""
+				icon: "foolish:mire_jewel"
 				id: "16E0982154367024"
-				item: "foolish:mire_jewel"
-				type: "item"
+				title: "Mire Jewel, Battle Fan or Thrashing Apparatus"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["10C805861BF4B108"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "16C83E03A9003529"
 			tasks: [{
+				advancement: "avaloria:starforge/terrorflora"
+				criterion: ""
+				icon: "foolish:flora_gem"
 				id: "1CFD631FC92936DD"
-				item: "foolish:flora_gem"
-				type: "item"
+				title: "Flora Gem, Florasabre or Enriched Florin Seed"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: -3.5d
 		}
 		{
 			dependencies: ["7FC1289C2C064E45"]
+			description: [
+				"Hold any one of these. The Starforge takes the region's Stellar Stone, its boss weapons or its charm in this slot."
+				"If you already carry one and this stays open, drop it and pick it up again."
+			]
 			entity_vis_size: 1.0f
 			id: "03F97FC0ED60130C"
 			tasks: [{
+				advancement: "avaloria:starforge/varmint_king"
+				criterion: ""
+				icon: "foolish:radium_crystal"
 				id: "3A35A51DAE539AC8"
-				item: "foolish:radium_crystal"
-				type: "item"
+				title: "Radium Crystal, Waste Scythe or Corrosion Cannon"
+				type: "advancement"
 			}]
 			x: 7.5d
 			y: 0.5d

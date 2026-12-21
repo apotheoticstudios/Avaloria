@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- ftb-quests: quests say how many bosses each stage needs ("1 of 9", "1 of 2", "2 of 2"); the Soul Furnace and Warped Mushlin King are marked optional; a new optional Leivekilth quest follows Astralis in Act IV. The eight Starforge quests in Act III also accept the region's boss weapons and charm, not only the Stellar Stone.
 - boss-progression: Volitans ambushes also need 1 of the 9 Act I Luminous beasts beaten, and Ignathos ambushes also need Raevyx or Varasuchus, matching the quest book. Leivekilth ambushes unlock after Astralis (they needed the unreachable End Knight).
 - kubejs: holding or using a Stellar Lighter before beating the Blot no longer cancels the action or gives Darkness and Inked; the Stellar Hollow's entry check (Ignathos) replaces it.
 - ftb-quests: every boss quest in Acts I–IV and the epilogue completes for everyone who damaged the boss (and their quest team), not only the killer's team. A boss you beat before its quest unlocks counts as soon as it does. Existing quest progress is kept.

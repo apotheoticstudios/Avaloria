@@ -11,6 +11,7 @@ Under `data/avaloria/` ([docs](../../docs/features/boss-progression.md)):
 - `boss_restrictions.json`: `banned` and `ritual_only` bosses, Luminous `variants` (`rare` and its `normal` variants) and `variant_unlock_range`.
 - `ambush_settings.json`: `check_interval_ticks`, `warning_seconds`, `bad_omen_ticks`, `boss_bar_range`, `newest_stage_chance`.
 - `advancements/beat_<boss>.json`: hidden kill records, criterion `avaloria:boss_killed` with the `entity` it records.
+- `tags/items/starforge/<boss>.json` and `advancements/starforge/<boss>.json`: what the Starforge accepts per boss region, and a hidden advancement (`minecraft:inventory_changed`) for holding one; the Act III quests use them ([docs](../../docs/features/ftb-quests.md)).
 
 ## Scrapping
 

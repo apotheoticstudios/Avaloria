@@ -13,7 +13,7 @@ Progress = done steps / total steps in the todo file (rough).
 | Group the Ink Arena quests, including the Blot | 2026-11-28 | 4/5 | [todo/ftb-quests-group-ink-arena.md](todo/ftb-quests-group-ink-arena.md) |
 | Add The True Azazel to the questline | 2026-11-28 | 0/6 | [todo/ftb-quests-azazel-true-form.md](todo/ftb-quests-azazel-true-form.md) |
 | Keep Foolish boss structures out of the overworld; remove empty dragon nests | 2026-11-28 | 0/7 | [todo/structure-limits-boss-structures.md](todo/structure-limits-boss-structures.md) |
-| Clarify how many minibosses each stage needs | 2026-11-28 | 2/7 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |
+| Clarify how many minibosses each stage needs | 2026-11-28 | 6/7 | [todo/ftb-quests-miniboss-counts.md](todo/ftb-quests-miniboss-counts.md) |
 | Title popups saying what to do after a boss dies | 2026-11-28 | 0/6 | [todo/boss-guidance-title-popups.md](todo/boss-guidance-title-popups.md) |
 | Cheaper potions, explained earlier | 2026-11-28 | 0/6 | [todo/potions-cheaper.md](todo/potions-cheaper.md) |
 | JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 4/5 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |

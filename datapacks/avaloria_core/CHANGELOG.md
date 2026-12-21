@@ -5,5 +5,6 @@
 ### Added
 - Boss progression data: ambushes, beast summons, boss restrictions, ambush settings and kill record advancements, moved from the KubeJS scripts.
 - Boss progression: ambushes take an optional `requires_any` (`{"count", "of"}`); Volitans needs 1 of the 9 Act I Luminous beasts, Ignathos 1 of Raevyx/Varasuchus; Leivekilth requires Astralis (stage 6).
+- Quests: `avaloria:starforge/<boss>` item tags and hidden advancements for the Act III Starforge proofs.
 - Scrapping: `#minecraft:acquirable_job_site` no longer lists `minecraft:armorer`.
 - Scrapping: `recipes/scrapping.json` (rate 0.75, 32 hammer uses, tier hammers, tag fallbacks) and the `avaloria:scrappable/<tier>` item tags.

@@ -4,7 +4,7 @@ Make it clear how many minibosses each stage needs, and make the quest book and 
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 2/7 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 6/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -23,12 +23,12 @@ Settled on 2026-12-20. Change them here if the plan changes. Ambush gates now li
 ## Steps
 
 - [x] Confirm the counts per stage.
-- [ ] Update dependencies, minimum dependency counts and optional flags in the chapters; add the optional Leivekilth quest; turn the 8 Act III proof item tasks into advancement tasks on `avaloria:starforge/<boss>`.
+- [x] Update dependencies, minimum dependency counts and optional flags in the chapters; add the optional Leivekilth quest; turn the 8 Act III proof item tasks into advancement tasks on `avaloria:starforge/<boss>`.
 - [x] Change the ambush prerequisites to match: shared `Requirements` record with `requires_any` in the core mod, used in `volitans.json`, `ignathos.json` and `leivekilth.json` (was `boss_filter.js`).
-- [ ] Reword each affected quest to state the number ("Defeat 1 of 9") in its subtitle or first line.
+- [x] Reword each affected quest to state the number ("Defeat 1 of 9") in its subtitle or first line.
 - [x] Test an ambush after exactly the minimum kills (headless, `/avaloria ambush Developer now`).
 - [ ] In game: walk the quest chain (the "N of M" text, optional markers, the Leivekilth quest's place in Act IV) and the full Starforge flow with a boss weapon instead of the stone.
-- [ ] Update feature docs and CHANGELOG.md.
+- [x] Update feature docs and CHANGELOG.md.
 
 ## Files
 
@@ -40,6 +40,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Ambush gates now li
 - `docs/features/ftb-quests.md`, `docs/features/boss-progression.md`
 
 ## Notes
+
+- 2026-12-20: Done except the in-game walk-through (step 6). Commits: `boss-progression: shared Requirements record ...` and `ftb-quests: state stage counts ...`. Headless results in [boss-progression](../features/boss-progression.md#changes) and [ftb-quests](../features/ftb-quests.md#changes).
 
 2026-11-28: Current requirements.
 

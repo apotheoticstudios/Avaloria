@@ -75,6 +75,31 @@
 			x: 6.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["1EA046F5540281D0"]
+			description: [
+				"With Bad Omen active after defeating Astralis, it can be summoned in:"
+				""
+				"Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Frozen River,"
+				"Cold River, Snowy Beach, Frigid Mountains, and Permafrost Fields."
+				""
+				"Optional: not needed for Azazel."
+			]
+			entity_vis_size: 1.0f
+			id: "59A590CA19F97D87"
+			optional: true
+			subtitle: "Found in the frozen waters..."
+			tasks: [{
+				advancement: "avaloria:beat_leivekilth"
+				criterion: ""
+				icon: "monsterexpansion:leivekilth_spawn_egg"
+				id: "3C1E5A27D0B94F62"
+				title: "Defeat Leivekilth"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
 	]
 	title: "Act IV"
 }
