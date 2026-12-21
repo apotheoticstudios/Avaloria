@@ -12,4 +12,10 @@ Under `data/avaloria/` ([docs](../../docs/features/boss-progression.md)):
 - `ambush_settings.json`: `check_interval_ticks`, `warning_seconds`, `bad_omen_ticks`, `boss_bar_range`, `newest_stage_chance`.
 - `advancements/beat_<boss>.json`: hidden kill records, criterion `avaloria:boss_killed` with the `entity` it records.
 
+## Scrapping
+
+[docs](../../docs/features/scrapping.md):
+
+- `data/minecraft/tags/point_of_interest_type/acquirable_job_site.json`: removes `minecraft:armorer`, so villagers no longer take blast furnaces as a job site.
+
 Minecraft 1.20.1 (pack format 15).

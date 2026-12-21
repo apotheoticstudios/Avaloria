@@ -8,6 +8,7 @@ The core mod (`avaloria`). Shared code that the other Avaloria mods build on goe
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/Avaloria.java`: `@Mod` entry point. On the client, registers `DevRcon`'s server start/stop listeners.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/remote/`: run-pack's command listener (`DevRcon`, `RconListener`). See [run-pack](run-pack.md#on-demand-commands).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/`: boss progression, see [boss-progression](boss-progression.md). Registered from the constructor (`BossProgression.register`).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/scrapping/`: scrapping and armorer removal, see [scrapping](scrapping.md). Registered from the constructor (`Scrapping.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/`: the JEI plugin `avaloria:jei`, see [jei-compat](jei-compat.md). Found by JEI, not registered from the constructor.
 - `mod-src/avaloria/build.gradle`, `mod-src/avaloria/gradle.properties`, `mod-src/avaloria/src/main/resources/META-INF/mods.toml`: build and optional dependencies (JEI and Monster Expansion, compile-only, for [jei-compat](jei-compat.md)).
 - `datapacks/avaloria_core/`: the core mod's datapack (data in `data/avaloria/`), with `pack.properties`, `README.md` and `CHANGELOG.md` for [mod-publishing](mod-publishing.md).
