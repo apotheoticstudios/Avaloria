@@ -6,12 +6,15 @@ Add villager quality of life: trade rerolling, easier transport, and zombie vill
 - **Added:** 2026-11-28
 - **Progress:** 0/5 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Mods.**
-  - Recommended: [Easy Villagers](https://www.curseforge.com/minecraft/mc-mods/easy-villagers) with the recipes for its farm and machine blocks removed. One mod covers rerolling and carrying villagers as items.
-  - [Trade Cycling](https://www.curseforge.com/minecraft/mc-mods/trade-cycling) (rerolling only) plus [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) (carries any mob or block, a wider balance change).
-- **Which zombie villagers persist.** Recommended: those converted from villagers, and those placed by village generation. Naturally spawned ones still despawn.
+Settled on 2026-12-20. Change them here if the plan changes. Research facts for implementing: `four-todos-brief` in the orchestrator scratchpad (summarised in Notes where needed).
+
+| Topic | Decision |
+| --- | --- |
+| Rerolling | Trade Cycling (`mods/trade-cycling-forge-1.20.1-1.0.7.jar`, added by the user in the CurseForge app). Run `./fetch.sh --generate` and commit `mods.json`. |
+| Transport | A minimal in-house core mod feature: pick up a villager as an item and place it back, nothing else (no farms, breeders or trader blocks). The item keeps the villager's full data (profession, level, trades, gossip). No other mod for transport. |
+| Which zombie villagers persist | Those converted from villagers and those placed by village generation. Naturally spawned ones still despawn. |
 
 ## Steps
 
@@ -31,3 +34,4 @@ Add villager quality of life: trade rerolling, easier transport, and zombie vill
 ## Notes
 
 - 2026-11-28: A web search found 1.20.1 Forge builds of Easy Villagers and Trade Cycling listed on Modrinth. No 1.20.1 file was confirmed for Carry On. No files were downloaded.
+- 2026-12-20: Mods: chose Trade Cycling plus an in-house pickup over Easy Villagers (rerolling only in its trader block, unused blocks) and Carry On (pack-wide carrying, no confirmed 1.20.1 file).
