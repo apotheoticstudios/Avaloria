@@ -107,6 +107,7 @@ Replies come in 4096-byte packets, and one shorter than 4096 bytes ends the repl
 ## Changes
 
 - 2026-11-28: Created from the modpack template. Not yet tested in this instance.
+- 2026-12-20: `DevRcon` no longer throws when the client command dispatcher isn't set yet. Right after joining, `--run` commands failed with a `NullPointerException` from `ClientCommandHandler.getDispatcher()` and the headless stop fell back to SIGTERM. Tested: `./run-pack.sh --headless --world "New World" --run ...` runs all commands and stops through `quit`.
 
 ## Gotchas
 
