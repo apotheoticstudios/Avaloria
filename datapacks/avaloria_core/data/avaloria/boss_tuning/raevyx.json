@@ -5,7 +5,7 @@
   "health": 350,
   "armor": 8,
   "attacks": [
-    {"name": "chain lightning", "direct": "saintsdragons:raevyx_lightning_chain", "scale": 0.933},
+    {"name": "chain lightning", "direct": "saintsdragons:raevyx_lightning_chain", "scale": 0.933, "max": 14},
     {"ability": "raevyx_bite", "config_key": "bite", "damage": 14},
     {"ability": "raevyx_horn_gore", "config_key": "horn_gore", "damage": 14},
     {"ability": "raevyx_lightning_beam", "config_key": "lightning_beam", "damage": 32.7},

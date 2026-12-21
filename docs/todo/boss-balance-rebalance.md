@@ -67,7 +67,15 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - [x] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
 - [x] Core mod boss tuning JSON in `datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
 - [x] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.
-- [ ] Test each boss in a running game from a temporary probe (boss bars from `boss_filter.js` and `beast_summoning.js` read max health at spawn).
+- [ ] Test each boss in a running game with `/bossbalance probe on` (logs every boss hit, matched rule and unmatched attack to `logs/latest.log`) and retune `datapacks/avaloria_core/data/avaloria/boss_tuning/` from play. Done headless: stats of every file, `/damage` rule checks, 20 s AI fights (see the feature doc's Changes). Needs a player in game:
+  - fight each boss once; check the `[BossBalance] unmatched` lines and add rules for them (expected: Luminous Beasts specials not driven by the attribute, witch doctor spells, Thunderbird shock charge and storm mine, Scarlant capsule, Timewelder shots, Varmint radium charge, Ignivorus flames and bulldoze, Raevyx dive impact and dash);
+  - Azazel: the shield stun no longer heals 20; True Azazel: the jump attack (state 13) takes hits, guards 11, 12, 22 and 70 still block, no 25% dodge;
+  - Raevyx ground rend and the Ignivorus ultimate take hits; the Varasuchus tail guard still parries;
+  - Monster Expansion: two hits in the same tick while Rakoth attacks both apply; arrows hit Skrythe stuck in a hole for 6+ s; Seismic Roar and Supercool Detonation deal 40 (`rule: … SEISMIC_ROAR`);
+  - taming: a wild Volitans is stunned at about 94 health; after taming its max health is 160;
+  - Ignathos turned tempered keeps 450 health / 5.33 attack;
+  - the Thunderbird still heals from its own lightning and isn't hurt by it; Astralis isn't hurt by its own explosion.
+  - boss bars read the tuned max health.
 - [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
 
 ## Files
@@ -127,4 +135,6 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - 2026-12-20: Answers to the implementation planner's questions; the plan itself is in the orchestrator scratchpad (`plans/boss-balance-rebalance.md`), including a self-damage guard (a boss ignores its own damage, sourceless explosions and non-player lightning).
 - 2026-12-21: Step 2 (mixin support) was already done by the core mod for structure-limits (`avaloria.mixins.json`, see `docs/features/core.md` "Mixins"); ticked without further work.
 - 2026-12-21: Inferred: every tuned boss whose entity type is `fireImmune` (most of them: see the feature doc's Removed immunities) loses that flag but keeps lava and hot-floor immunity, and lava doesn't set it alight. Fire a player causes burns it. Mirrors the "Own lava and fire" decision for the Azazels and Ignivorus, which the plan's fire-immunity list left out for the Monster Expansion and Luminous Nether bosses.
+- 2026-12-21: Inferred: every projectile or summon `scale` rule whose base amount wasn't measured has a `max` of its stage's strongest hit, after the probe measured Terrorflora's pollen at 16 instead of the assumed 5 (it would have hit for 48). Mirrors the dive-impact cap decision.
+- 2026-12-21: Inferred: tamed Monster Expansion monsters are not tuned either (any `TamableAnimal.isTame()`), like tamed dragons.
 - 2026-12-21: Inferred: Volitans's ultimate (24, hardcoded) scales by the ordinary-melee ratio (0.8 → 19.2), like the other Volitans attacks; only burrow (12) and Raevyx's dive impact (at most 14) get their own values, as decided.

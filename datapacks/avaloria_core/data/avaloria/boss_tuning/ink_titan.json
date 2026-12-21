@@ -6,6 +6,6 @@
   "armor": 2,
   "attack_damage": 6,
   "attacks": [
-    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.75}
+    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.75, "max": 6}
   ]
 }

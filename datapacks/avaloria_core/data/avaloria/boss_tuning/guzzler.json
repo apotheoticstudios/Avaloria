@@ -6,6 +6,6 @@
   "armor": 4,
   "attack_damage": 10,
   "attacks": [
-    {"name": "fire slime", "direct": "opposing_force:fire_slime", "scale": 2}
+    {"name": "fire slime", "direct": "opposing_force:fire_slime", "scale": 2, "max": 10}
   ]
 }

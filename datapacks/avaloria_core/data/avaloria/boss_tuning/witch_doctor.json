@@ -6,7 +6,7 @@
   "health": 150,
   "armor": 4,
   "attacks": [
-    {"name": "spell (unmeasured, kept)", "direct": "luminous_beasts:spell", "scale": 1},
-    {"name": "green spell (unmeasured, kept)", "direct": "luminous_beasts:green_spell", "scale": 1}
+    {"name": "spell (unmeasured, kept)", "direct": "luminous_beasts:spell", "scale": 1, "max": 10},
+    {"name": "green spell (unmeasured, kept)", "direct": "luminous_beasts:green_spell", "scale": 1, "max": 10}
   ]
 }

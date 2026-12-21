@@ -7,8 +7,8 @@
   "attacks": [
     {"name": "tick attack", "type": "minecraft:mob_attack", "amount": 10, "damage": 20},
     {"name": "star explosion", "type": "#minecraft:is_explosion", "no_entity": true, "scale": 0.14},
-    {"direct": "foolish:starblade", "scale": 2},
-    {"direct": "foolish:starbomb", "scale": 2},
-    {"direct": "foolish:stardust_charge", "scale": 2}
+    {"direct": "foolish:starblade", "scale": 2, "max": 20},
+    {"direct": "foolish:starbomb", "scale": 2, "max": 20},
+    {"direct": "foolish:stardust_charge", "scale": 2, "max": 20}
   ]
 }

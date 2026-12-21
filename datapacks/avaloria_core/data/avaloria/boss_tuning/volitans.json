@@ -6,7 +6,7 @@
   "armor": 6,
   "attacks": [
     {"name": "poison ball", "direct": "saintsdragons:volitans_poison_ball", "config_key": "poison_ball", "damage": 9.6},
-    {"name": "spine", "direct": "saintsdragons:volitans_spine", "scale": 0.8},
+    {"name": "spine", "direct": "saintsdragons:volitans_spine", "scale": 0.8, "max": 12},
     {"ability": "volitans_bite", "config_key": "bite", "damage": 9.6},
     {"ability": "volitans_claw", "config_key": "claw", "damage": 8.8},
     {"ability": "volitans_horn_gore", "config_key": "horn_gore", "damage": 12},

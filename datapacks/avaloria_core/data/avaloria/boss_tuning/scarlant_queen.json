@@ -6,6 +6,6 @@
   "armor": 10,
   "attack_damage": 18,
   "attacks": [
-    {"name": "capsule", "direct": "foolish:scarlant_capsule_launched", "scale": 3.6}
+    {"name": "capsule", "direct": "foolish:scarlant_capsule_launched", "scale": 3.6, "max": 18}
   ]
 }

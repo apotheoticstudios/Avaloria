@@ -7,9 +7,9 @@
   "armor": 4,
   "attack_damage": 10,
   "attacks": [
-    {"entities": ["luminous_beasts:yeti"], "direct": "luminous_beasts:yeti_snowball", "scale": 0.83},
-    {"entities": ["luminous_beasts:yeti"], "direct": "luminous_beasts:yeti_dirt_ball", "scale": 0.83},
-    {"entities": ["luminous_beasts:arid_yeti"], "direct": "luminous_beasts:yeti_snowball", "scale": 0.67},
-    {"entities": ["luminous_beasts:arid_yeti"], "direct": "luminous_beasts:yeti_dirt_ball", "scale": 0.67}
+    {"entities": ["luminous_beasts:yeti"], "direct": "luminous_beasts:yeti_snowball", "scale": 0.83, "max": 10},
+    {"entities": ["luminous_beasts:yeti"], "direct": "luminous_beasts:yeti_dirt_ball", "scale": 0.83, "max": 10},
+    {"entities": ["luminous_beasts:arid_yeti"], "direct": "luminous_beasts:yeti_snowball", "scale": 0.67, "max": 10},
+    {"entities": ["luminous_beasts:arid_yeti"], "direct": "luminous_beasts:yeti_dirt_ball", "scale": 0.67, "max": 10}
   ]
 }

@@ -6,6 +6,6 @@
   "armor": 10,
   "attack_damage": 18,
   "attacks": [
-    {"direct": "foolish:radium_charge", "scale": 2.57}
+    {"direct": "foolish:radium_charge", "scale": 2.57, "max": 18}
   ]
 }

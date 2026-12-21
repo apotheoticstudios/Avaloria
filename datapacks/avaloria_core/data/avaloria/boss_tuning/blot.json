@@ -11,6 +11,6 @@
     {"name": "melee magic", "type": "minecraft:indirect_magic", "amount": 5, "damage": 4.5},
     {"name": "tendril", "direct": "theinkarena:blot_tendril", "amount": 8, "damage": 7},
     {"name": "erupt", "direct": "theinkarena:bloterupt", "amount": 5, "damage": 4.5},
-    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.889}
+    {"name": "splotch", "direct": "theinkarena:titan_splotch", "scale": 0.889, "max": 8}
   ]
 }
