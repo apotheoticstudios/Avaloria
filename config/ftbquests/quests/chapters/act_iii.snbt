@@ -148,6 +148,15 @@
 			dependencies: ["153A350527377CD5"]
 			entity_vis_size: 1.0f
 			id: "1EA046F5540281D0"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:astralis"
+				elevate_perms: true
+				id: "7BABD0044C44A854"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "none"
 			size: 4.0d
 			subtitle: "Tyrant of the Stellar Hollows..."
@@ -195,6 +204,15 @@
 			dependencies: ["0D23EE4153D6967D"]
 			entity_vis_size: 1.0f
 			id: "4A25DF0E981BD44B"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "00DA6F0C31BA6173"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_scarlant_queen"
 				criterion: ""
@@ -222,6 +240,15 @@
 			dependencies: ["6DE934BCB5F6101A"]
 			entity_vis_size: 1.0f
 			id: "3B9455F4ECA20EC1"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "2A077C6596764080"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_pyre"
 				criterion: ""
@@ -249,6 +276,15 @@
 			dependencies: ["5E34DBCA2270C654"]
 			entity_vis_size: 1.0f
 			id: "6543D03D918B53B1"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "6696E590093D846C"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_timewelder"
 				criterion: ""
@@ -276,6 +312,15 @@
 			dependencies: ["2AF43A2AF8F06D2F"]
 			entity_vis_size: 1.0f
 			id: "7FC1289C2C064E45"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "69743F0F1C34D958"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_varmint_king"
 				criterion: ""
@@ -303,6 +348,15 @@
 			dependencies: ["2D83D70FA116BBF9"]
 			entity_vis_size: 1.0f
 			id: "2C0C8DFBA101642C"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "38787CB35253F818"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_thrasher"
 				criterion: ""
@@ -330,6 +384,15 @@
 			dependencies: ["3E6EDF51D5D4E3C2"]
 			entity_vis_size: 1.0f
 			id: "6F78131C7BCD2180"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "2D69E0E5BF83E1BE"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_sacilic_abomination"
 				criterion: ""
@@ -357,6 +420,15 @@
 			dependencies: ["3ADDB82AFB91B25E"]
 			entity_vis_size: 1.0f
 			id: "057E86F909F16B49"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "730C6B76254B3084"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_thunderbird"
 				criterion: ""
@@ -384,6 +456,15 @@
 			dependencies: ["790F4988B958EA66"]
 			entity_vis_size: 1.0f
 			id: "10C805861BF4B108"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:stellar_hollow"
+				elevate_perms: true
+				id: "4524053F3BEBE57E"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			tasks: [{
 				advancement: "avaloria:beat_terrorflora"
 				criterion: ""

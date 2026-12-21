@@ -1,0 +1,8 @@
+{
+  "title": "The Guzzler Is Dead",
+  "subtitle": "Carry Bad Omen into a jungle: Skyvern circles above",
+  "chat": "Use an Ink Membrane for Bad Omen in a jungle or the tropics, in a clearing with open sky. Skyvern dives from above the canopy.",
+  "requires": [
+    "avaloria:beat_guzzler"
+  ]
+}

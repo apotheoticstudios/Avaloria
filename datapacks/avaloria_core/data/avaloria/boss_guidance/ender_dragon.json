@@ -1,0 +1,8 @@
+{
+  "title": "One Beast Remains",
+  "subtitle": "Pit on the bedrock altar, holding the dragon egg",
+  "chat": "In the End, place a Beast Pit on the bedrock altar (bedrock 1 and 2 blocks below it) and right-click it holding the dragon egg. Ignivorus descends.",
+  "requires": [
+    "avaloria:beat_the_ender_dragon"
+  ]
+}

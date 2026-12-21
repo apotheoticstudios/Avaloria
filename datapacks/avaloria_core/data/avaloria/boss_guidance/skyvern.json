@@ -1,0 +1,8 @@
+{
+  "title": "The Skies Are Clear",
+  "subtitle": "Light a Beast Pit: defeat 1 of 9 Luminous beasts",
+  "chat": "Place a Beast Pit in a beast's biome, light it and use that beast's bait on it (see the quest book). Any 1 of the 9 Luminous beasts opens the way to Volitans.",
+  "requires": [
+    "avaloria:beat_skyvern"
+  ]
+}

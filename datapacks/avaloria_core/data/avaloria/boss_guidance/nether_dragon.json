@@ -1,0 +1,12 @@
+{
+  "title": "The Nether Opens",
+  "subtitle": "Defeat the Scarecrow and the Basalt Executioner",
+  "chat": "You may enter the Nether. Summon the Scarecrow at a Beast Pit in a temperate forest or plains (rotten flesh, Nether Quartz in the off hand) and the Basalt Executioner in the basalt deltas (magma cream, Nether Quartz). Beating both wakes Ignathos.",
+  "requires_any": {
+    "count": 1,
+    "of": [
+      "avaloria:beat_raevyx",
+      "avaloria:beat_varasuchus"
+    ]
+  }
+}

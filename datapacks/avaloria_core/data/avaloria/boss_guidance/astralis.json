@@ -1,0 +1,8 @@
+{
+  "title": "The Tyrant Has Fallen",
+  "subtitle": "Rakoth hunts the wildlands, Skrythe the peaks",
+  "chat": "With Bad Omen, Rakoth finds you in the arid wildlands and Skrythe on the mountain peaks. Defeat both to face Azazel.",
+  "requires": [
+    "avaloria:beat_astralis"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Volitans Is Slain",
+  "subtitle": "In the flower meadows, defeat Raevyx or Varasuchus",
+  "chat": "Use an Ink Membrane for Bad Omen in a meadow, flower forest, cherry grove or sunflower plains. Defeating either dragon opens the Nether for you.",
+  "requires": [
+    "avaloria:beat_volitans"
+  ]
+}

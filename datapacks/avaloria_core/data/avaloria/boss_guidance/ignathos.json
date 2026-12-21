@@ -1,0 +1,8 @@
+{
+  "title": "The Stars Call",
+  "subtitle": "Find a Stellar Portal and an Explorer's House",
+  "chat": "The Stellar Hollow is open to you. Find a Stellar Portal, and light it with the Stellar Lighter from an Explorer's House.",
+  "requires": [
+    "avaloria:beat_ignathos"
+  ]
+}

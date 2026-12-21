@@ -1,0 +1,8 @@
+{
+  "title": "The Way Is Open",
+  "subtitle": "Craft 12 Eyes of Ender and find the stronghold",
+  "chat": "Craft 12 Eyes of Ender and follow them to the stronghold. The End portal waits.",
+  "requires": [
+    "avaloria:beat_azazel_human"
+  ]
+}

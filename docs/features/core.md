@@ -10,6 +10,7 @@ The core mod (`avaloria`). Shared code that the other Avaloria mods build on goe
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/`: boss progression, see [boss-progression](boss-progression.md). Registered from the constructor (`BossProgression.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/scrapping/`: scrapping (recipe, scrap bundle, costs) and armorer removal, see [scrapping](scrapping.md). Registered from the constructor (`Scrapping.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/dimensionlocks/`: dimension locks, see [dimension-locks](dimension-locks.md). Registered from the constructor (`DimensionLocks.register`).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossguidance/`: boss guidance popups, see [boss-guidance](boss-guidance.md). Registered from the constructor (`BossGuidance.register`).
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/`: the JEI plugin `avaloria:jei`, see [jei-compat](jei-compat.md). Found by JEI, not registered from the constructor.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/structurelimits/`: structure limits, see [structure-limits](structure-limits.md). Called from `mixin/ServerLevelMixin`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/mixin/`: all of the core mod's mixins (see [Mixins](#mixins)).

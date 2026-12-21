@@ -1,0 +1,15 @@
+{
+  "title": "The Starforge Awaits",
+  "subtitle": "Forge the Stellar Catalyst and face Astralis",
+  "chat": "Bring a proof from each of the 8 Stellar Hollow regions to the Starforge, forge the Stellar Catalyst, and face Astralis.",
+  "requires": [
+    "avaloria:beat_scarlant_queen",
+    "avaloria:beat_pyre",
+    "avaloria:beat_timewelder",
+    "avaloria:beat_varmint_king",
+    "avaloria:beat_thrasher",
+    "avaloria:beat_sacilic_abomination",
+    "avaloria:beat_thunderbird",
+    "avaloria:beat_terrorflora"
+  ]
+}

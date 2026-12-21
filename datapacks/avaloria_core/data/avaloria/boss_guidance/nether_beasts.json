@@ -1,0 +1,16 @@
+{
+  "title": "Ignathos Awakens",
+  "subtitle": "Bring Bad Omen to the arid wildlands",
+  "chat": "Use an Ink Membrane for Bad Omen in the badlands, a savanna or an oasis. Ignathos will come.",
+  "requires": [
+    "avaloria:beat_the_scarecrow",
+    "avaloria:beat_basalt_executioner"
+  ],
+  "requires_any": {
+    "count": 1,
+    "of": [
+      "avaloria:beat_raevyx",
+      "avaloria:beat_varasuchus"
+    ]
+  }
+}

@@ -36,6 +36,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "6A9FD62C54B153E8"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:rakoth_skrythe"
+				elevate_perms: true
+				id: "402DD987833F91B9"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "none"
 			size: 4.0d
 			subtitle: "Found in the wildlands..."
@@ -61,6 +70,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "626A672E61E386F0"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:rakoth_skrythe"
+				elevate_perms: true
+				id: "5E560FD03E3BD77C"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "none"
 			size: 4.0d
 			subtitle: "Found in the highest peaks of this world!"

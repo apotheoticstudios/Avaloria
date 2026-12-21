@@ -1,0 +1,22 @@
+{
+  "title": "A Beast Falls",
+  "subtitle": "Volitans now stalks the coasts under Bad Omen",
+  "chat": "With Bad Omen, Volitans can find you on beaches, at sea, on rivers and in swamps.",
+  "requires": [
+    "avaloria:beat_skyvern"
+  ],
+  "requires_any": {
+    "count": 1,
+    "of": [
+      "avaloria:beat_coral_sea_viper",
+      "avaloria:beat_cherry_tree_ent",
+      "avaloria:beat_golden_hermit_king",
+      "avaloria:beat_bogged_bone_stalker",
+      "avaloria:beat_arid_yeti",
+      "avaloria:beat_frigid_gator",
+      "avaloria:beat_red_mummy",
+      "avaloria:beat_wind_phoenix",
+      "avaloria:beat_albino_moth"
+    ]
+  }
+}

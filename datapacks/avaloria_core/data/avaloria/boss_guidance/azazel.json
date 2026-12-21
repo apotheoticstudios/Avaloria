@@ -1,0 +1,8 @@
+{
+  "title": "His Throne Lies Below",
+  "subtitle": "Find the maze and bring him his mask",
+  "chat": "Take the Azazel Mask from his barrel. His true form waits on a throne in a maze deep under the Overworld (y -45 to -10). Use the mask on him, and refuse his offer.",
+  "requires": [
+    "avaloria:beat_azazel"
+  ]
+}

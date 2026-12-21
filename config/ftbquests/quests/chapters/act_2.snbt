@@ -142,6 +142,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "253C7CD0AE3C4E35"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:nether_dragon"
+				elevate_perms: true
+				id: "513BBAEFC0227F16"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Flowers will mark your grave..."
 			tasks: [{
 				advancement: "avaloria:beat_raevyx"
@@ -166,6 +175,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "00551D267A9B3AA4"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:nether_dragon"
+				elevate_perms: true
+				id: "7419BE177817071D"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Flowers will mark your grave..."
 			tasks: [{
 				advancement: "avaloria:beat_varasuchus"
@@ -218,6 +236,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "658B41B78CD6D4CA"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:nether_beasts"
+				elevate_perms: true
+				id: "1F830BCE0E0F40AC"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in the deltas."
 			tasks: [
 				{
@@ -249,6 +276,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "43C201CFFB2A94E2"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:nether_beasts"
+				elevate_perms: true
+				id: "171A31E7FB73AFA4"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in temperate forests."
 			tasks: [
 				{
@@ -284,6 +320,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "6B278F815CFC604B"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:ignathos"
+				elevate_perms: true
+				id: "45A225C755141B2A"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "King of the wildlands."
 			tasks: [{
 				advancement: "avaloria:beat_ignathos"

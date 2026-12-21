@@ -1,0 +1,9 @@
+{
+  "title": "Azazel Waits",
+  "subtitle": "Find his temple in the Nether",
+  "chat": "Find Azazel's temple in the Nether, or call him yourself: surround a Blackstone Socle with 4 gold blocks on its sides and 4 ancient debris on its corners.",
+  "requires": [
+    "avaloria:beat_rakoth",
+    "avaloria:beat_skrythe"
+  ]
+}

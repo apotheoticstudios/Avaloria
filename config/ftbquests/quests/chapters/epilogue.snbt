@@ -76,6 +76,15 @@
 			dependencies: ["4A5E106AD9462698"]
 			entity_vis_size: 1.0f
 			id: "31720F6CD67AF884"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:ender_dragon"
+				elevate_perms: true
+				id: "16BB29D0E80BAD3A"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "none"
 			size: 7.0d
 			subtitle: "Kill them all!"

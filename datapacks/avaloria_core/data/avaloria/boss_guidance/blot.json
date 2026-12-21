@@ -1,0 +1,8 @@
+{
+  "title": "The Ink Horde Falls",
+  "subtitle": "Use an Ink Membrane in a swamp: the Guzzler hunts",
+  "chat": "Right-click an Ink Membrane for Bad Omen, then wait in a swamp, mangrove swamp or river, away from your base. The Guzzler will find you.",
+  "requires": [
+    "theinkarena:blot_defeated"
+  ]
+}

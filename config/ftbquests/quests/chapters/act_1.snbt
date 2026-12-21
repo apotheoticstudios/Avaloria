@@ -66,6 +66,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "629A2B4DE686BF86"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:blot"
+				elevate_perms: true
+				id: "7BD19BE65C3D111F"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "gear"
 			size: 2.0d
 			subtitle: "Finish what you've started."
@@ -89,6 +98,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "02F4E0B9F92B8F2F"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:skyvern"
+				elevate_perms: true
+				id: "6DEAF28B54FFCC5A"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in jungles."
 			tasks: [{
 				advancement: "avaloria:beat_skyvern"
@@ -112,6 +130,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "5AAFD59DF249101E"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:guzzler"
+				elevate_perms: true
+				id: "7849726415FFECA8"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in the swamp."
 			tasks: [{
 				advancement: "avaloria:beat_guzzler"
@@ -148,6 +175,15 @@
 			entity_vis_size: 1.0f
 			id: "6EA6A2BBB9187EDF"
 			min_required_dependencies: 1
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:volitans"
+				elevate_perms: true
+				id: "3A1CC37755C226C7"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found on the coasts..."
 			tasks: [{
 				advancement: "avaloria:beat_volitans"
@@ -176,6 +212,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "7E9ACEFFDF18C895"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "0C79FBC0F3015B5D"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in the sea."
 			tasks: [
 				{
@@ -209,6 +254,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "341FB2AA40A43E79"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "6EB668E59E6363EF"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "I wonder where I could find this beast..."
 			tasks: [
 				{
@@ -242,6 +296,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "784DDDB43A0ADEDE"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "649188C29C03B942"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found along the coasts"
 			tasks: [
 				{
@@ -277,6 +340,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "02A09C529A75E481"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "0EFBEF8DDB9383CA"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in wetlands."
 			tasks: [
 				{
@@ -311,6 +383,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "33FD7B81A3BEB00A"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "5D5DF119C11520F6"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in arid wildlands."
 			tasks: [
 				{
@@ -346,6 +427,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "5146B7A5107490F4"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "43A8D52CB42AB67D"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in oceans."
 			tasks: [
 				{
@@ -380,6 +470,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "3D7F697DF377EC93"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "1E0C9951FF8C5EAB"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in the dryest parts of the overworld."
 			tasks: [
 				{
@@ -416,6 +515,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "21A3DCB4BBD6168B"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "49F011C8EFD51509"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in dark taigas."
 			tasks: [
 				{
@@ -452,6 +560,15 @@
 			]
 			entity_vis_size: 1.0f
 			id: "322B4ADC6DD34797"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:luminous_beast"
+				elevate_perms: true
+				id: "121D023866F91CB4"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			subtitle: "Found in dark taigas."
 			tasks: [
 				{

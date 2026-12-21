@@ -58,6 +58,15 @@
 			icon: "netherman:azazel_spawn_egg"
 			icon_scale: 2.0d
 			id: "1E1E6B87BFCF546F"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:azazel"
+				elevate_perms: true
+				id: "6B61A4EE74BFA04C"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			shape: "none"
 			size: 3.0d
 			subtitle: "A beast that has plagued the nether for aeons. Kill him."
@@ -127,6 +136,15 @@
 			entity_vis_size: 1.0f
 			icon: "netherman:azazel_spear"
 			id: "633629B4A103C30A"
+			rewards: [{
+				auto: "invisible"
+				command: "/avaloria guidance {p} avaloria:true_azazel"
+				elevate_perms: true
+				id: "3E063B5C5F1D917C"
+				silent: true
+				team_reward: false
+				type: "command"
+			}]
 			size: 2.0d
 			subtitle: "The head was only the beginning."
 			tasks: [{
