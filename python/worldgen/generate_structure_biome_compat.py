@@ -2,7 +2,7 @@
 """Generate deterministic structure-biome compatibility for Biome Replacer.
 
 The generator reads the active Biome Replacer rules, vanilla 1.20.1 data, every
-installed mod jar, and Paxi datapacks. For each structure that accepts a biome
+installed mod jar, and the datapack zips in datapacks/. For each structure that accepts a biome
 being replaced, it makes the replacement biome eligible as well.
 
 Most structures reference biome tags; those receive small additive tag files.
@@ -139,7 +139,7 @@ def resource_archives(root: Path) -> list[Path]:
     archives = sorted((root / "mods").glob("*.jar"), key=lambda p: p.name.lower())
     archives.extend(
         sorted(
-            (root / "config" / "paxi" / "datapacks").glob("*.zip"),
+            (root / "datapacks").glob("*.zip"),
             key=lambda p: p.name.lower(),
         )
     )

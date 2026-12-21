@@ -4,7 +4,7 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 
 - **Feature:** `packfinder` ([doc](../features/packfinder.md))
 - **Added:** 2026-11-28
-- **Progress:** 6/11 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 7/11 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Steps
 
@@ -15,7 +15,7 @@ Replace Paxi with our own packfinder mod, so the in-house packs live in the temp
 - [x] Build packfinder and track its jar (`mods/packfinder-1.4.0.jar`, `!mods/packfinder-*.jar` in `.gitignore`). Done 2026-12-20; packfinder stays in `SKIP_MODS` in `publish.sh` because upstream publishes it.
 - [ ] **User:** remove Paxi (`mods/Paxi-1.20-Forge-4.0.jar`) in the CurseForge app. Keep YUNG's API (`YungsBridges` needs it). Then delete `config/paxi/` (only the two empty order files are left).
 - [ ] `./fetch.sh --generate` and commit `mods.json` (adds `packfinder-1.4.0.jar` as `repo`, drops Paxi).
-- [ ] Point `python/worldgen/generate_structure_biome_compat.py` at `datapacks/` instead of `config/paxi/datapacks/`.
+- [x] Point `python/worldgen/generate_structure_biome_compat.py` at `datapacks/` instead of `config/paxi/datapacks/`.
 - [x] Headless smoke test (`./run-pack.sh --headless --world "<save>"`): `[PackFinder]` lines in `logs/latest.log`, no missing-pack warnings, the compat datapack overrides apply (`/datapack list`).
 - [ ] Test in a running client: resource packs listed and in order (F3+T), the compat resource pack filters still hide the broken models.
 - [ ] Update docs: delete `docs/features/paxi.md` and its index and feature map rows, update packfinder.md, resource-packs.md, core.md, data-map.md, feature-map.md, README.md, AGENTS.md ("Where things go"), `publish.sh` (`DP`/`RP`), and the CHANGELOG. Everything but the paxi.md deletion and the `config/paxi/` mentions done 2026-12-20; those wait for Paxi's removal.
