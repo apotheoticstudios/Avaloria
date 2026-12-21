@@ -11,7 +11,7 @@ Rules for contributors working in this repo. For the project layout see [README.
 3. **Map files to changes.** Each feature doc has a **Files** section listing every relevant path (repo-relative, one per line, in backticks). Add new paths as you touch them.
 4. **Keep it greppable and consistent.**
    - Use one kebab-case feature name everywhere: doc filename, doc title, `docs/README.md` index row, CHANGELOG entry, commit prefix.
-   - Use exact IDs in docs (`avaloria:example`, `config/paxi/datapacks/avaloria_compat`), not paraphrases.
+   - Use exact IDs in docs (`avaloria:example`, `datapacks/avaloria_compat`), not paraphrases.
    - Use the same term for the same thing. Grep for old usages before renaming anything.
    - Put each fact in one place and link to it.
 5. **Keep commits small.** One logical change per commit, staging only the intended files (`git add <paths>`, never `git add -A`). Prefix the message with the feature name: `core: log the pack version on load`. For repo-wide files with no feature, use the file name: `readme:`, `agents:`. Docs go in the same commit as the change they describe.
@@ -19,7 +19,7 @@ Rules for contributors working in this repo. For the project layout see [README.
 7. **Smoke-test load-time changes headlessly.** Run `./run-pack.sh --headless --world "<save>"` after any change that:
    - alters control flow in a Avaloria mod (`mod-src/`),
    - adds, removes or updates a jar in `mods/`, or
-   - edits a datapack (`config/paxi/datapacks/`, `kubejs/data/`) or a KubeJS script.
+   - edits a datapack (`datapacks/`, `kubejs/data/`) or a KubeJS script.
 
    `<save>` is a folder name in `saves/`. Confirm that the game loads and joins the world, then check `logs/latest.log` for errors from the change (the Avaloria mods log under their own names; the core mod logs `avaloria loaded`). Record the result (pass/fail, load time, notable log lines) in the feature doc's Changes entry. Datapack JSON changes alone can be tested with `/reload`, and resource pack changes with F3+T, in a running game. Logic that depends on the server ticking (time, spawning, per-tick effects) can't be exercised by the hidden headless client, which barely ticks the server: drive it directly from a temporary probe or test in a running game, and say which you did. If the instance is already running and the test can't run, say so rather than skipping it silently.
 8. **Commit once a change works.** When a change roughly works (the headless test passes, or the user confirms it), commit it without waiting to be asked. Follow rule 5: feature-name prefix, only intended files, docs in the same commit. The message's first line says what changed. The body says why, and how it was tested.
@@ -40,8 +40,8 @@ Rules for contributors working in this repo. For the project layout see [README.
 - Binary mod or resource pack changes: note the file name and version in the feature doc and CHANGELOG.
 - Third-party jars in `mods/` and zips in `resourcepacks/` are not tracked. After adding, updating or removing a mod or resource pack, run `./fetch.sh --generate` and commit `mods.json`. See [docs/features/fetch.md](docs/features/fetch.md).
 - **Where things go:**
-  - Datapack data (recipes as JSON, tags, worldgen, structures, loot tables, mod data files) goes in a pack `config/paxi/datapacks/avaloria_<area>/`; [Paxi](docs/features/paxi.md) loads everything in that folder. (After the [packfinder migration](docs/todo/packfinder-migrate-from-paxi.md) this becomes `datapacks/avaloria_<area>/`.) Tuning that an Avaloria mod reads lives there too (JSON re-read on `/reload`).
-  - Logic and registrations go in an Avaloria mod, never a script. The existing `kubejs/` scripts predate this rule ([kubejs](docs/features/kubejs.md)): fix them in place, but put new logic in a mod. Item and mob effect textures/models/lang go in the mod's `src/main/resources/assets/`; client asset overrides go in `config/paxi/resourcepacks/avaloria_<area>/`.
+  - Datapack data (recipes as JSON, tags, worldgen, structures, loot tables, mod data files) goes in a pack `datapacks/avaloria_<area>/`; [packfinder](docs/features/packfinder.md) loads everything in that folder. Tuning that an Avaloria mod reads lives there too (JSON re-read on `/reload`).
+  - Logic and registrations go in an Avaloria mod, never a script. The existing `kubejs/` scripts predate this rule ([kubejs](docs/features/kubejs.md)): fix them in place, but put new logic in a mod. Item and mob effect textures/models/lang go in the mod's `src/main/resources/assets/`; client asset overrides go in `resourcepacks/avaloria_<area>/`.
   - An in-house pack has a `README.md`, `CHANGELOG.md` and `pack.properties` in its root so `./publish.sh` can upload it ([mod-publishing](docs/features/mod-publishing.md)).
   - Our own mods go in `mod-src/<mod_id>/`. Start new ones from `mod-src/_template/new-mod.sh`.
   - Python/shell generators and helper scripts go in `python/<area>/`. Rust apps go in `tools/<name>/`.

@@ -19,7 +19,7 @@ Settled on 2026-11-28. Change them here if the plan changes.
 | Return rate | `0.75`, set in the datapack. |
 | Rounding | Each material returns `cost × remaining durability fraction × rate`, rounded to the nearest whole number, with exact halves rounding down. It never exceeds the material's cost. A material used once, such as a gem or totem, comes back above 2/3 durability. |
 | Unpacking | The bundle unpacks automatically when it enters the inventory. |
-| Hammer cost | 1 hammer use per material returned. Total uses per hammer are configurable in `config/paxi/datapacks/avaloria_core/` and default to `32`. |
+| Hammer cost | 1 hammer use per material returned. Total uses per hammer are configurable in `datapacks/avaloria_core/` and default to `32`. |
 | Hammer uses | Shared durability bar: each material returned costs `max durability / total uses` durability. The core mod stores the leftover fraction on the hammer. |
 | Low hammer | If fewer uses are left than materials returned, the player gets the full return and the hammer breaks. |
 | Nothing to return | If every material rounds to `0`, the recipe gives no result. |
@@ -30,7 +30,7 @@ Settled on 2026-11-28. Change them here if the plan changes.
 
 ## Steps
 
-- [ ] Create the datapack `config/paxi/datapacks/avaloria_core/` (if no earlier todo has) with the scrapping tuning: rate (`0.75`), total uses per hammer (default `32`), and item to hammer mapping (today `SYSTEM_CONFIG.tiers` and `armor_sets` in `kubejs/server_scripts/armor.js`).
+- [ ] Create the datapack `datapacks/avaloria_core/` (if no earlier todo has) with the scrapping tuning: rate (`0.75`), total uses per hammer (default `32`), and item to hammer mapping (today `SYSTEM_CONFIG.tiers` and `armor_sets` in `kubejs/server_scripts/armor.js`).
 - [ ] Core mod: one-shot scrapping recipe and bundle item (`avaloria:` IDs). It consumes the armor and returns `cost × remaining durability fraction × rate` of each material, rounded to nearest with halves down. Each material returned costs 1 hammer use (`max durability / total uses` durability, with the fraction stored on the hammer). The bundle tooltip lists the exact return, and the bundle unpacks automatically in the inventory. A hammer with too few uses left still gives the full return and breaks. No result if nothing would be returned.
 - [ ] Core mod: derive material costs from loaded recipes with `Recipe#getIngredients()`, with a datapack fallback item for each tag ingredient (today `scrapRewardOverrides`), including `#minecraft:saplings`. Items with more than one recipe are not scrappable; log them and send operators a chat message on reload and when they join. Items with no recipe are not scrappable and only logged.
 - [ ] Remove the anvil material-repair block in `kubejs/startup_scripts/scrapping.js` without porting it, and confirm anvil material repair works.
@@ -43,7 +43,7 @@ Settled on 2026-11-28. Change them here if the plan changes.
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `kubejs/startup_scripts/scrapping.js`, `kubejs/server_scripts/armor_helper.js`, `kubejs/server_scripts/armor.js`
 - `config/ftbquests/quests/chapters/armor.snbt`
 - `docs/features/scrapping.md`, `docs/features/kubejs.md`

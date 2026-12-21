@@ -15,7 +15,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | Who gets credit | Every player who damaged that boss, the same rule as for the Blot and Ignathos. |
 | Logic location | The core mod takes over damage tracking, credit and ambush progression. Moving all of `boss_filter.js` and `beast_summoning.js` into the core mod is a separate todo, [boss-progression-port-to-core](boss-progression-port-to-core.md), which includes the ambush stage list as a datapack. |
 | Order | The port lands first. This todo then changes credit in the core mod only. |
-| Which kills count | Every boss progression looks at: ambush bosses, Luminous beasts and bosses that unlock something else. The list is in a datapack in `config/paxi/datapacks/avaloria_core/`. |
+| Which kills count | Every boss progression looks at: ambush bosses, Luminous beasts and bosses that unlock something else. The list is in a datapack in `datapacks/avaloria_core/`. |
 | Storage | A hidden advancement per listed boss (`avaloria:beat_<boss>`; the Blot keeps `theinkarena:blot_defeated`). Players who died or disconnected before the boss died still get it, from a pending list if offline. |
 | What counts as damage | Any damage from the player, their projectiles and summons, tamed pets or dragon mounts. This also earns `theinkarena:blot_defeated`. |
 | No damager | A summoned Luminous beast that dies without any player damaging it credits its summoner. |
@@ -34,7 +34,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `config/ftbquests/quests/chapters/`
 - `docs/features/boss-credit.md`
 

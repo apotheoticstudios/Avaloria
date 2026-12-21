@@ -10,7 +10,9 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
-- packfinder: new mod `packfinder` 1.4.0 (`mods/packfinder-1.4.0.jar`), installed next to Paxi. It loads no packs yet: every pack in `resourcepacks/` is a duplicate of a Paxi pack and is excluded, so resource packs look the same.
+- packfinder: new mod `packfinder` 1.4.0 (`mods/packfinder-1.4.0.jar`) loads the resource packs from `resourcepacks/` and the datapacks from `datapacks/`, replacing Paxi's `config/paxi/` folders. Pack priority is unchanged, except that `avaloria_compat` now loads on top.
+- resource-packs: the newer CurseForge versions now load: Bibliophilia 1.17, Fantasy Ores++ v8, Fresh Animations 1.11.2, an updated Crimson Gui, newer Immersive Interfaces add-ons and Eating Animations More Compat. Immersive Interfaces itself stays at 0.8.2, because 0.8.3 crashes on macOS.
+- resource-packs: the Grimdark enchantment glint is VoidPurple instead of ShockGold.
 - core: new core mod `avaloria` (`mods/avaloria-1.0.0.jar`). It only logs on load and hosts the dev command listener; no gameplay change.
 
 ### Removed:

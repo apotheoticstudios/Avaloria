@@ -17,7 +17,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 ## Steps
 
-- [ ] In `config/paxi/datapacks/avaloria_core/` (create it if no earlier todo has), remove `minecraft:armorer` from the point of interest type tag `minecraft:acquirable_job_site`. Confirm that 1.20.1 villagers take jobs from this tag and that Forge's `remove` list works on it; otherwise do it in the core mod.
+- [ ] In `datapacks/avaloria_core/` (create it if no earlier todo has), remove `minecraft:armorer` from the point of interest type tag `minecraft:acquirable_job_site`. Confirm that 1.20.1 villagers take jobs from this tag and that Forge's `remove` list works on it; otherwise do it in the core mod.
 - [ ] Core mod: when a villager with profession `minecraft:armorer` loads, set it to `minecraft:none` and clear its trades.
 - [ ] Check that no quest or mod depends on armorer trades, and record the armor sellers left open in the feature doc.
 - [ ] Test: a villager next to a blast furnace stays unemployed, the blast furnace still works (including splash potions), a new village has no armorers, prebuilt armorers in `ocean_lily_pad_village` and `epic` structures, a cured zombie armorer, and an existing world. Headless smoke test.
@@ -25,7 +25,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 ## Files
 
-- `config/paxi/datapacks/avaloria_core/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json`
+- `datapacks/avaloria_core/data/minecraft/tags/point_of_interest_type/acquirable_job_site.json`
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
 - `docs/features/scrapping.md`
 

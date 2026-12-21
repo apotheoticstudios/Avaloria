@@ -2,7 +2,7 @@
 
 Own mod (`packfinder`) that keeps every pack in `resourcepacks/` and `datapacks/` enabled, in a fixed priority order. Third-party packs can stay where the CurseForge app installs them.
 
-**Installed alongside [Paxi](paxi.md).** Both load packs until the [migration](../todo/packfinder-migrate-from-paxi.md) removes Paxi: Paxi loads `config/paxi/resourcepacks/` and `config/paxi/datapacks/`, packfinder loads `resourcepacks/` and `datapacks/` on top of them. Every pack now in `resourcepacks/` is a copy of one in Paxi's folder, so `config/packfinder/resourcepack_order.json` excludes all 30 by name and packfinder loads none of them; a pack added there later loads. `publish.sh` skips this mod: upstream publishes it.
+It loads the in-house packs (`datapacks/avaloria_compat`, `resourcepacks/avaloria_compat`, see [compat](compat.md)) and every third-party pack in `resourcepacks/` and `datapacks/`, in the order Paxi used to load them. [Paxi](paxi.md) is still installed until it is removed in the CurseForge app, but its folders are empty. `publish.sh` skips this mod: upstream publishes it.
 
 ## Files
 
@@ -17,7 +17,8 @@ Own mod (`packfinder`) that keeps every pack in `resourcepacks/` and `datapacks/
 - `mod-src/packfinder/src/test/java/io/github/soldierdonkey2/packfinder/`: JUnit tests for the globs, order file and placement (run by `./gradlew build`).
 - `mod-src/packfinder/src/main/resources/packfinder.mixins.json`, `mod-src/packfinder/build.gradle`, `mod-src/packfinder/settings.gradle`, `mod-src/packfinder/gradle.properties`: build and mixin setup.
 - `mod-src/packfinder/README.md`, `mod-src/packfinder/CHANGELOG.md`, `mod-src/packfinder/LICENSE`, `mod-src/packfinder/.gitignore`: upstream files, kept as they are.
-- `config/packfinder/resourcepack_order.json`: `exclude` list of the 30 zips in `resourcepacks/` that Paxi also loads from `config/paxi/resourcepacks/`.
+- `config/packfinder/resourcepack_order.json`: `loadOrder` of every resource pack (Paxi's old alphabetical order, `avaloria_compat` on top), `exclude` for Immersive Interfaces 0.8.3, `logOrder`.
+- `datapacks/`, `resourcepacks/`: the folders it loads. Their packs belong to [compat](compat.md), [resource-packs](resource-packs.md) and the third-party datapack `datapacks/dont-unzip-more-armor-trims-datapack.zip` ([data-map](../data-map.md)).
 - `mods/packfinder-1.4.0.jar`: built jar, tracked in git (`!mods/packfinder-*.jar` in `.gitignore`, a `repo` entry in `mods.json`).
 - `publish.sh`: `SKIP_MODS` lists packfinder.
 
@@ -31,6 +32,8 @@ On `AddPackFindersEvent` the mod adds one `RepositorySource` per pack type: `res
 | Datapack | `<name>` | No clash with a world's own `file/` datapacks. |
 
 `PackRepositoryMixin` runs after `PackRepository.reload`, `setSelected`, `addPack` and `removePack`, and moves these packs into place in order-file order, whatever order `options.txt` or the world saved: above all other selected packs, or directly below an anchor pack. Hooking those methods (not `rebuildSelected`) keeps the order when Paxi is installed, since Paxi replaces the selection step.
+
+The resource pack `loadOrder` uses wildcards for names that carry a version (`FreshAnimations_v*.zip`), so a CurseForge update that renames the zip keeps its place. No two datapacks share a path, so there is no `datapack_order.json`.
 
 ## Config / tunables
 
@@ -54,10 +57,13 @@ Edits apply on F3+T (resource packs) or `/reload` (datapacks).
 - 2026-12-20: Installed `mods/packfinder-1.4.0.jar` next to Paxi, without order files. Headless test (`./run-pack.sh --headless --until 'Sound engine started'`, no world: `saves/` is empty) passed, main menu in 31 s. Log: `[PackFinder] Found 30 packs in .../resourcepacks`; the resource manager now lists Paxi's 33 packs and then the 30 `file/` packs from `resourcepacks/` on top. ERROR lines went from 714 to 1414, all extra ones duplicate `[citresewn] CIT Warning: Unknown enchantment` lines from the second copy of Enchanting Reimagined; other errors unchanged (63 → 62). None of the `resourcepacks/` zips touch the paths `avaloria_compat` overrides or filters. Datapack side (`datapacks/`, absent) not exercised: no world to join.
 - 2026-12-20: Added `config/packfinder/resourcepack_order.json` excluding all 30 zips in `resourcepacks/`. Each is a copy of a Paxi pack: same name, a newer version (`Fantasy Ores++ v8`/`v7`, `FreshAnimations_v1.11.2`/`v1.10.4`, `Bibliophilia 1.17`/`1.16.1`, Immersive Interfaces 0.8.3/0.8.2), another variant (`Grimdark-VoidPurple-Glint`/`ShockGold`), or a renamed copy (`fresh_waystones.zip` = `waystones_1.20.1_update_5.zip`, same author and files). Headless test (no world) passed in 26 s: `[PackFinder] Found 0 packs ...; excluded: ...`, the resource manager lists the same 39 packs as before packfinder, ERROR lines 713 (714 before packfinder).
 
+- 2026-12-20: Took over from Paxi ([migration](../todo/packfinder-migrate-from-paxi.md)). Moved `avaloria_compat` to `datapacks/` and `resourcepacks/` ([compat](compat.md)), the armor trim datapack to `datapacks/dont-unzip-more-armor-trims-datapack.zip` (the identical unzipped copy dropped) and the `[No Glow Version] More Armor Trim Materials` folder to `resourcepacks/` (its zip dropped: it nests the pack one folder down, so it never loaded). Deleted Paxi's 30 older copies of the `resourcepacks/` zips, and moved `Os' Colorful Grasses (Short).zip`, which only Paxi had, to `resourcepacks/` (`modrinth` in `mods.json`). `resourcepack_order.json` now carries Paxi's alphabetical order over to the new file names, with `avaloria_compat` moved to the top. Immersive Interfaces stays at 0.8.2 (`§6Immersive§8_§6Interfaces§8.zip`, `modrinth` in `mods.json`) and the CurseForge-installed 0.8.3 (`6Immersive8_6Interfaces8.zip`) is excluded: its core shaders need `#version 460`, which macOS OpenGL 4.1 can't compile, and the game crashed at the end of the loading screen (`could not reload shaders`, `Invalid shaders/core/position_tex.json`). Headless test with `./run-pack.sh --headless --world "New World"`: pass, joined after 39 s. `[PackFinder] Found 33 packs in .../resourcepacks` and `Found 2 packs in .../datapacks`; the logged order matches the order file. `/datapack list` ends with `[avaloria_compat], [dont-unzip-more-armor-trims-datapack.zip]`. ERROR lines 765 vs 715 with Paxi: the 50 extra are `[citresewn] CIT Warning: Unknown enchantment` lines. One expected warning: `Missing data pack dont-unzip-more-armor-trims-datapack` (the world's old Paxi ID). Resource packs not yet checked in a running client.
+
 ## Gotchas
 
+- Immersive Interfaces 0.8.3 and later (`6Immersive8_6Interfaces8.zip`) crash macOS clients (GLSL 460 shaders). Keep it in `exclude` until a version with `#version 150` shaders comes out. The 0.8.2 zip is not tracked by the CurseForge app, so an update there won't touch it.
 - Any pack a player drops into `resourcepacks/` or `datapacks/` is forced on unless `exclude` names it. One that needs a missing mod can crash the game at load.
-- A pack update that renames its file drops it to the unlisted group unless a wildcard entry matches it. The log warns `[PackFinder] ... lists <name>, which is not a pack`.
-- While Paxi is installed, a pack in both `resourcepacks/` and `config/paxi/resourcepacks/` loads twice unless the `resourcepacks/` copy is in `exclude`. The `resourcepacks/` copy is on top and wins. After the CurseForge app updates a pack (new file name), its new zip is no longer excluded: add the new name, or copy the zip into Paxi's folder and keep excluding it.
+- A pack update that renames its file drops it to the unlisted group (lowest priority) unless a wildcard entry matches it. The log warns `[PackFinder] ... lists <name>, which is not a pack`.
+- While Paxi is installed, a pack put into `config/paxi/` as well loads twice ([paxi](paxi.md#gotchas)).
 - `./gradlew build` copies the jar into `mods/`, replacing `mods/packfinder-*.jar`. Run `./fetch.sh --generate` after a version bump.
 - Upstream is `https://github.com/soldierdonkey/packfinder` (a submodule in Winterheart and modpack-template). Avaloria keeps a plain copy: to update, copy a release commit over `mod-src/packfinder/` and set `forge_version` back to the instance's Forge.

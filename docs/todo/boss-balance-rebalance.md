@@ -14,7 +14,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 | --- | --- |
 | What counts as a gotcha | Remove immunities to damage players can deal (fire, lava, explosions, arrows, potions, lightning and the like), random dodges, hidden invulnerable windows and dropped hits. Keep immunities that stop terrain deaths (in wall, cramming, drowning, fall) and visible mechanics with counterplay (Skyvern segments, Hermit King hiding, End Dragon crystals, Leivekilth ice). |
 | Azazel death scene | The first Azazel's hold at 1 health from 5% stays: it is his visible death scene. |
-| Health and damage source | One core mod JSON per boss in `config/paxi/datapacks/avaloria_core/`: health, armor, armor toughness and per-attack damage values, for every boss. No single damage multiplier. An attack that isn't listed keeps the mod's value. Where possible, the core mod takes priority over the `netherman` and `saintsdragons` configs. |
+| Health and damage source | One core mod JSON per boss in `datapacks/avaloria_core/`: health, armor, armor toughness and per-attack damage values, for every boss. No single damage multiplier. An attack that isn't listed keeps the mod's value. Where possible, the core mod takes priority over the `netherman` and `saintsdragons` configs. |
 | Attack matching | JSON rules match boss damage on the boss, the projectile or summon, the damage type and the original amount. Mixins name only the attacks that rules can't tell apart. Netherman and Saints Dragons attacks with config values use those names. Unmatched boss damage is logged. |
 | Config priority | For `netherman` and `saintsdragons` bosses, the JSON can list per-attack damage values that override the config values for that boss entity. A listed value wins; an unlisted attack keeps the config value. The shared config is not rewritten. |
 | Tamed dragons | Boss tuning and the immunity, dodge and invulnerability removals apply only to wild dragons. A tamed dragon behaves as the mod intends. |
@@ -56,7 +56,7 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - [ ] Remove immunities to player-dealt damage types (wild dragons only for `saintsdragons`). Keep terrain protections.
 - [ ] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
 - [ ] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
-- [ ] Core mod boss tuning JSON in `config/paxi/datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
+- [ ] Core mod boss tuning JSON in `datapacks/avaloria_core/`, with health, armor, armor toughness and per-attack damage, applied on spawn. `/reload` re-reads it and updates existing bosses, keeping their health percentage. Start from Stat targets. For `netherman` and wild `saintsdragons` bosses, support per-attack damage values that override `config/netherman-common.toml` and `config/saintsdragons/server/attributes.toml` where possible.
 - [ ] Apply per-attack damage for every boss, including projectiles and summoned attack entities: match rules on damage events, mixins only where two attacks can't be told apart, and a log line for unmatched boss damage.
 - [ ] Test each boss in a running game from a temporary probe (boss bars from `boss_filter.js` and `beast_summoning.js` read max health at spawn).
 - [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
@@ -64,7 +64,7 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `kubejs/server_scripts/boss_progression/`
 - `docs/features/boss-balance.md`
 

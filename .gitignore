@@ -55,7 +55,7 @@ mods/*.jar
 !mods/Life Steal Enchant 1.0.0 - 1.20.1.jar
 
 # ---- Resource packs: fetched by ./fetch.sh from mods.json ----
-# Paxi loads its own copies from config/paxi/resourcepacks/, which stay tracked (docs/features/paxi.md).
+# packfinder loads them from here. Folders (in-house packs) stay tracked (docs/features/resource-packs.md).
 resourcepacks/*.zip
 
 # ---- Mods not shipped with the pack ----

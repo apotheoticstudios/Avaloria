@@ -4,7 +4,7 @@ Every file and folder in this repo that is **custom to Avaloria**: written or ed
 
 Each feature name below (kebab-case) is the name to use for its doc (`docs/features/<feature-name>.md`), its CHANGELOG entries and its commit prefix. See [AGENTS.md](../AGENTS.md).
 
-Paths are repo-relative. `DP/` = `config/paxi/datapacks/`, `RP/` = `config/paxi/resourcepacks/` (Paxi's folders; they become `datapacks/` and `resourcepacks/` after the [packfinder migration](todo/packfinder-migrate-from-paxi.md)). New logic goes in the Avaloria mods (`mod-src/`), data in `DP/`. Older logic and data are in `kubejs/`. For what each pack and data folder *does* and its file format, see [data-map.md](data-map.md).
+Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both loaded by [packfinder](features/packfinder.md)). New logic goes in the Avaloria mods (`mod-src/`), data in `DP/`. Older logic and data are in `kubejs/`. For what each pack and data folder *does* and its file format, see [data-map.md](data-map.md).
 
 ---
 
@@ -14,15 +14,15 @@ Paths are repo-relative. `DP/` = `config/paxi/datapacks/`, `RP/` = `config/paxi/
 | --- | --- | --- | --- |
 | core | `mod-src/avaloria/` (Java, Gradle, own README/CHANGELOG). Shared code and run-pack's command listener (`remote/`). Other mods and datapacks build on it. | `mods/avaloria-1.0.0.jar` | none (loaded by Forge) |
 | mod-template | `mod-src/_template/` (placeholders + `new-mod.sh`; scaffolds a mod, `--dev` for a dev-only one). Not a mod itself, no jar. | none | none |
-| packfinder | `mod-src/packfinder/` (Java). Loads every pack in `resourcepacks/` and `datapacks/`. Installed next to Paxi until the [migration](todo/packfinder-migrate-from-paxi.md); jar `mods/packfinder-1.4.0.jar`. | none yet | none |
+| packfinder | `mod-src/packfinder/` (Java). Loads every pack in `resourcepacks/` and `datapacks/`, ordered by `config/packfinder/resourcepack_order.json`. | `mods/packfinder-1.4.0.jar` | none (loaded by Forge) |
 | mod-publishing | `publish.sh` (builds and uploads every `mod-src/` mod and in-house pack with a `curseforge_project_id`), `python/publish/` (zips packs), `pack.properties`, `README.md` and `CHANGELOG.md` in each published `avaloria_*` pack (none yet). Not a mod, no jar. | none | `curseforge_project_id` in `mod-src/<mod>/gradle.properties` and `<pack>/pack.properties` |
 
 ## Mechanics
 
 | Feature | Path | What it does |
 | --- | --- | --- |
-| paxi | `DP/avaloria_compat/` | Compatibility fixes for third-party mods' data: structure `.nbt` and template pool overrides, advancements, a `pack.mcmeta` filter. |
-| paxi | `RP/avaloria_compat/` | Client asset fixes, and a `pack.mcmeta` filter that hides broken models. |
+| compat | `DP/avaloria_compat/` | Compatibility fixes for third-party mods' data: structure `.nbt` and template pool overrides, advancements, a `pack.mcmeta` filter. |
+| compat | `RP/avaloria_compat/` | Client asset fixes, and a `pack.mcmeta` filter that hides broken models. |
 | kubejs | `kubejs/startup_scripts/`, `kubejs/server_scripts/`, `kubejs/client_scripts/` | Potion stacking, scrap items, armor tiers, potion and misc recipes, durability, boss progression (`boss_progression/`), JEI hiding. |
 | kubejs | `kubejs/data/`, `kubejs/assets/` | Biome modifiers, spawn and structure biome tags, placed features, structure sets, `stellarity` functions, Curios slots; leather armor textures. |
 | structure-biome-compat | `python/worldgen/generate_structure_biome_compat.py`, `kubejs/structure_biome_compat_manifest.json` | Generates biome tags and structure overrides in `kubejs/data/` so structures follow Biome Replacer's swaps. |
@@ -33,8 +33,9 @@ Paths are repo-relative. `DP/` = `config/paxi/datapacks/`, `RP/` = `config/paxi/
 | Feature | Path | What it does |
 | --- | --- | --- |
 | fetch | `fetch.sh`, `mods.json`, `tools/fetch/` (Rust), `THIRD_PARTY_NOTICES.md` | Downloads and verifies `mods/` and `resourcepacks/` from the manifest; `--generate` rewrites it. |
-| resource-packs | `resourcepacks/`, `RP/` | Third-party resource packs: fetched into `resourcepacks/`, loaded from `RP/` ([paxi](features/paxi.md)). |
-| paxi | `config/paxi/` | Loads every pack in `DP/` and `RP/`; load order files. |
+| resource-packs | `RP/*.zip`, `RP/[No Glow Version] More Armor Trim Materials/` | Third-party resource packs: fetched into `RP/` and loaded from there by packfinder. |
+| packfinder | `config/packfinder/resourcepack_order.json` | Resource pack priority and exclusions. |
+| paxi | `config/paxi/` | Paxi's empty order files. Paxi is installed but loads nothing; to be removed in the CurseForge app ([todo](todo/packfinder-migrate-from-paxi.md)). |
 | mod-configs | `config/`, `defaultconfigs/` | Mod settings. |
 | main-menu | `config/fancymenu/`, `config/drippyloadingscreen/` | Title screen and loading screen. _todo_ doc. |
 | shaderpacks | `shaderpacks/` | Shader packs and their settings. _todo_ doc. |

@@ -1,6 +1,6 @@
 # kubejs
 
-KubeJS scripts and data that predate the template layout: recipes, armor and potion tuning, boss progression, worldgen tags and biome modifiers. Under the template rules, new logic goes in the core mod ([core](core.md)) and new data in a datapack ([paxi](paxi.md)); this folder is kept as-is until its contents are moved.
+KubeJS scripts and data that predate the template layout: recipes, armor and potion tuning, boss progression, worldgen tags and biome modifiers. Under the template rules, new logic goes in the core mod ([core](core.md)) and new data in a datapack in `datapacks/` ([packfinder](packfinder.md)); this folder is kept as-is until its contents are moved.
 
 ## Files
 

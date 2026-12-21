@@ -1,6 +1,6 @@
 # core
 
-The core mod (`avaloria`). Shared code that the other Avaloria mods build on goes in the mod; data and tuning it reads go in a datapack in `config/paxi/datapacks/` ([paxi](paxi.md)). It also hosts run-pack's single-player command listener.
+The core mod (`avaloria`). Shared code that the other Avaloria mods build on goes in the mod; data and tuning it reads go in a datapack in `datapacks/` ([packfinder](packfinder.md)). It also hosts run-pack's single-player command listener.
 
 ## Files
 
@@ -13,7 +13,7 @@ The core mod (`avaloria`). Shared code that the other Avaloria mods build on goe
 
 Forge loads the mod from `mods/`. The constructor logs `avaloria loaded`. On a client it also registers the dev command listener, which stays off unless run-pack set `AVALORIA_RCON` ([run-pack](run-pack.md)).
 
-The template's starter datapack `datapacks/avaloria_core` was not created: Paxi can't load from `datapacks/`, and the existing in-house pack is `config/paxi/datapacks/avaloria_compat`. New IDs go in the `avaloria` namespace (`data/avaloria/...`). Overrides of another mod's files use that mod's namespace and path ([data-map](../data-map.md)).
+The template's starter datapack `datapacks/avaloria_core` doesn't exist yet; the first todo that needs core mod data creates it next to `datapacks/avaloria_compat` ([compat](compat.md)). New IDs go in the `avaloria` namespace (`data/avaloria/...`). Overrides of another mod's files use that mod's namespace and path ([data-map](../data-map.md)).
 
 When the core mod grows, list each package here and give each separate behaviour its own feature doc.
 

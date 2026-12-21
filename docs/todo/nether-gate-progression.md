@@ -19,7 +19,7 @@ Lock the Nether until the player reaches the right point in progression. The met
 ## Steps
 
 - [ ] Decide the condition and method.
-- [ ] Core mod: grant an unlock advancement (`avaloria:nether_unlocked`) from a condition defined in `config/paxi/datapacks/avaloria_core/`.
+- [ ] Core mod: grant an unlock advancement (`avaloria:nether_unlocked`) from a condition defined in `datapacks/avaloria_core/`.
 - [ ] Core mod: block travel without it, with a title that says what to do. Never block leaving the Nether.
 - [ ] Reword the Nether quest and the quests leading to it.
 - [ ] Test portals, ruined portals, waystones, teammates, non-player entities, and a player already in the Nether. Confirm cross-dimension teleports go through Forge's travel event.
@@ -28,7 +28,7 @@ Lock the Nether until the player reaches the right point in progression. The met
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `config/ftbquests/quests/chapters/act_2.snbt`
 - `docs/features/nether-gate.md`
 

@@ -13,7 +13,7 @@ Stop Foolish boss structures generating in the overworld, and remove the empty d
 
 ## Steps
 
-- [ ] Core mod: block listed structures in listed dimensions, from a JSON list in `config/paxi/datapacks/avaloria_core/`.
+- [ ] Core mod: block listed structures in listed dimensions, from a JSON list in `datapacks/avaloria_core/`.
 - [ ] Remove the `foolish:ashen_temple` and `foolish:kappa_kolosseum` biome overrides from `config/structurify.json`.
 - [ ] Set `ignivorusSpawningEnabled` and `varasuchusSpawningEnabled` to `false` in `config/saintsdragons/server/spawning.toml`. Confirm the Varasuchus ambush and the Ignivorus ritual still spawn their dragons.
 - [ ] Check that no recipe or quest needs loot or blocks found only in a removed nest.
@@ -24,7 +24,7 @@ Stop Foolish boss structures generating in the overworld, and remove the empty d
 ## Files
 
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `config/structurify.json`, `config/saintsdragons/server/spawning.toml`
 - `kubejs/data/saintsdragons/tags/worldgen/biome/`
 - `docs/features/structure-limits.md`

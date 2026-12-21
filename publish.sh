@@ -8,8 +8,7 @@
 # Token: CURSEFORGE_TOKEN env var, or curseforge_token=... in ~/.gradle/gradle.properties. Never commit it.
 # See docs/features/mod-publishing.md.
 set -euo pipefail
-# In-house packs live where Paxi loads them until the packfinder migration (docs/todo/packfinder-migrate-from-paxi.md).
-DP=config/paxi/datapacks RP=config/paxi/resourcepacks
+DP=datapacks RP=resourcepacks
 # packfinder is published from its upstream repo (soldierdonkey/packfinder); this copy is only built into mods/.
 SKIP_MODS=" _template packfinder "
 root="$(cd "$(dirname "$0")" && pwd)"

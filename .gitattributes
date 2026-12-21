@@ -5,7 +5,7 @@
 *.sh text eol=lf
 *.ps1 text eol=crlf
 *.bat text eol=crlf
-# Binaries still tracked in git (own mods, paxi packs) go through Git LFS
+# Binaries still tracked in git (own mods, datapack zips) go through Git LFS
 *.jar filter=lfs diff=lfs merge=lfs -text
 *.mrpack filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text

@@ -16,7 +16,7 @@ Add villager quality of life: trade rerolling, easier transport, and zombie vill
 ## Steps
 
 - [ ] Check the chosen mods have a current Forge 1.20.1 file and license that suit the pack. Add them in the CurseForge app, run `./fetch.sh --generate`, commit `mods.json`.
-- [ ] Configure them; remove unwanted recipes in `config/paxi/datapacks/avaloria_core/` and hide them from JEI.
+- [ ] Configure them; remove unwanted recipes in `datapacks/avaloria_core/` and hide them from JEI.
 - [ ] Core mod: mark a zombie villager persistent when a villager converts (`LivingConversionEvent.Post`). Confirm vanilla 1.20.1 despawn rules first, and that `letmedespawn` respects the flag.
 - [ ] Test rerolling, pickup and placement, conversion, walking far away and returning, and curing. Headless smoke test.
 - [ ] Add a short quest or tip; update feature doc, feature map, docs index and CHANGELOG.md.
@@ -25,7 +25,7 @@ Add villager quality of life: trade rerolling, easier transport, and zombie vill
 
 - `mods.json`, `config/` (new mod configs)
 - `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `config/paxi/datapacks/avaloria_core/`
+- `datapacks/avaloria_core/`
 - `docs/features/villager-qol.md`
 
 ## Notes

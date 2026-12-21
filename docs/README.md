@@ -17,7 +17,8 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | core | [features/core.md](features/core.md) | `mod-src/avaloria/` |
 | mod-template | [features/mod-template.md](features/mod-template.md) | `mod-src/_template/` |
 | paxi | [features/paxi.md](features/paxi.md) | `config/paxi/` |
-| packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar` |
+| compat | [features/compat.md](features/compat.md) | `datapacks/avaloria_compat/`, `resourcepacks/avaloria_compat/` |
+| packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar`, `config/packfinder/` |
 | kubejs | [features/kubejs.md](features/kubejs.md) | `kubejs/` |
 | structure-biome-compat | [features/structure-biome-compat.md](features/structure-biome-compat.md) | `python/worldgen/` |
 | ftb-quests | _todo_ | `config/ftbquests/`, `defaultconfigs/ftbquests/` |

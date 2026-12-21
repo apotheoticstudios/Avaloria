@@ -8,9 +8,9 @@
 - `mod-src/*/build.gradle`: each mod's `publishCurseForge` (from the template).
 - `mod-src/*/gradle.properties`: `curseforge_project_id`, `curseforge_release_type`, `mod_version`.
 - `python/publish/build.gradle`, `python/publish/settings.gradle`: shared Gradle project that zips one pack (`packZip`) and uploads it.
-- `config/paxi/datapacks/avaloria_*/pack.properties`, `config/paxi/resourcepacks/avaloria_*/pack.properties` (none yet): pack name, version, `curseforge_project_id`, release type.
-- `config/paxi/datapacks/avaloria_*/README.md`, `config/paxi/resourcepacks/avaloria_*/README.md`: what each pack does and needs; the text for its CurseForge description.
-- `config/paxi/datapacks/avaloria_*/CHANGELOG.md`, `config/paxi/resourcepacks/avaloria_*/CHANGELOG.md`: release notes.
+- `datapacks/avaloria_*/pack.properties`, `resourcepacks/avaloria_*/pack.properties` (none yet): pack name, version, `curseforge_project_id`, release type.
+- `datapacks/avaloria_*/README.md`, `resourcepacks/avaloria_*/README.md`: what each pack does and needs; the text for its CurseForge description.
+- `datapacks/avaloria_*/CHANGELOG.md`, `resourcepacks/avaloria_*/CHANGELOG.md`: release notes.
 
 ## How it works
 
@@ -19,7 +19,7 @@
 ./publish.sh avaloria avaloria_compat   # only these
 ```
 
-A name is a mod (`mod-src/<name>/`, except `packfinder` until the [migration](../todo/packfinder-migrate-from-paxi.md)) or a pack folder with a `pack.properties` in `config/paxi/datapacks/` or `config/paxi/resourcepacks/` (`DP`/`RP` at the top of `publish.sh`). Packs without that file, including third-party ones, are never touched. An unknown name stops the run before anything is built.
+A name is a mod (`mod-src/<name>/`, except `packfinder`, which upstream publishes) or a pack folder with a `pack.properties` in `datapacks/` or `resourcepacks/` (`DP`/`RP` at the top of `publish.sh`). Packs without that file, including third-party ones, are never touched. An unknown name stops the run before anything is built.
 
 1. If `JAVA_HOME` is unset, it uses Gradle's downloaded JDK 17 (`~/.gradle/jdks/*17*`). Failing that, it uses an installed JDK 21 (`/usr/libexec/java_home -v 21`). Gradle 8.8 can't compile build scripts on JDK 22+.
 2. For each mod, it clears `build/libs` and runs `./gradlew build` (plus `jarJar` if the mod's build uses `jarJar.enable()`). It deletes that mod's `mods/<mod_id>-<version>.jar` files and copies the new jar in as `mods/<mod_id>-<mod_version>.jar` (the `-all` build for jarJar mods).
@@ -49,6 +49,6 @@ A CurseForge project page, including its description, logo and license, is set u
 
 - Never commit the token. It is read only from the environment or the user-level `~/.gradle/gradle.properties`.
 - A new in-house pack is published only once it has a `pack.properties`; give it a `README.md` and `CHANGELOG.md` too.
-- Don't put a published pack zip in `config/paxi/datapacks/` or `config/paxi/resourcepacks/` next to its folder: both would load.
+- Don't put a published pack zip in `datapacks/` or `resourcepacks/` next to its folder: both would load.
 - A run with no names rebuilds every mod.
 - Every mod build rewrites the jars in `mods/`. The contents stay the same, but zip timestamps differ, so git shows them as modified. Restore them (`git checkout -- mods/<jar>`) when the mod didn't actually change.
