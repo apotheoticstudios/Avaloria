@@ -4,7 +4,7 @@ Add villager quality of life: trade rerolling, easier transport, and zombie vill
 
 - **Feature:** `villager-qol` (new; create `docs/features/villager-qol.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/5 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/5 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -21,8 +21,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 
 ## Steps
 
-- [ ] Check the chosen mods have a current Forge 1.20.1 file and license that suit the pack. Add them in the CurseForge app, run `./fetch.sh --generate`, commit `mods.json`.
-- [ ] Configure them; remove unwanted recipes in `datapacks/avaloria_core/` and hide them from JEI.
+- [x] Check the chosen mods have a current Forge 1.20.1 file and license that suit the pack. Add them in the CurseForge app, run `./fetch.sh --generate`, commit `mods.json`.
+- [x] Configure them; remove unwanted recipes in `datapacks/avaloria_core/` and hide them from JEI.
 - [ ] Core mod: mark a zombie villager persistent when a villager converts (`LivingConversionEvent.Post`). Confirm vanilla 1.20.1 despawn rules first, and that `letmedespawn` respects the flag.
 - [ ] Test rerolling, pickup and placement, conversion, walking far away and returning, and curing. Headless smoke test.
 - [ ] Add a short quest or tip; update feature doc, feature map, docs index and CHANGELOG.md.
@@ -39,3 +39,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - 2026-11-28: A web search found 1.20.1 Forge builds of Easy Villagers and Trade Cycling listed on Modrinth. No 1.20.1 file was confirmed for Carry On. No files were downloaded.
 - 2026-12-20: Mods: chose Trade Cycling plus an in-house pickup over Easy Villagers (rerolling only in its trader block, unused blocks) and Carry On (pack-wide carrying, no confirmed 1.20.1 file).
 - 2026-12-20: Recommended answers accepted by the user.
+- 2026-12-20: Trade Cycling has only a client config (`cycle_trades_button_location`) and no recipes, items or data, so step 2 had nothing to remove or hide. `config/trade_cycling-client.toml` is tracked like the other `*-client.toml` files. `--generate` also listed The Config of Alexandria; both went into one `fetch:` commit.

@@ -6,6 +6,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Features:
 
+- villager-qol: new mod Trade Cycling (`trade-cycling-forge-1.20.1-1.0.7.jar`): a villager you haven't traded with yet can reroll its offers with the arrow button in its trade screen (or the C key).
 - potions: JEI has information pages on crafted potions and on Nether Wart and Brown Mushroom explaining raw potions, upgrades, splash and lingering conversions and fermenting.
 - boss-guidance: after each boss stage, a title (with a sound and a copy in chat) tells you what to do next: where the next boss hunts, which beasts to summon, where to go. Each popup shows once per player, only once you've beaten what that stage needs, and never during the ending. On an existing world, the popups for stages you already finished show once on your first login.
 - jei-compat: the Monster Expansion Foundry gets JEI's "+" button, which fills the 5x5 grid from your inventory (shift-click for a full stack), and the Foundry is listed as the workstation for its recipes.

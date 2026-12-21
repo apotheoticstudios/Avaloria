@@ -28,6 +28,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | scrapping | [features/scrapping.md](features/scrapping.md) | `mod-src/avaloria/.../scrapping/`, `datapacks/avaloria_core/data/avaloria/recipes/scrapping.json` |
 | jei-compat | [features/jei-compat.md](features/jei-compat.md) | `mod-src/avaloria/.../compat/jei/` |
 | structure-limits | [features/structure-limits.md](features/structure-limits.md) | `mod-src/avaloria/.../structurelimits/`, `datapacks/avaloria_core/data/avaloria/structure_limits.json` |
+| villager-qol | [features/villager-qol.md](features/villager-qol.md) | `config/trade_cycling-client.toml` |
 | structure-biome-compat | [features/structure-biome-compat.md](features/structure-biome-compat.md) | `python/worldgen/` |
 | ftb-quests | [features/ftb-quests.md](features/ftb-quests.md) | `config/ftbquests/`, `defaultconfigs/ftbquests/` |
 | main-menu | _todo_ | `config/fancymenu/`, `config/drippyloadingscreen/` |
