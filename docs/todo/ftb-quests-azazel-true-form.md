@@ -4,7 +4,7 @@ Add The True Azazel (`netherman:azazel_human`) to the questline.
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 1/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 4/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -23,10 +23,10 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 
 - [ ] Confirm in game that every temple's maze has the throne (`maze_lpart2`), and that the mask from the first fight starts the dialogue.
 - [x] Core mod: grant `avaloria:beat_azazel_human` (and `avaloria:beat_azazel`) to everyone who damaged him when his death scene ends (`DeathSceneCredit`). He fires no normal death event, so a kill task cannot count him.
-- [ ] Add the quest(s): find the throne, offer `netherman:azazel_trophy`, defeat him. Set dependencies.
-- [ ] Reword the first Azazel quest to point at the mask in the reward barrel.
-- [ ] Test the fight path and the cult path in game.
-- [ ] Update feature docs, feature map, docs index and CHANGELOG.md.
+- [x] Add the quest(s): find the throne, offer `netherman:azazel_trophy`, defeat him. Set dependencies.
+- [x] Reword the first Azazel quest to point at the mask in the reward barrel.
+- [ ] Test the fight path and the cult path in game. Fight: mask → dialogue → fight → death scene → barrel; check `[BossCredit] netherman:azazel_human died` in the log, the quest completing for every damager's team, and that a second player who hit him once is credited. Cult: join → sent home with the armor barrel, no credit; for the quota fight, `/summon netherman:azazel_human ~3 ~ ~ {BossState:110}` next to the player stands in for `QuotaManager`'s spawn; beating it credits. First Azazel: a real fight credits `beat_azazel`; handing him a weapon when he demands it (spared) credits nobody. Check the Act V column and the optional mask quest beside it in the book.
+- [x] Update feature docs, feature map, docs index and CHANGELOG.md.
 
 ## Files
 
@@ -45,3 +45,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - 2026-12-20: Cult choice: chose a warning plus counting the quota fight over blocking the join with a mixin on the mod's network handler and over removing the free armor from the join barrel.
 - 2026-12-20: `maze_lpart2.nbt` holds the boss and a barrel with the mask; `netherman:enter_maze` (location trigger) can be the "find the throne" task. Its note names the wrong item ID (`azazel_mask`).
 - 2026-12-20: Recommended answer accepted by the user.
+- 2026-12-20: Inferred: the hook is `bossprogression/DeathSceneCredit.java` (not `TrueAzazelCredit`), documented in `docs/features/boss-credit.md`, not `core.md` (mirrors `BossCredit.java` and its doc).
+- 2026-12-20: Inferred: the mask quest depends on The Maze and nothing depends on it; the fight quest depends only on The Maze (mirrors the optional Leivekilth/Soul Furnace quests in `act_iv.snbt`/`act_2.snbt`: optional, off the chain).
+- 2026-12-20: Inferred: the Azazel quest also warns "When he demands your weapon, keep it": handing one over spares him (`ATTACK_STATE` 6 → 7 → 8, discarded with no barrel), which gives neither the staff nor the mask, and no credit.
+- 2026-12-20: Inferred: task titles "Defeat The Divine Chariot Azazel" / "Defeat The True Azazel" (the entities' lang names), icons `netherman:azazel_spawn_egg` and `netherman:azazel_trophy` (the True Azazel has no spawn egg) (mirrors the boss tasks in `act_iv.snbt`).
+- 2026-12-20: Headless entity ticking: the hidden client didn't tick entities near the player until the chunks were `/forceload`ed. With that, the death scenes ran to the end headlessly.

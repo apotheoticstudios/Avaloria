@@ -16,6 +16,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- ftb-quests: The True Azazel is now part of Act V, between Azazel and the Eyes of Ender: find the maze under the Overworld, then defeat him. An optional quest explains his mask and where to find another. Beating him before the quest unlocks counts. The Azazel quest now completes for everyone who damaged him (it used to need the Staff of Manipulation picked up) and warns against sparing him.
 - boss-credit: The Divine Chariot Azazel and The True Azazel now credit everyone who damaged them when their death scene ends (they never truly die). Joining the True Azazel's cult, or sparing the first Azazel, credits nobody.
 - nether-gate: the Nether only lets in players who have beaten Raevyx or Varasuchus (dealt damage before it died); others get a message naming the dragons and stay put. A teammate's kill doesn't count. Leaving the Nether always works. Opposing Force Dicers, which wait for the first Nether visit, come later as a result.
 - dimension-locks: creative and spectator players are never blocked from a locked dimension (the Stellar Hollow and the Nether).

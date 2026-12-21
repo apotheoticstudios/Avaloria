@@ -20,7 +20,7 @@
 			rotation: 0.0d
 			width: 1.2d
 			x: 2.0d
-			y: 6.0d
+			y: 9.5d
 		}
 		{
 			height: 1.2d
@@ -28,7 +28,7 @@
 			rotation: 0.0d
 			width: 1.2d
 			x: 3.0d
-			y: 6.0d
+			y: 9.5d
 		}
 		{
 			height: 1.2d
@@ -36,7 +36,7 @@
 			rotation: 0.0d
 			width: 1.2d
 			x: 4.0d
-			y: 6.0d
+			y: 9.5d
 		}
 	]
 	order_index: 5
@@ -51,7 +51,8 @@
 				"Requires 2 of 2: Rakoth and Skrythe."
 				""
 				"Find Azazel's temple in the Nether. Leave the ring of fire quickly during his Midas attack to protect your gear."
-				"After the fight, collect the Staff of Manipulation from the reward barrel."
+				"When he demands your weapon, keep it: handing it over spares him, and he leaves without his reward barrel."
+				"After the fight, collect the Staff of Manipulation and the &4Azazel Mask&r from the reward barrel. Keep the mask: his true form waits below."
 			]
 			entity_vis_size: 1.0f
 			icon: "netherman:azazel_spawn_egg"
@@ -61,8 +62,11 @@
 			size: 3.0d
 			subtitle: "A beast that has plagued the nether for aeons. Kill him."
 			tasks: [{
-				advancement: "netherman:kill_azazel"
+				advancement: "avaloria:beat_azazel"
+				criterion: ""
+				icon: "netherman:azazel_spawn_egg"
 				id: "583DD16C2E24486E"
+				title: "Defeat The Divine Chariot Azazel"
 				type: "advancement"
 			}]
 			x: 3.0d
@@ -70,6 +74,75 @@
 		}
 		{
 			dependencies: ["1E1E6B87BFCF546F"]
+			description: [
+				"Azazel's true form sits headless on a throne at the heart of a maze, deep under the Overworld (between y -45 and -10). Every maze has its own throne."
+				"If you use an Explorer's Compass, select the netherman:maze entry."
+			]
+			entity_vis_size: 1.0f
+			icon: "netherman:chiseled_samsonit"
+			id: "67C12059A763E2D2"
+			subtitle: "Something waits below."
+			tasks: [{
+				advancement: "netherman:enter_maze"
+				criterion: ""
+				id: "136008BB2E08A956"
+				type: "advancement"
+			}]
+			title: "The Maze"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["67C12059A763E2D2"]
+			description: [
+				"Use the Azazel Mask on the headless figure on the throne. The mask is used up, and he wakes."
+				""
+				"Lost your mask? Every maze holds another in a barrel near the throne. Or call the first Azazel again: craft a Blackstone Socle (blackstone columns, nether wart blocks, blaze powder and a respawn anchor), surround it with 4 gold blocks on its sides and 4 ancient debris on its corners, and take the mask from his barrel."
+				""
+				"Wearing the mask cheats death 3 times. A 4th death before it recovers destroys it."
+			]
+			entity_vis_size: 1.0f
+			icon: "netherman:azazel_trophy"
+			id: "49168D6CBB9B6DA3"
+			optional: true
+			subtitle: "Optional: not needed for The True Azazel."
+			tasks: [{
+				id: "7C8036D5A3A8B521"
+				item: "netherman:azazel_trophy"
+				type: "item"
+			}]
+			title: "Azazel's Mask"
+			x: 4.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["67C12059A763E2D2"]
+			description: [
+				"Bring him his mask, then face him."
+				""
+				"&cWhen he offers you a place in his cult, refuse.&r Joining sends you home with his armor and a quota: 6 rounds of 3 tasks, 1 hour each. A failed round costs max health for a day. After the last round he comes for you anyway, and beating him then also counts."
+				""
+				"He cannot truly die: at the end he falls, speaks, and leaves a barrel behind. Everyone who damaged him gets the credit."
+			]
+			entity_vis_size: 1.0f
+			icon: "netherman:azazel_spear"
+			id: "633629B4A103C30A"
+			size: 2.0d
+			subtitle: "The head was only the beginning."
+			tasks: [{
+				advancement: "avaloria:beat_azazel_human"
+				criterion: ""
+				icon: "netherman:azazel_trophy"
+				id: "733BDB370EA5287B"
+				title: "Defeat The True Azazel"
+				type: "advancement"
+			}]
+			title: "&4The True Azazel"
+			x: 3.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["633629B4A103C30A"]
 			entity_vis_size: 1.0f
 			id: "56685780E084C557"
 			tasks: [{
@@ -79,7 +152,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["56685780E084C557"]
@@ -92,7 +165,7 @@
 				type: "structure"
 			}]
 			x: 3.0d
-			y: 4.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["5311E7F9F2571F11"]
@@ -105,7 +178,7 @@
 			}]
 			title: "&l&5The End?"
 			x: 3.0d
-			y: 5.5d
+			y: 9.0d
 		}
 	]
 	title: "Act V"
