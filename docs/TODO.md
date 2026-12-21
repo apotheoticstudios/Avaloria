@@ -7,7 +7,6 @@ Progress = done steps / total steps in the todo file (rough).
 | Todo | Added | Progress | File |
 | --- | --- | --- | --- |
 | Item stats, second pass: tools, Curios, off-ladder boss armor and leftover weapons | 2026-12-21 | 0/6 | [todo/item-stats-tools-curios-boss-drops.md](todo/item-stats-tools-curios-boss-drops.md) |
-| JEI recipe transfer button for the Monster Expansion Foundry | 2026-11-28 | 4/5 | [todo/jei-compat-foundry-transfer.md](todo/jei-compat-foundry-transfer.md) |
 | Credit teammates for every boss kill | 2026-11-29 | 6/7 | [todo/boss-credit-teammates.md](todo/boss-credit-teammates.md) |
 | Move the boss filter, ambush and beast summoning scripts into the core mod | 2026-11-29 | 8/9 | [todo/boss-progression-port-to-core.md](todo/boss-progression-port-to-core.md) |
 

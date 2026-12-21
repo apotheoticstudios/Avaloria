@@ -46,6 +46,7 @@ None.
 - 2026-12-20: Created the plugin and the Foundry module ([todo](../todo/jei-compat-foundry-transfer.md)). `./gradlew build` (JDK 17) passed. Headless test with `./run-pack.sh --headless --world "New World"`: pass, joined after 128 s; log has `avaloria:jei: 1 module(s): [FoundryTransfer]` and `Starting JEI took 1.218 seconds`, no errors from `avaloria`, JEI or the plugin; 764 ERROR lines, the same as before the change. The "+" button itself was not clicked (needs a running client).
 
 - 2026-12-20: Added the scrapping module ([scrapping](scrapping.md)); the log now reads `avaloria:jei: 2 module(s): [FoundryTransfer, ScrappingJei]`.
+- 2026-12-21: In-game test passed (checked by the user): JEI's "+" and shift-"+" fill the Monster Expansion Foundry, and the scrapping and potion pages show. Closed the todo `docs/todo/jei-compat-foundry-transfer.md`.
 
 ## Gotchas
 
