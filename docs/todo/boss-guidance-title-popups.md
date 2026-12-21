@@ -18,6 +18,8 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 | Existing worlds | Accept the burst of popups for finished stages on first login. |
 | Delay | Inferred: 80 ticks. |
 | Endings | Inferred: no popup on the Ignivorus or heart quests; the command skips players with `fantasiaEndingCreditsPending` or the ritual's levitation. |
+| Requirement check | Per player: a teammate who never damaged the boss sees no popup. |
+| Ink Titan | No popup. |
 
 ## Steps
 
@@ -39,3 +41,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - 2026-11-28: The first Azazel and the True Azazel are discarded after their death scenes. See [ftb-quests-azazel-true-form](ftb-quests-azazel-true-form.md).
 - 2026-12-20: Trigger: chose quest rewards calling a core mod command over plain `/title` rewards (no delay, no once, no ending guard) and a death listener (ignores quest order; Azazel forms fire no death event).
 - 2026-12-20: Draft titles per stage are in the orchestrator brief; the implementing agent copies them into the feature doc table for review.
+- 2026-12-20: Recommended answers accepted by the user.
