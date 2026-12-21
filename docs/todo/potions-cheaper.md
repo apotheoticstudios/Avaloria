@@ -6,13 +6,18 @@ Make potions cheaper and explain how to make them earlier in the quest book.
 - **Added:** 2026-11-28
 - **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Fermenting cost.** Recommended: 1 nether wart per potion (shapeless) instead of 2. Alternative: one wart ferments a whole stack.
-- **Upgrade cost.** Recommended: Strong uses a gold ingot instead of a diamond, Mighty a diamond instead of netherite scrap, and the netherite scrap catalysts become diamonds. Alternative: keep materials and give 2 potions per upgrade.
-- **Fermenting before the Nether.** Nether wart blocks all potions until the Nether, more so with [nether-gate-progression](nether-gate-progression.md). Recommended: accept a second overworld ferment ingredient. Alternative: add an overworld source of nether wart.
-- **Offhand effect.** Holding a fermented potion in the offhand grants its effect without drinking it. Is that intended? Recommended: remove the free effect and keep the duration growth.
-- **Where the logic lives.** Recommended: edit `potions.js` in place (existing script). Alternative: port potions to the core mod as part of this work.
+Settled on 2026-12-20. Change them here if the plan changes. Research facts for implementing: `four-todos-brief` in the orchestrator scratchpad (summarised in Notes where needed).
+
+| Topic | Decision |
+| --- | --- |
+| Fermenting cost | One ferment item ferments a whole stack: a new crafting recipe (potion stack + 1 ferment item) replaces the smithing ferment. Check how the recipe handles stacks of up to 16 (`potion_stacking.js`) and say in the quest how it works. |
+| Upgrade cost | Strong uses a gold ingot instead of a diamond, Mighty a diamond instead of netherite scrap, and the netherite-scrap catalysts become diamonds. |
+| Fermenting before the Nether | Item tag `avaloria:potion_ferments` = `minecraft:nether_wart` + `minecraft:brown_mushroom`; every ferment recipe accepts the tag. |
+| Offhand effect | Remove the free effect. Keep duration growth while a fermented potion is held in the offhand, capped at ×2 (5 minutes); the timer resets when the held potion changes. |
+| Where the logic lives | Inferred: edit `kubejs/server_scripts/potions.js` in place (existing script); the JEI information pages are a `PotionInfoJei` module in the core mod JEI plugin (`compat/jei/`), text in the core mod `en_us.json` (repo rule: new logic in the mod). |
+| Potion quest | Optional Act I branch after the Ink Titan quest `47E8009EB42D5D94`: Raw potion → Splash/Lingering → Strong → Ferment, each with its crafting layout. Replaces quest `431C8B0D36ED21B0` (Act II) and drops its offhand text. |
 
 ## Steps
 
@@ -37,3 +42,5 @@ Make potions cheaper and explain how to make them earlier in the quest book.
   - Mighty: 2 identical Strong and 1 netherite scrap give 1 (4 Tier I, 2 diamonds and 1 scrap in total).
   - Splash: blast furnace. Lingering: smoker.
   - Ferment: smithing table with 2 nether wart per potion.
+- 2026-12-20: Fermenting before the Nether: chose brown mushroom as a second ferment ingredient over a one-off quest reward of wart and soul sand, and over keeping fermenting Nether-only.
+- 2026-12-20: Offhand: found that the growth was uncapped (13× after an hour), saved onto the stack, and that the free effect applied to splash and lingering potions too.
