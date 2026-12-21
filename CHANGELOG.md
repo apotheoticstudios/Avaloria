@@ -15,6 +15,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- kubejs: holding or using a Stellar Lighter before beating the Blot no longer cancels the action or gives Darkness and Inked; the Stellar Hollow's entry check (Ignathos) replaces it.
 - boss-credit: everyone who damages a boss gets credit when it dies, not only the killer: hits from your pets, tamed dragons, mounts and arrows count, and players who died or logged out mid-fight get it on their next login. This covers ambush unlocks, Luminous beast unlocks, the Stellar Hollow (Ignathos) and the Blot's advancement. A summoned beast nobody hurt still credits its summoner. A tamed boss gives no credit.
 - dimension-locks: the Stellar Hollow only lets in players who have beaten an Ignathos (`avaloria:beat_ignathos`); others get a message naming Ignathos and stay put. Leaving the Hollow always works. Players already in Act III must fight an Ignathos again to re-enter.
 - ftb-quests: the Blot quest moved from Act II to Act I, right after the Ink Titan: the Ink Arena is one fight, ending with the Blot. It completes for everyone who earns the Blot's advancement. The Ink Membrane quest now follows the Blot, and the Act III Stellar Hollow quests follow Ignathos instead.

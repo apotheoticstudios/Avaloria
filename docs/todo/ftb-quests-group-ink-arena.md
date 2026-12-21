@@ -4,7 +4,7 @@ Put all Ink Arena quests together. The arena is one fight (the Ink Horde, ending
 
 - **Feature:** `ftb-quests` (no doc yet; create `docs/features/ftb-quests.md`)
 - **Added:** 2026-11-28
-- **Progress:** 2/5 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 3/5 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -27,7 +27,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 
 - [x] Quest book: move quest `629A2B4DE686BF86` (Blot) after the Ink Titan quest and make it depend on `47E8009EB42D5D94`; make the Ink Membrane quest depend on the Blot and the three Act III quests on Ignathos; reword the four Ink Arena quests (the Blot text says "Return to the ink arena") and the Guzzler quest, which says ambushes start after the Ink Titan.
 - [x] In `datapacks/avaloria_core/data/avaloria/ambushes/guzzler.json` (was `boss_filter.js`, now ported to the core mod), set `requires` to `theinkarena:blot_defeated`, so every player with that advancement counts.
-- [ ] Core mod: cancel travel into `foolish:stellar_hollow` (`EntityTravelToDimensionEvent`) without the hidden advancement `avaloria:beat_ignathos`, showing a title and a chat copy that name Ignathos. Grant it to every player who damaged an Ignathos when it dies. Never block leaving. Delete `blot_thing.js`.
+- [x] Core mod: cancel travel into `foolish:stellar_hollow` (`EntityTravelToDimensionEvent`) without the hidden advancement `avaloria:beat_ignathos`, showing a title and a chat copy that name Ignathos. Grant it to every player who damaged an Ignathos when it dies. Never block leaving. Delete `blot_thing.js`.
 - [ ] Test the chain in game, both on a fresh world and with the Blot already complete, and with two players. Test dying, leaving and restarting during the Ink Horde; if it can end up unfinishable, add a reset in the core mod. Test the Stellar Hollow lock through a portal lit by another player, and Ignathos credit with two players.
 - [ ] Update feature doc, feature map, docs index and CHANGELOG.md.
 
@@ -65,3 +65,5 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - 2026-12-20: Inferred: Ignathos credit uses the general `BossCredit` damage tracker (boss-credit step 2, built here), so `beat_ignathos` needs no Ignathos-specific code (mirrors the research brief's orchestrator decision).
 - 2026-12-20: Step 3, lock part, done and tested headless (see [dimension-locks](../features/dimension-locks.md#changes)).
 - 2026-12-20: Ignathos credit via the general tracker landed ([boss-credit](../features/boss-credit.md)): every player who damaged an Ignathos gets `avaloria:beat_ignathos`, offline ones on login. Tested headless.
+- 2026-12-20: Step 3 done: `blot_thing.js` deleted (KubeJS now loads 8/8 scripts, 0 errors). `user-prefs.json` still lists it; left alone, since the CurseForge app writes it.
+- 2026-12-20: Step 4, what headless testing covered: the lock (`/tp` with and without `beat_ignathos`, leaving without it), Ignathos credit by `/damage ... by Developer`, pet damage, pending credit (probe) and the Blot's `direct_awards` ([dimension-locks](../features/dimension-locks.md#changes), [boss-credit](../features/boss-credit.md#changes)). Still needs a player in game: the full Ink Horde ending in the Blot (fresh world and with the Blot already complete); dying, leaving and restarting during the horde; walking into a Stellar Hollow portal lit by another player while locked (title, no spam, no stuck state); Ignathos credit and the lock with two players; how the quest book looks (Act I row, Blot advancement task icon).

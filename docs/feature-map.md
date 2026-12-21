@@ -23,7 +23,7 @@ Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both lo
 | --- | --- | --- |
 | compat | `DP/avaloria_compat/` | Compatibility fixes for third-party mods' data: structure `.nbt` and template pool overrides, advancements, a `pack.mcmeta` filter. |
 | compat | `RP/avaloria_compat/` | Client asset fixes, and a `pack.mcmeta` filter that hides broken models. |
-| kubejs | `kubejs/startup_scripts/`, `kubejs/server_scripts/`, `kubejs/client_scripts/` | Potion stacking, armor recipes and tiers, potion and misc recipes, durability, boss crafting, the Blot lock and the ending (`boss_progression/`), JEI hiding. |
+| kubejs | `kubejs/startup_scripts/`, `kubejs/server_scripts/`, `kubejs/client_scripts/` | Potion stacking, armor recipes and tiers, potion and misc recipes, durability, boss crafting and the ending (`boss_progression/`), JEI hiding. |
 | kubejs | `kubejs/data/`, `kubejs/assets/` | Biome modifiers, spawn and structure biome tags, placed features, structure sets, `stellarity` functions, Curios slots; leather armor textures. |
 | boss-progression | `mod-src/avaloria/.../bossprogression/` (Java, in the core mod), `DP/avaloria_core/` (pack files `pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`; data in `data/avaloria/`) | Boss spawn filter, managed spawner, kill record advancements, Bad Omen ambushes, boss bars, Ink Membrane, beast pit summons, Ignivorus ritual, `/checkbiometags`, `/avaloria ambush`, data loaders. |
 | dimension-locks | `mod-src/avaloria/.../dimensionlocks/` (Java, in the core mod), `DP/avaloria_core/data/avaloria/dimension_locks/` | Refuses travel into a dimension without given advancements (Stellar Hollow: `avaloria:beat_ignathos`). |
