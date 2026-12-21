@@ -1,0 +1,8 @@
+{
+  "dimension": "foolish:stellar_hollow",
+  "requires": [
+    "avaloria:beat_ignathos"
+  ],
+  "title": "The Stellar Hollow is sealed",
+  "message": "Damage an Ignathos before it dies to enter."
+}

@@ -26,7 +26,7 @@ One row in `act_1.snbt`: the link to "Find the INK ARENA" (`689400837A10EB1D`, p
 
 ### Stellar Hollow (Act III)
 
-`31301B881C4337EB` (find the Stellar Portal), `532D91FBFE0D64E6` (Explorer's House) and `16CD578BDF31BC4B` (light the portal) depend on the Ignathos quest `6B278F815CFC604B` (Act II). Entering the Hollow is checked per player by the core mod against `avaloria:beat_ignathos` ([todo](../todo/ftb-quests-group-ink-arena.md)); the quest text in `16CD578BDF31BC4B` and `6B278F815CFC604B` says so.
+`31301B881C4337EB` (find the Stellar Portal), `532D91FBFE0D64E6` (Explorer's House) and `16CD578BDF31BC4B` (light the portal) depend on the Ignathos quest `6B278F815CFC604B` (Act II). Entering the Hollow is checked per player by the core mod against `avaloria:beat_ignathos` ([dimension-locks](dimension-locks.md)); the quest text in `16CD578BDF31BC4B` and `6B278F815CFC604B` says so.
 
 ## Config / tunables
 
