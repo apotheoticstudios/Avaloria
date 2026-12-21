@@ -1,0 +1,361 @@
+{
+  "legendarycreatures:bullfrog": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "legendarycreatures:butterfly": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.2 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "legendarycreatures:corpse_eater": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "legendarycreatures:desert_mojo": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:dragonfly": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "legendarycreatures:ender_wisp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.35 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:ender_wisp_purse": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "forge:entity_gravity", "base": 0.005 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "legendarycreatures:forest_mojo": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:frogman": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 24.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "legendarycreatures:hermit_crab": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.1 }
+    ]
+  },
+  "legendarycreatures:hound": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.31 }
+    ]
+  },
+  "legendarycreatures:jinx": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 24.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  },
+  "legendarycreatures:ladybug": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.1 }
+    ]
+  },
+  "legendarycreatures:mantis": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.15 }
+    ]
+  },
+  "legendarycreatures:nether_wisp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.35 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:nether_wisp_purse": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "forge:entity_gravity", "base": 0.005 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "legendarycreatures:peacock_spider": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "legendarycreatures:scarab": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.15 }
+    ]
+  },
+  "legendarycreatures:scarecrow": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 24.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "legendarycreatures:scorpion": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:scorpion_baby": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 3.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "legendarycreatures:shroomling": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 12.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.08 }
+    ]
+  },
+  "legendarycreatures:wisp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.35 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "legendarycreatures:wisp_purse": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "forge:entity_gravity", "base": 0.005 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  }
+}

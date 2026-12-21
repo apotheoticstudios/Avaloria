@@ -1,0 +1,754 @@
+{
+  "saintsdragons:ancient_dragonite_fragment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:arrow_of_venom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:arrows"]
+  },
+  "saintsdragons:atroxiia_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:atroxiia_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/atroxiia"]
+  },
+  "saintsdragons:atroxiia_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:atroxiia_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:bleeding_bolt_music_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "saintsdragons:blood_tempest_armor_set_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:blood_tempest_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/boots", "forge:armors/boots"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "saintsdragons:blood_tempest_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/chestplates", "forge:armors/chestplates"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 9.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "saintsdragons:blood_tempest_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/helmets", "forge:armors/helmets"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "saintsdragons:blood_tempest_katana": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools", "forge:tools/swords"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:blood_tempest_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/leggings", "forge:armors/leggings"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "saintsdragons:bucket_of_moop": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:cindervane_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:cindervane_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/cindervane"]
+  },
+  "saintsdragons:cindervane_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:cindervane_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:cooked_moop": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:cooked_mossback": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:creative_dragon_gender_wand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:creative_dragon_tame_meal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:creative_dragon_variant_brush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:deepslate_worldroot_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/boots", "forge:armors/boots", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "saintsdragons:draconian_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/chestplates", "forge:armors/chestplates", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "saintsdragons:draconian_controller": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_flesh": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/helmets", "forge:armors/helmets", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "saintsdragons:draconian_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/leggings", "forge:armors/leggings", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "saintsdragons:draconian_nucleus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_nucleus_particle_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_pellucida": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconian_swarm_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconic_codex": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:draconic_crucible": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragon_binder_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragon_binder_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragon_brush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_brushes"]
+  },
+  "saintsdragons:dragon_encounter_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragon_scale_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragon_seal_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonheart_alloy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonheart_alloy_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonheart_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonheart_chunk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonheart_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonlord_armor_set_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:dragonlord_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/boots", "forge:armors/boots"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 5.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.max_health", "amount": 0.1, "operation": "multiply_base", "slot": "feet" },
+      { "attribute": "saintsdragons:fire_resistance", "amount": 25.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "saintsdragons:blast_resistance", "amount": 25.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "saintsdragons:dragonlord_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/chestplates", "forge:armors/chestplates"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 10.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.max_health", "amount": 0.15, "operation": "multiply_base", "slot": "chest" },
+      { "attribute": "saintsdragons:fire_resistance", "amount": 25.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "saintsdragons:blast_resistance", "amount": 25.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "saintsdragons:dragonlord_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/helmets", "forge:armors/helmets"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 5.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.max_health", "amount": 0.1, "operation": "multiply_base", "slot": "head" },
+      { "attribute": "saintsdragons:fire_resistance", "amount": 25.0, "operation": "addition", "slot": "head" },
+      { "attribute": "saintsdragons:blast_resistance", "amount": 25.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "saintsdragons:dragonlord_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:armors", "forge:armors", "c:armors/leggings", "forge:armors/leggings"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.25, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.max_health", "amount": 0.15, "operation": "multiply_base", "slot": "legs" },
+      { "attribute": "saintsdragons:fire_resistance", "amount": 25.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "saintsdragons:blast_resistance", "amount": 25.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "saintsdragons:dragonlord_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools", "forge:tools/swords"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 12.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.6, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 4.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:golden_dragon_brush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_brushes"]
+  },
+  "saintsdragons:hearty_dragon_meal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_foods", "saintsdragons:foods/atroxiia", "saintsdragons:foods/cindervane", "saintsdragons:foods/ignivorus", "saintsdragons:foods/raevyx", "saintsdragons:foods/stegonaut", "saintsdragons:foods/varasuchus", "saintsdragons:foods/volitans"]
+  },
+  "saintsdragons:ignivorus_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:ignivorus_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/ignivorus"]
+  },
+  "saintsdragons:ignivorus_heart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:draconic_crucible/fuels/level_3", "saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:ignivorus_incubator_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:ignivorus_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:ignivorus_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:ignivorus_tooth": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:ignivorus_wing_hide": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:ivy_octopus_plushie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:ivy_the_merchant_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:latcher_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:moop_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:mossback": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:mossback_music_music_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "saintsdragons:mossback_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:nulljaw_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:nulljaw_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:potion_of_searing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:potion_of_tideguard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:raevyx_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:raevyx_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/raevyx"]
+  },
+  "saintsdragons:raevyx_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:raevyx_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:raevyx_wing_hide": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:raevyx_wingtalon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:raw_moop": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["starcatcher:common_fishes", "minecraft:fishes"]
+  },
+  "saintsdragons:raw_mossback": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:raw_worldroot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:raw_worldroot_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:scale_plucker": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:searing_coal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:draconic_crucible/fuels/level_2"]
+  },
+  "saintsdragons:stegonaut_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:stegonaut_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/stegonaut"]
+  },
+  "saintsdragons:stegonaut_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:stegonaut_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:varasuchus_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:varasuchus_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/varasuchus"]
+  },
+  "saintsdragons:varasuchus_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:varasuchus_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:volitans_binder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_binders"]
+  },
+  "saintsdragons:volitans_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_eggs", "minecraft:eggs", "saintsdragons:eggs/volitans"]
+  },
+  "saintsdragons:volitans_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:volitans_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_spawn_eggs"]
+  },
+  "saintsdragons:volitans_spine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["saintsdragons:dragon_drops", "saintsdragons:dragon_parts"]
+  },
+  "saintsdragons:water_splash_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:whettled_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:winged_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:worldroot_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools", "forge:tools/axes", "saintsdragons:worldroot_tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:worldroot_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:worldroot_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools", "forge:tools/hoes", "saintsdragons:worldroot_tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": -0.19999999999999996, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": 0.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:worldroot_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "saintsdragons:worldroot_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools", "forge:tools/pickaxes", "saintsdragons:worldroot_tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:worldroot_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools", "forge:tools/shovels", "saintsdragons:worldroot_tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.3, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "saintsdragons:worldroot_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools", "forge:tools/swords", "saintsdragons:worldroot_tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  }
+}

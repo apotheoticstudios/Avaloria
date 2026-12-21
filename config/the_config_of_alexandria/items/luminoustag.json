@@ -1,0 +1,8 @@
+{
+  "luminoustag:decorative_tag": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:decorativetag", "neoforge:decorativetag"]
+  }
+}

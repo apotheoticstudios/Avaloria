@@ -1,0 +1,144 @@
+{
+  "ogres:cooked_ogre_meat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "ogres:ogre_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "ogres:ogre_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "ogres:ogre_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "ogres:ogre_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "ogres:ogre_bone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "ogres:ogre_meat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "ogres:ogre_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "ogres:ogre_skin": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_spawnpoint_1": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "ogres:ogre_vil_1x_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_vil_2x_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "ogres:ogre_vil_ranx_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

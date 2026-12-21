@@ -1,0 +1,518 @@
+{
+  "primal:apple_fritter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:arid_chiseled_crocodile_scute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:arid_crocodile_scute_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:arid_crocodile_scute_shingle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:arid_crocodile_scute_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:arid_crocodile_scute_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:bear_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:cassowary_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "primal:cassowary_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:cattails": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:straw"]
+  },
+  "primal:chiseled_crocodile_scute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:chomp_trap_arid": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:chomp_trap_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:chomp_trap_humid": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:cold_conch_shell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:walrus_instrument"]
+  },
+  "primal:cold_seashells": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:seashells"]
+  },
+  "primal:cooked_venison": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "primal:crocodile_scute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_scute_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_scute_shingle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_scute_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_scute_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:crocodile_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:deer_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:dreamcatcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:dried_straw_bale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:eagle_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "primal:eagle_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:enchanted_golden_apple_fritter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:exploseed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:eyrie_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:fallow_deer_antler": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:deer_antlers", "primal:helmet_attachments"]
+  },
+  "primal:golden_apple_fritter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:hollow_acacia_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_birch_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_dark_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_jungle_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_mangrove_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:hollow_spruce_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "primal:hollow_logs", "minecraft:logs"]
+  },
+  "primal:humid_chiseled_crocodile_scute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:humid_crocodile_scute_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:humid_crocodile_scute_shingle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:humid_crocodile_scute_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:humid_crocodile_scute_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:jaws_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:kiwano": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:cassowary_breed_food", "primal:exotic_fruits"]
+  },
+  "primal:kiwano_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:seeds"]
+  },
+  "primal:lion_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:litchi": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:cassowary_breed_food", "primal:exotic_fruits"]
+  },
+  "primal:litchi_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:seeds"]
+  },
+  "primal:marsh_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:music_disc_oh_deer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "primal:nest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:paw_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:petrified_fruit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:processes_cassowary"]
+  },
+  "primal:placeholder_chested_snake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:primal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:reindeer_antler": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:deer_antlers", "primal:helmet_attachments"]
+  },
+  "primal:river_reeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:straw"]
+  },
+  "primal:royal_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:seashells": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:seashells"]
+  },
+  "primal:shark_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:shark_tooth": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:short_river_reeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:straw"]
+  },
+  "primal:slither_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:snake_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:starfruit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:cassowary_breed_food", "primal:exotic_fruits"]
+  },
+  "primal:starfruit_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:seeds"]
+  },
+  "primal:straw_bale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:straw_basket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:temperate_conch_shell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:walrus_instrument"]
+  },
+  "primal:temperate_seashells": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:seashells"]
+  },
+  "primal:thorny_acacia_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "primal:thorny_acacia_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:acacia_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "primal:thorny_acacia_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "primal:thorny_acacia_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:acacia_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "primal:venison": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:walrus_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:warm_conch_shell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:walrus_instrument"]
+  },
+  "primal:weaved_straw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:weaved_straw_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:weaved_straw_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:weird_apple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "primal:whitetail_deer_antler": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["primal:deer_antlers", "primal:helmet_attachments"]
+  }
+}

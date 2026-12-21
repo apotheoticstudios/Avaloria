@@ -1,0 +1,815 @@
+{
+  "monsterexpansion:arborix_royal_cosmetic_chest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:arborix_royal_cosmetic_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:arborix_royal_cosmetic_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:arborix_skull_cosmetic_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:arborix_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:arborix_tophat_cosmetic_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:bedrock_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:catalytic_ignition_crop": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:charcraw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.5, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:deepfreeze_gland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:diamond_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:diamond_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:duskrend": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:flash_arrow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:arrows"]
+  },
+  "monsterexpansion:flash_bundle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:foundry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:golden_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:golden_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:great_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:guidebook": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["monsterexpansion:safe_to_use_while_riding"]
+  },
+  "monsterexpansion:hoarfrost_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:horn_of_the_shattercry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:ignathos_beak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:ignathos_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "monsterexpansion:defense", "amount": 3.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "monsterexpansion:ignathos_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "monsterexpansion:defense", "amount": 5.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "monsterexpansion:ignathos_feather": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:ignathos_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "monsterexpansion:defense", "amount": 3.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "monsterexpansion:ignathos_hide": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:ignathos_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "monsterexpansion:ignathos_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:ignathos_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:ignathos_talon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:iron_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:iron_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:kobeko_diamond_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_diamond_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_gold_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_gold_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_ignathos_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_ignathos_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_iron_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_iron_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_leivekilth_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_leivekilth_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_locator": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_netherite_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_netherite_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_rakoth_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_rakoth_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_rhyza_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_rhyza_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_skrythe_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_skrythe_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:kobeko_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:leivekilth_armorplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:leivekilth_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" },
+      { "attribute": "monsterexpansion:defense", "amount": 8.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "monsterexpansion:leivekilth_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" },
+      { "attribute": "monsterexpansion:defense", "amount": 16.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "monsterexpansion:leivekilth_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" },
+      { "attribute": "monsterexpansion:defense", "amount": 9.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "monsterexpansion:leivekilth_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" },
+      { "attribute": "monsterexpansion:defense", "amount": 12.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "monsterexpansion:leivekilth_rimepelt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:leivekilth_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:leivekilth_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:leivekilth_tusk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:monster_hardbone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:netherite_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:netherite_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:rakoth_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "monsterexpansion:rakoth_carapace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rakoth_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "monsterexpansion:defense", "amount": 13.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "monsterexpansion:rakoth_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "monsterexpansion:rakoth_horn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rakoth_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "monsterexpansion:rakoth_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rakoth_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rakoth_underplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "feet" },
+      { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "monsterexpansion:rhyza_carapace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "chest" },
+      { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "monsterexpansion:rhyza_claw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_fur": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_gleam_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "head" },
+      { "attribute": "monsterexpansion:defense", "amount": 4.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "monsterexpansion:rhyza_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.001, "operation": "addition", "slot": "legs" },
+      { "attribute": "monsterexpansion:defense", "amount": 7.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "monsterexpansion:rhyza_scale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rhyza_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:rimescourge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 14.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.5, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:sedimentary_scarp_shell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:serrated_sharpclaw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_armorplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "feet" },
+      { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "monsterexpansion:skrythe_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "chest" },
+      { "attribute": "monsterexpansion:defense", "amount": 13.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "monsterexpansion:skrythe_fang": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_frill": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "head" },
+      { "attribute": "monsterexpansion:defense", "amount": 6.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "monsterexpansion:skrythe_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.05, "operation": "addition", "slot": "legs" },
+      { "attribute": "monsterexpansion:defense", "amount": 10.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "monsterexpansion:skrythe_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:skrythe_wing_membrane": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:spire_shell_bulwark": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:stone_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:stone_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:taunt_shield": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:test_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:vigor_belt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:vocal_resonance_fold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:whistlewind_horn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "monsterexpansion:wooden_mace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "monsterexpansion:wooden_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "forge:entity_reach", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  }
+}

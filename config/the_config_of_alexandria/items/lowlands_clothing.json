@@ -1,0 +1,1090 @@
+{
+  "lowlands_clothing:axolotl_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:axolotl_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:axolotl_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:axolotl_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:axolotliron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:blacksmith_hammer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:bret_clothes_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:bret_clothes_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:bret_clothes_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:bret_clothes_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:bret_corsair_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:bret_corsair_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:bret_corsair_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:bret_corsair_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.4, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:cloth_fabric": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:cookedgrizzlymeat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "lowlands_clothing:depth_scaphander_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:depth_scaphander_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:depth_scaphander_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:depth_scaphander_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:executorarmor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:executorarmor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:executorarmor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:executorarmor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:fragilemagma": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:furnacemasteramor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:furnacemasteramor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:furnacemasteramor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:furnacemasteramor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:furpelt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:gamekeeper_attires_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:gamekeeper_attires_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:gamekeeper_attires_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:gamekeeper_attires_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:gatesentry_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:gatesentry_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:gatesentry_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:gatesentry_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.5, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:golden_kouign_amann": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:grizzly_bear_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:guard_captain_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:guard_captain_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:guard_captain_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:guard_captain_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:heavy_iron_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:herbs_fiber": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:herbs_whip": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "lowlands_clothing:highlandslongkilt_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:highlandslongkilt_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:highlandslongkilt_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:invisiblelight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:iron_smithing_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:kouign_amann": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:laced_woolen_fabric": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:maskerade_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:maskerade_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:maskerade_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:maskerade_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:mercenary_swordman_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:mercenary_swordman_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:mercenary_swordman_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:mercenary_swordman_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:mountainmenclothes_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:mountainmenclothes_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:mountainmenclothes_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:mountainmenclothes_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:needle_and_string": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:enchantable/durability"]
+  },
+  "lowlands_clothing:netherborn_pirate_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:netherborn_pirate_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:netherborn_pirate_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:netherborn_pirate_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:norsian_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:norsian_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:norsian_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:norsian_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:penitent_rags_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:penitent_rags_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:penitent_rags_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:penitent_rags_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:plague_doctor_suit_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:plague_doctor_suit_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:plague_doctor_suit_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:plague_doctor_suit_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:quality_plant_fibers": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:ratcatcherrobes_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:ratcatcherrobes_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:ratcatcherrobes_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:ratcatcherrobes_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:rawgrizzlymeat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "lowlands_clothing:rough_heavy_iron_ingots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:sea_upgrade_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:siege_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:siege_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:siege_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:siege_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:slimy_fibers": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:snowtigerarmor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:snowtigerarmor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:snowtigerarmor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:snowtigerarmor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.6, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:swampland_folks_attires_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:swampland_folks_attires_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:swampland_folks_attires_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:treatedleather": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:wald_knight_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:wald_knight_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:wald_knight_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:wald_knight_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:wetlands_fabric": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "lowlands_clothing:wingedcavaleryarmor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:foot_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "lowlands_clothing:wingedcavaleryarmor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:chest_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "lowlands_clothing:wingedcavaleryarmor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:head_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "lowlands_clothing:wingedcavaleryarmor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:leg_armor", "avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.1, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.5, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "lowlands_clothing:woolen_fabric": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

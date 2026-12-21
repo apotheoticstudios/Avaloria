@@ -1,0 +1,3536 @@
+{
+  "dawnoftimebuilder:acacia_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:acacia_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:amethyst_feathered_serpent_sculpture": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:amethyst_sake_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:amethyst_serpent_scultped_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:bamboo_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:bamboo_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:big_flower_pot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:birch_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_couch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:birch_fancy_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:birch_footstool": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:birch_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:birch_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:black_wrought_iron_baluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:black_wrought_iron_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blackstone_marble_statue_mars": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_painted_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_painted_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_painted_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_painted_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:blue_painted_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:blue_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_plastered_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_plastered_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_plastered_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_plastered_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_round_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:blue_wave_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:candlestick": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teacup_decorated": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teacup_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teacup_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teapot_decorated": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teapot_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cast_iron_teapot_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_boards": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "dawnoftimebuilder:charred_spruce_fancy_railing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:charred_spruce_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "forge:fence_gates/wooden", "minecraft:redstone/fence_gates"]
+  },
+  "dawnoftimebuilder:charred_spruce_foundation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_foundation_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:charred_spruce_glass_pane": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_log_stripped": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "dawnoftimebuilder:charred_spruce_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_planks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:charred_spruce_planks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:charred_spruce_railing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:charred_spruce_roof_support": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_tall_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_timber_frame": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_timber_frame_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:charred_spruce_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:redstone/trapdoors", "minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "dawnoftimebuilder:charred_spruce_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:charred_spruce_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cherry_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cherry_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:chinese_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:chiseled_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:clay_tile_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cobbled_limestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cobbled_limestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cobbled_limestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cobbled_limestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:cobbled_limestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:cobblestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cobblestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:covered_sandstone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:crimson_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:crimson_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:curved_raked_gravel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:cut_sandstone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cut_sandstone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:cut_sandstone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:stairs"]
+  },
+  "dawnoftimebuilder:dark_oak_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:dark_oak_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:dawn_of_time": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:feathered_serpent_sculpture": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:fireplace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:flat_roof_tiles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:flat_roof_tiles_chimney": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:flat_roof_tiles_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:flat_roof_tiles_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:flat_roof_tiles_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:flat_roof_tiles_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:flat_roof_tiles_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:french_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:german_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gold_plated_smooth_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:golden_marble_statue_mars": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:golden_sake_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gravel_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:slabs"]
+  },
+  "dawnoftimebuilder:gray_clay_roof_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gray_roof_tiles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gray_roof_tiles_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gray_roof_tiles_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:gray_roof_tiles_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:gray_roof_tiles_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:gray_roof_tiles_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:green_chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_ornamented_chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_ornamented_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_decorated_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_diamond_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:green_painted_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:green_painted_straight_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_painted_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_plastered_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_roof_tiles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_roof_tiles_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_roof_tiles_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_roof_tiles_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:green_roof_tiles_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:green_sculpted_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:green_small_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:ikebana_flower_pot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:iron_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:iron_fancy_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:iron_portcullis": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:irori_fireplace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:japanese_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:jungle_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:jungle_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:lattice_glass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:glass"]
+  },
+  "dawnoftimebuilder:lattice_glass_pane": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:glass_panes"]
+  },
+  "dawnoftimebuilder:lattice_stone_bricks_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:lattice_waxed_oak_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:light_gray_futon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:beds"]
+  },
+  "dawnoftimebuilder:limestone_baluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_bricks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_bricks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_bricks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:limestone_bricks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:limestone_bricks_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:limestone_chimney": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_fireplace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_gargoyle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:limestone_sided_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:mangrove_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:mangrove_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:marble": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_big_flower_pot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_coffer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_coffer_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_fancy_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_sided_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:marble_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:marble_statue_mars": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:marble_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:moraq_mosaic_border": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_delicate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_geometric": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_recess": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_relief": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:moraq_mosaic_traditional": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:mosaic_floor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:mosaic_floor_delicate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:mosaic_floor_rosette": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:oak_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:oak_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:ochre_roof_tiles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:ochre_roof_tiles_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:ochre_roof_tiles_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:ochre_roof_tiles_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:ochre_roof_tiles_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:ochre_roof_tiles_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:orange_terracotta_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:orange_terracotta_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:orange_terracotta_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:slabs"]
+  },
+  "dawnoftimebuilder:orange_terracotta_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:stairs"]
+  },
+  "dawnoftimebuilder:orange_terracotta_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:ornamented_chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:painted_acacia_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:painted_acacia_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "dawnoftimebuilder:painted_acacia_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:painted_acacia_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:painted_acacia_planks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:painted_acacia_planks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:paper_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors"]
+  },
+  "dawnoftimebuilder:paper_folding_screen": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_wall_flat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_wall_flowery": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_wall_squared": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:paper_wall_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_1": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_2": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_3": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_4": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_5": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:patreon_tier_6": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:persian_carpet_delicate_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:carpets"]
+  },
+  "dawnoftimebuilder:persian_carpet_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:carpets"]
+  },
+  "dawnoftimebuilder:persian_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone_cresset": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:plastered_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:plastered_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:plastered_stone_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:precolumbian_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_cobbled_limestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_cobbled_limestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_cobbled_limestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_cobbled_limestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:puuc_cobbled_limestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:puuc_limestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_crossed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_decorated": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:puuc_limestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:puuc_limestone_tight_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:puuc_limestone_wave": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:rammed_dirt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:rammed_dirt_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:rammed_dirt_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:rammed_dirt_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:rammed_dirt_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:red_chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_ornamented_chiseled_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_ornamented_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_ornamented_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_blue_round": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_blue_wave": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_crenelation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "dawnoftimebuilder:red_painted_fancy_railing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:red_painted_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_puuc_limestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_puuc_limestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_puuc_limestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_puuc_limestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:red_painted_puuc_limestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:red_painted_railing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:red_painted_roof_support": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_small_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_stone_frieze_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:red_painted_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:red_painted_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_timber_frame": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_timber_frame_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_white_spiral": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_painted_windowed_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "dawnoftimebuilder:red_paper_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_plastered_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:red_plastered_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:red_plastered_stone_window": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_round_paper_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_sculpted_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_small_plastered_stone_frieze": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:red_terracotta_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:red_terracotta_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:red_terracotta_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:slabs"]
+  },
+  "dawnoftimebuilder:red_terracotta_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:stairs"]
+  },
+  "dawnoftimebuilder:red_terracotta_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:reinforced_black_wrought_iron_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:reinforced_golden_wrought_iron_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:reinforced_red_painted_relief": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:reinforced_waxed_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roman_emblem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roman_fresco_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roman_fresco_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roofing_slates": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roofing_slates_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roofing_slates_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:roofing_slates_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:roofing_slates_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:roofing_slates_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sake_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sake_cup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sand_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:slabs"]
+  },
+  "dawnoftimebuilder:sandstone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_bricks_turquoise_pattern_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:sandstone_bricks_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:sandstone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_crenelation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:sandstone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:sandstone_sculpted_relief": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sandstone_sided_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sculpted_waxed_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sculpted_waxed_oak_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sculpted_waxed_oak_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:sculpted_waxed_oak_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:sculpted_waxed_oak_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:serpent_sculpted_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:silver_feathered_serpent_sculpture": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:silver_marble_statue_mars": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:silver_sake_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:silver_serpent_scultped_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:slate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:slate_bricks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:slate_bricks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:slate_bricks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:slate_bricks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:slate_bricks_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:small_tatami_mat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:carpets"]
+  },
+  "dawnoftimebuilder:smooth_black_terracotta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_black_terracotta_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_black_terracotta_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_black_terracotta_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:smooth_black_terracotta_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:smooth_black_terracotta_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:smooth_sandstone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:smooth_sandstone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:smooth_white_terracotta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_white_terracotta_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_white_terracotta_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:smooth_white_terracotta_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:smooth_white_terracotta_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:smooth_white_terracotta_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:spruce_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_boards": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_boards_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_boards_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_boards_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:spruce_boards_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:spruce_foundation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_leaves_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_leaves_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_legless_chair": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_low_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_paper_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors"]
+  },
+  "dawnoftimebuilder:spruce_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_roof_support": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:spruce_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:spruce_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:stepping_stones": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stepping_stones_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:stone_bricks_arrowslit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_chimney": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:stone_bricks_faucet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_fireplace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_machicolation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_masonry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_masonry_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_masonry_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_masonry_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_masonry_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:stone_bricks_masonry_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "dawnoftimebuilder:stone_bricks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:stone_bricks_pool": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_small_pool": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_bricks_water_jet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:stone_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:straight_raked_gravel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:tatami_mat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:terracotta_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:terracotta_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:terracotta_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:slabs"]
+  },
+  "dawnoftimebuilder:terracotta_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:stairs"]
+  },
+  "dawnoftimebuilder:terracotta_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:thatch_bamboo": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_bamboo_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_bamboo_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_bamboo_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:thatch_bamboo_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:thatch_wheat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_wheat_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_wheat_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:thatch_wheat_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:thatch_wheat_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:unfired_clay_roof_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:unfired_clay_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:warped_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "dawnoftimebuilder:warped_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers", "minecraft:walls"]
+  },
+  "dawnoftimebuilder:water_source_trickle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:wattle_and_daub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:wattle_and_daub_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:wattle_and_daub_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:wattle_and_daub_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:wattle_and_daub_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:waxed_acacia_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "dawnoftimebuilder:waxed_acacia_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_fancy_railing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_log_stripped": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "dawnoftimebuilder:waxed_acacia_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_roof_support": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:waxed_acacia_small_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_acacia_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:waxed_oak_baluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_chair": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_chandelier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "dawnoftimebuilder:waxed_oak_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "dawnoftimebuilder:waxed_oak_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "forge:fence_gates/wooden", "minecraft:redstone/fence_gates"]
+  },
+  "dawnoftimebuilder:waxed_oak_framed_rammed_dirt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_framed_rammed_dirt_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_log_stripped": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_pergola": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "dawnoftimebuilder:waxed_oak_planks_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_planks_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_planks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "dawnoftimebuilder:waxed_oak_planks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "dawnoftimebuilder:waxed_oak_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_small_shutters": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_support_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_support_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_timber_frame": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_timber_frame_corner": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_timber_frame_crossed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_timber_frame_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_timber_frame_squared": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:waxed_oak_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:redstone/trapdoors", "minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "dawnoftimebuilder:waxed_oak_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_cushion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_little_flag": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_lattice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_puuc_limestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_puuc_limestone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_puuc_limestone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_puuc_limestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:white_painted_puuc_limestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:white_painted_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_painted_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:white_painted_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:white_spiral_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_wattle_and_daub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_wattle_and_daub_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_wattle_and_daub_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:white_wattle_and_daub_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:white_wattle_and_daub_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:wrought_iron_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_painted_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_painted_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_painted_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_painted_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "dawnoftimebuilder:yellow_painted_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "dawnoftimebuilder:yellow_plastered_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_plastered_stone_edge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_plastered_stone_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_plastered_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "dawnoftimebuilder:yellow_plastered_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

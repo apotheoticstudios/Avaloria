@@ -1,0 +1,5661 @@
+{
+  "foolish:abstractt_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acacite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acacite_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acacite_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acacite_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acacite_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:acid_charge_launcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:active_blackstone_flame_jet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:active_hollowstone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:active_waste_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:adrift": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:ambler_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ambush_claw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ambush_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:anchor_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:archaic_clock": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:armerra": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:ashen_branch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_hanging_branches": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:ashen_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:ashen_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ashen_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:ashflower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:aspen_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:aspen_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:aspen_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:aspen_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:astral_edge_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:astralis_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:automatic_miner": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_blooming_sacilite_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_blooming_sacilite_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_blooming_sacilite_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_blooming_sacilite_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_sacilite_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_sacilite_bud": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_sacilite_cluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:azure_sacilite_lens": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:battle_fan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "avaloria:starforge/thrasher", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:berserker_leader_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:berserker_shaman_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:berserker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bitter_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:black_hole": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blackened_ash": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blackstone_flame_jet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blazing_pitchfork": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/pyre", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:blimp_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bloatbird_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_blunt_metal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_coccinium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_keepsteel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_luminosity": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_radium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_sacilite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:block_of_toxic_waste": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bloodsucker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:blooming_sacilite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_sacilite_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_sacilite_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_sacilite_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_sacilite_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blooming_sacilite_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blunt_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "minecraft:foot_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:blunt_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "minecraft:chest_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 9.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:blunt_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "minecraft:head_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "foolish:blunt_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "minecraft:leg_armor", "avaloria:scrappable/netherite", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.4, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.9, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "foolish:blunt_metal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blunt_metal_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:blush_flower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:blush_petal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bone_stilts_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:boneweaver_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.2, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:boss_spawner": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:brandbladedagger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.7, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:brander_horn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:brander_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:briar_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:brightest_night": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:brightest_night_lullaby": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:brimstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:broken_starforge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:brutalfish_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bunyip_fur": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:bunyip_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:burn_stinger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:buzzket_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:carmine_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:carmine_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carmine_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:carpeted_basalt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:carpeted_sacilic_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:cascade_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:cascade_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_vine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cascade_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:cave_ivy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:centuries_curse": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:charged_gauntlet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/thunderbird", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.6, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:charged_surge_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:charged_thunderstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:charm_of_carnage": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chartreuse_glowbell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chimera_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chinchilla_fur": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chinchilla_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_enderslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_indigo_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_lavender_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_permafrost_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chiseled_scorchslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chorus_leather": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chrono_cactus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronograss": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronograss_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronos_solitaire": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/timewelder"]
+  },
+  "foolish:chronosand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronostone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:clean_timewood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:clencher_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:coarse_sand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:coccinium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:coccinium_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:coccinium_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:coccinium_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "foolish:coccinium_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/iron"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.9, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "foolish:coccinium_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:combustion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:connoisseurs_bowl": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:conveyor_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cooked_depthsplitter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_flesh": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_kaptain_bacon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_kaptain_belly": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_lumishell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_sacilian": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_sandfish_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:cooked_sanguine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:corroach_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_barrel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_boards": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_path": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_shelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corroded_metal_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corrodiator_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:corrosion_cannon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/varmint_king"]
+  },
+  "foolish:corrosive_gas_charge_base_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cracked_enderslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:crackled_dirt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:crumbled_darkenstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:crystalline_retainer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:curled_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cut_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cut_indigo_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:cut_lavender_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daggerheart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:darkened_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkenstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:darkleaf_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:darkleaf_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:darkleaf_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:daybright_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:daybright_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:daybright_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:daybright_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:deactivated_infercer_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:deactivated_inferon_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:deactivated_infiltrator_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:decorated_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:decorated_indigo_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:decorated_lavender_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:deepfilm": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:departed_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:depthsplitter_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:desert_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:dragons_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:drake_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:dreamcap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:dull_sacilite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:dull_sacilite_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:dusk_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:dweller_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:eal_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:egg_membrane": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:eldritch_sentry_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:electrical_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:elongated_bone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:bone"]
+  },
+  "foolish:ember_fungus_netherrack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ember_mushroom_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ember_mushroom_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ember_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ember_tallgrass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:emberbulb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:emberfly_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:emberfungus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:embersprout": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:emberwhisp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:end_knight_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ender_tire": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderbulb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderoller_alpha_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderoller_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderskates_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.8, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:enderslate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderslate_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderslate_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderslate_brick_vein": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderslate_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderweaver_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enderweb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:enriched_florin_seed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/terrorflora"]
+  },
+  "foolish:ensnared": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:eroded_deepstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:eroded_deepstone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ettin_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:excavore_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:exotic_butter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:exotic_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:explosive_corroded_metal_barrel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:fallout": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:fiddlehead": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:field_lily": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:fiery_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:firefly_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:firesprout": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flamebound_blackstone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flare_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerjam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:flickerlong_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_accent": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:flickerwood_outer_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:flickerwood_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_shrub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_vines": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flickerwood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:flora_gem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/terrorflora", "foolish:stellarstones"]
+  },
+  "foolish:florasabre_rapier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/terrorflora", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:florauder_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:florin_seed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:florin_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flower_branch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flower_center": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flower_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flowering_melancholic_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:flowering_swampland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:foolish_logo": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:foolish_music_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:fortified_blunthead_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:four_x_extender": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:frigid_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:frill_leaf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:fruitling_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gelatinous_hive": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gemstal_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gemstalline_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gemstalline_talon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:geothermal_vent": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:giant_isopod_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gillie_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glacial_altar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glacial_chandelier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glowing_cascade_vine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glowing_ember_tallgrass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glowwyrm_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:glumpear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:golden_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:golden_glowbell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:golden_warplight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:goldenrod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:gouger_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:grasshatch_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:great_keenark_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:gurgle_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:haggis": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:hand_of_time_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/timewelder", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:hands_of_time_greatsword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/timewelder", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.2, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:hanging_sacilite_crystal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hanging_timefruit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hanglight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hangweed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:harpoon_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hellbeak_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hellfeather": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hellish_shot_texture": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hellshard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:high_water": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:highland_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:honey_flower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:honey_petal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:horrendon_fin": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:horrendon_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hour_of_peril": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:hyper_stinger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:hyperborean_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hyperconductive_blaze_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:hyve_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:icy_strands": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ignited_sacilic_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:immortal_artillery": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:immortal_artillery_melee": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:imp_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:incinerator": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:incinerator_2": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/pyre", "foolish:stellarweapons"]
+  },
+  "foolish:incinerator_fire_ball": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronosand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronostone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:indigo_chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infercer_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:infernal_alloy_beam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_grate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_grate_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_grate_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": 2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:infernal_alloy_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:infernal_alloy_pillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_plate_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:infernal_alloy_smokestack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.5, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:infernal_alloy_walkway": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_walkway_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_alloy_walkway_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infernal_glowbell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:inferon_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infiltrator_remote": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:infiltrator_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:irradiation": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:kappa_dance": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:kappa_fanner_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_scute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_scute_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_scute_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_scute_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_scute_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kappa_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:kaptain_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:keenark_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:keepsteel_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:keepsteel_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:keepsteel_greatsword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 35.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.7, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:keepsteel_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "foolish:keepsteel_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:keepsteel_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 7.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.5, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.08, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "foolish:kiwi_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:large_flower_center": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:large_lily_pad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:large_permafrost_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lava_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lava_spill": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronosand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronostone_column": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lavender_chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:leaf_fan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.3, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:leaf_trap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:leafid_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:leafidcocoon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:legacy_enderblades_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.8, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:lightning_reed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:liquid_radium_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:living_carpeted_sacilic_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:luminescent_residue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lumishell_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:lush_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:magnifier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:enchantable/durability"]
+  },
+  "foolish:melancholic_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:melancholic_wood_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:melancholic_wood_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:melancholic_wood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:meteordrive_hammer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 22.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.3, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:mire_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:mire_jewel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/thrasher", "foolish:stellarstones"]
+  },
+  "foolish:mourner_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_berries": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_berry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:murken_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:murken_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:murken_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:mutilator_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:mystic_moss": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:mystic_moss_carpet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:necrose": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nether_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:nighshade_bomb_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nighshade_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nightshade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "foolish:nightshade_berries": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nightshade_launcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nightshade_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:nightshade_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:obelisk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:oculus_eye": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:oculus_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:orange_reeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:orchid_mantis_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:packed_scarlet_silt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:palendrome_plant": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:parasitic_fly_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:parasitic_stinger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:peafoul_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:permafrost_grass_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:petal_whip": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:phantasmal_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:phantasmal_essence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:phantome_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:piercer_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:pipedream": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:pointed_basalt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:poison_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:pollen_burst": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:primed_radium_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:prism": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:puncture_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:pyre_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:radiant_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:radiant_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_vine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radiant_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:radiite_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radium_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["foolish:stellarweapons"]
+  },
+  "foolish:radium_charge_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:radium_crystal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/varmint_king", "foolish:stellarstones"]
+  },
+  "foolish:radium_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rafflesia": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:raw_depthsplitter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_kaptain_bacon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_kaptain_belly": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_lumishell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_sacilian": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_sandfish_tail": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:raw_sanguine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:redwood_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:regular_chronograss": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:reverse_flower_branch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_bones": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:ribtree_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ribtree_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rocky_swampland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_blooming_sacilite_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_blooming_sacilite_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_blooming_sacilite_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_blooming_sacilite_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_sacilite_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_sacilite_bud": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_sacilite_cluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rose_sacilite_lens": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:rotary_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilian_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_abomination_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_dust": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_dust_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_heart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/sacilic_abomination", "foolish:stellarstones"]
+  },
+  "foolish:sacilic_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_patch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilic_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilight_torch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_barbs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_bark": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_bud": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_charm": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/sacilic_abomination", "foolish:stellarweapons"]
+  },
+  "foolish:sacilite_clump": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_cluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_crystal_ground": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_dagger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_flowers": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_guardian_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_hammer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "avaloria:starforge/sacilic_abomination", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 13.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.3, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_might": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:sacilite_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sacilite_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sacilite_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:salty_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandbone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:bone"]
+  },
+  "foolish:sandbone_saber_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:sandfish_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandle_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandless_timewood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandsteed_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandwinder_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandy_rock": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sandy_sprouts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sanguine_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_assistant_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_broadsword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:scarlant_capsule": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_knight_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_queen_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_sentinel_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_sentinel_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_spade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.2, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:scarlant_spawn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlant_steed_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_blades": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_crown_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/scarlant_queen"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.6, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "foolish:scarlet_glow_fungus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_glow_fungus_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_loomgrass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_loomgrass_top": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_saber": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:scarlet_scepter_staff": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:enchantable/durability", "avaloria:starforge/scarlant_queen"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:scarlet_silt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_anthill": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_silt_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scarlet_talisman": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/scarlant_queen", "foolish:stellarstones"]
+  },
+  "foolish:scorch_gland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorched_hive": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorchslate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorchslate_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorchslate_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorchslate_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:scorchslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:secretarybird_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:seven_x_extender": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sharp_leaf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shining_sacilite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shining_sacilite_cluster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shining_sacilite_lens": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shock_charge_launcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shock_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:shrubbery": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sickly_flesh": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:sky_flower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:sky_petal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:small_ignition_launch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_indigo_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_indigo_chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_indigo_chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_indigo_chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_lavender_chronostone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_lavender_chronostone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_lavender_chronostone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:smooth_lavender_chronostone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:snaprod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:snowdrops": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "foolish:snowy_permafrost_grass_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:snowy_waste_mycelium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:soft_leaf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:soul_coat_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.2, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:soulsucker_fur": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:soulsucker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sour_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:spear_kappa_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:spellbound_sacilite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:spicy_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:spitfire_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sporecap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sporeseeker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:staff_of_storms": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:enchantable/durability"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stained_permafrost_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:star_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:star_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:starburger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stardust": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:starforge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:starsplitter_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "foolish:stellarweapons", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 16.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:starwalker": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stellar_armor_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "foolish:stellar_armor_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 12.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:stellar_armor_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "foolish:stellar_armor_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:armor", "avaloria:scrappable/stellar", "foolish:stellarweapons", "minecraft:trimmable_armor"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 10.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 3.5, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "foolish:stellar_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 13.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stellar_catalyst": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stellar_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stellar_hollow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stellar_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stellar_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stellar_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stellar_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:stellar_upgrade_template": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:stem_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stem_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stick_of_disposal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 99998.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": 96.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:storm_apple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:storm_cloud_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:strange_statue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:stripped_ashen_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_ashen_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_aspen_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_aspen_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_carmine_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_carmine_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_cascade_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_cascade_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_darkleaf_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_darkleaf_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_daybright_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_daybright_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_flickerwood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_flickerwood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_melancholic_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_melancholic_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_murken_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_murken_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_radiant_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_radiant_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_surge_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_surge_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_timewood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:stripped_timewood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:summit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:sunset_reeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surface_chronosand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:surge_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:surge_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:surge_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:swamp_beast_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.2, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "foolish:swamp_shrub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampland_dirt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampstone_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampstone_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampstone_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:swampstone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:sweet_fruitling_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:tamed_torrent_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:tapir_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:tempest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:terasch_worm_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:terasch_worm_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:terrorflora_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:the_colonys_last_stand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:thicket_music_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:thin_flower_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thin_infernal_alloy_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thrasher_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thrasher_spawn_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thrasher_spawner": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thrashing_apparatus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/thrasher", "foolish:stellarweapons"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:thunder_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:thunder_boa_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunder_caduceus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/thunderbird"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:thunder_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/thunderbird", "foolish:stellarstones"]
+  },
+  "foolish:thunderbird_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderclap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "foolish:thunderlight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone_coil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone_coil_inactive": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:thunderstone_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:time_blossom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "foolish:time_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timefruit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewarp_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewelder_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewelder_spear": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/timewelder"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:timewood_bookshelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:timewood_log_point": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "foolish:timewood_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_pulse": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_shrub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "foolish:timewood_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:timewood_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "foolish:torrent_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:towering_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:toxic_bloom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:toxic_mushroom_cap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:toxic_mushroom_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:toxic_strands": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:toxic_waste": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:tremor_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:tremor_treat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:meat"]
+  },
+  "foolish:triple_threat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:enchantable/durability"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 15.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:tunnelers_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:turmoil_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:turtle_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:twin_cap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:ultrafist": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:variable_enderslate_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:variable_scarlet_silt": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:varmint_king_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:varmint_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:venomorph_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:verdant_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:verdemaw_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:verdrone_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:voidrider_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:volcanic_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:warp_amber": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:warplight": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_bulb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_hollowstone_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_mycelium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_scythe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "avaloria:starforge/varmint_king", "foolish:stellarweapons", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:waste_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:waste_spike": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:weeping_vine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:wendigo_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:wendigo_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:wendigrudge_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:white_hot_pearl": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["avaloria:starforge/pyre", "foolish:stellarstones"]
+  },
+  "foolish:wild_haggis_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:winter_moth_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "foolish:witherfork_trident": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.5, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "foolish:wooden_club": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
+    ]
+  }
+}

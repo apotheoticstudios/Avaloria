@@ -1,0 +1,87 @@
+{
+  "tmg:bygone_miner": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 70.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "tmg:the_elder": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "tmg:the_imp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "tmg:the_shunned": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "tmg:the_twins": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "tmg:the_wall": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 100.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  }
+}

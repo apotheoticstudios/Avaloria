@@ -1,0 +1,107 @@
+{
+  "mysticsbiomes:butterfly": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 28.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "mysticsbiomes:caterpillar": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 6.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "mysticsbiomes:chocolate_cow": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "mysticsbiomes:rainbow_chicken": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 4.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.6 }
+    ]
+  },
+  "mysticsbiomes:red_panda": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.125 }
+    ]
+  },
+  "mysticsbiomes:sea_otter": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 16.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.5 }
+    ]
+  },
+  "mysticsbiomes:strawberry_cow": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "mysticsbiomes:vanilla_cow": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  }
+}

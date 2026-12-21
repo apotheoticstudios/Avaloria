@@ -1,0 +1,124 @@
+{
+  "tmg:ancient_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "tmg:ancient_pickaxe_charging": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "tmg:bygone_miner_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:end_bow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:end_bow_charging": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:evoker_staff": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "tmg:evoker_staff_switcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "tmg:gold_pendant": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:phantom_ring": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:scythe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 9.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "tmg:seeker": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:the_elder_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:the_imp_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:the_shunned_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:the_twins_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:the_wall_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "tmg:trade_icon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

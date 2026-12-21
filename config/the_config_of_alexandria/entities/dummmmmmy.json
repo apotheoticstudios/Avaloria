@@ -1,0 +1,17 @@
+{
+  "dummmmmmy:target_dummy": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 200.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  }
+}

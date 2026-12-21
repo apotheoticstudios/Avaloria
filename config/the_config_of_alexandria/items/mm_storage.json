@@ -1,0 +1,164 @@
+{
+  "mm_storage:block_barrel_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_barrel_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_barrel_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_chest_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_chest_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_chest_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_chest_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_experience_pedestal_0": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_experience_pedestal_1": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_large_chest_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_large_chest_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_large_chest_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_structure_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_trash_can": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:block_vacuum_collector": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:item_bag_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_bag_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_bag_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_bag_simple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_bag_void": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_crate_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_crate_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_crate_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:item_experience_book": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mm_storage:tag_gui_item_gui"]
+  },
+  "mm_storage:str_large_chest_diamond": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:str_large_chest_gold": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mm_storage:str_large_chest_iron": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "trolls:troll_vil_spawn_1x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.5 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 90.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "trolls:troll_villager_1x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.2 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "trolls:troll_villager_2x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.4 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 65.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "trolls:troll_villager_3x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 35.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "trolls:troll_warrior_1x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 12.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 80.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "trolls:troll_warrior_2x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.5 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 90.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  }
+}

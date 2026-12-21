@@ -1,0 +1,2287 @@
+{
+  "foolish:abstractt": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:ambler": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:ambush": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 28.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:astralis": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 16.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 600.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:berserker": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.7 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.5 }
+    ]
+  },
+  "foolish:berserker_leader": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.7 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:berserker_shaman": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 160.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.24 }
+    ]
+  },
+  "foolish:blimp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 75.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:bloatbird": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:bloodsucker": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:brander": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.24 }
+    ]
+  },
+  "foolish:brutalfish": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 },
+      { "attribute": "forge:swim_speed", "base": 4.0 }
+    ]
+  },
+  "foolish:bunyip": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 180.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:buzzket": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 2.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.34 }
+    ]
+  },
+  "foolish:caduceus_storm_mine": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:charm_of_carnage_spawning": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 9.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 240.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.18 }
+    ]
+  },
+  "foolish:charm_seeking_sacilite": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:charm_seeking_sacilite_animal": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:charm_seeking_sacilite_clicked": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:chimera": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 200.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "foolish:chinchilla": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.32 }
+    ]
+  },
+  "foolish:chronosand_twister": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:clencher": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 2.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:corroach": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.05 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:corrodiator": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:corrosive_gas_cloud": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:deactivated_infercer": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 40.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 9.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 20.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.18 }
+    ]
+  },
+  "foolish:deactivated_inferon": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:deactivated_infiltrator": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 40.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 13.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 20.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 80.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:departed": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.26 }
+    ]
+  },
+  "foolish:depthsplitter": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 100.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 },
+      { "attribute": "forge:swim_speed", "base": 8.5 }
+    ]
+  },
+  "foolish:drake": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:dusk": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 15.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:dweller": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 8.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 65.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:eal": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 15.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 },
+      { "attribute": "forge:swim_speed", "base": 5.0 }
+    ]
+  },
+  "foolish:eldritch_sentry": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 40.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 5.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:emberfly": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:end_knight": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 14.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 200.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:enderoller": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 12.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "foolish:enderoller_alpha": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 14.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 130.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "foolish:enderweaver": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:ettin": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 80.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:excavore": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 12.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 60.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 2.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 120.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:flare": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  },
+  "foolish:flickerlong": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.2 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 160.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:florauder": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 160.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "foolish:florin": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 16.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "foolish:fortified_blunthead": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 16.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 3.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.18 }
+    ]
+  },
+  "foolish:fruitling": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "foolish:gemstal": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:gemstalline": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 2.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 175.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:giant_isopod": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.22 }
+    ]
+  },
+  "foolish:gillie": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:glowwyrm": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 35.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:gouger": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:grasshatch": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.8 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:great_keenark": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 300.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 70.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "foolish:gurgle": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.19 }
+    ]
+  },
+  "foolish:harpoon": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 2.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 64.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 35.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.01 },
+      { "attribute": "forge:swim_speed", "base": 10.0 }
+    ]
+  },
+  "foolish:hellbeak": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 200.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:hellish_skull": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.2 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 3.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:horizon_lightning": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:horrendon": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 6.0 },
+      { "attribute": "forge:swim_speed", "base": 6.0 }
+    ]
+  },
+  "foolish:hyperborean": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:hyve": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:imp": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 16.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:infercer": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 40.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 20.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.18 }
+    ]
+  },
+  "foolish:inferon": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:infiltrator": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 40.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 13.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 20.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 80.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:kappa": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 14.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.31 }
+    ]
+  },
+  "foolish:kappa_fanner": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 3.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 14.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.31 }
+    ]
+  },
+  "foolish:kaptain": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 15.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 3.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 3.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:keenark": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:kiwi": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 6.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  },
+  "foolish:leafid": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:lumishell": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.1 }
+    ]
+  },
+  "foolish:meteor": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 80.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:mourner": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.26 }
+    ]
+  },
+  "foolish:nighshade_bomb": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:oculus": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 7.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:orchid_mantis": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.24 }
+    ]
+  },
+  "foolish:parasitic_fly": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 7.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:peafoul": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.1 },
+      { "attribute": "minecraft:generic.max_health", "base": 165.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:phantome": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:piercer": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 18.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:puncture": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:pyre": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 14.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 5.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 350.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:radiite": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:redwood": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.22 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.22 }
+    ]
+  },
+  "foolish:sacilian": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.34 }
+    ]
+  },
+  "foolish:sacilic_abomination": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 50.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "foolish:sacilic_abomination_spawn": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 99.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.1 }
+    ]
+  },
+  "foolish:sacilic_soundwave": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:sacilite_guardian": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 7.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 64.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:sandfish": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 8.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:sandle": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 16.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:sandsteed": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:sandwinder": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 200.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.24 }
+    ]
+  },
+  "foolish:sanguine": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 64.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:scarlant": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 4.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:scarlant_assistant": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.1 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:scarlant_knight": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 120.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:scarlant_queen": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 7.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 260.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:scarlant_sentinel": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:scarlant_steed": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "foolish:secretarybird": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.25 }
+    ]
+  },
+  "foolish:seedbomb": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:seeking_sacilite": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:soulcoat_soulflame": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:soulflame": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:soulsucker": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.2 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 100.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.31 }
+    ]
+  },
+  "foolish:spawning_astralis": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 610.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:spawning_pyre": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 14.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 5.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 300.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:spawning_timewelder": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 375.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.26 }
+    ]
+  },
+  "foolish:spear_kappa": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 14.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.31 }
+    ]
+  },
+  "foolish:spear_time_vortex": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:spitfire": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.2 },
+      { "attribute": "minecraft:generic.max_health", "base": 15.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "foolish:sporeseeker": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 20.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:starblade": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:starbomb": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:storm_mine": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:tamed_torrent": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 256.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:tamed_tremor": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 1000.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 34.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "foolish:tangle_terrorflora_vine": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 900.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:tapir": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:terasch_worm": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 5.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "foolish:terror_flora_spawn": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 300.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:terrorflora": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 100.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:terrorflora_leaf": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 900.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:terrorflora_vine": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 900.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:thrasher": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 555.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:thrasher_spawn": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 },
+      { "attribute": "forge:swim_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:thunder_boa": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 40.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.34 }
+    ]
+  },
+  "foolish:thunderbird": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 60.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 340.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "foolish:time_vortex": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "foolish:timewelder": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 16.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 30.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 10.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.26 }
+    ]
+  },
+  "foolish:torrent": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 256.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:tremor": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.1 },
+      { "attribute": "minecraft:generic.follow_range", "base": 1000.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 34.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "foolish:turmoil": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  },
+  "foolish:varmint": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:varmint_king": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 7.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 50.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 375.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:varmint_king_spawn": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 350.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:venomorph": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 15.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:verdemaw": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 5.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.15 }
+    ]
+  },
+  "foolish:verdrone": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 60.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:voidrider": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 0.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.28 }
+    ]
+  },
+  "foolish:wendigo": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "foolish:wendigrudge": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 40.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 9.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 240.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.18 }
+    ]
+  },
+  "foolish:wild_haggis": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 18.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.34 }
+    ]
+  },
+  "foolish:winter_moth": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 7.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  }
+}

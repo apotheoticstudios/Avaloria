@@ -1,0 +1,241 @@
+{
+  "theinkarena:blot": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 64.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 40.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 300.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:blot_tendril": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:bloterupt": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 150.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:blotshockwave": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 150.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:event_procedure_entity": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 0.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 0.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 103.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:ink_brute": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.4 },
+      { "attribute": "minecraft:generic.follow_range", "base": 80.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "theinkarena:ink_titan": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 128.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 6.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.15 }
+    ]
+  },
+  "theinkarena:ink_worm": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 128.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.4 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "theinkarena:morphink": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 2.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "theinkarena:natural_ink_brute": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.4 },
+      { "attribute": "minecraft:generic.follow_range", "base": 80.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.3 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "theinkarena:natural_ink_titan": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.6 },
+      { "attribute": "minecraft:generic.follow_range", "base": 84.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 6.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 60.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.15 }
+    ]
+  },
+  "theinkarena:soul_specter": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 0.3 },
+      { "attribute": "minecraft:generic.follow_range", "base": 160.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 20.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "theinkarena:soul_tendril": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 0.5 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 25.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.0 }
+    ]
+  },
+  "theinkarena:splotch": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 64.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 10.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.2 }
+    ]
+  },
+  "theinkarena:titan_splotch": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 3.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 80.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.5 },
+      { "attribute": "minecraft:generic.max_health", "base": 3.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  }
+}

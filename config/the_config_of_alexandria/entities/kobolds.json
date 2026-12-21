@@ -1,0 +1,146 @@
+{
+  "kobolds:desert_kobold_vil_1x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_2": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_3": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_4": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_5": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_6": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_7": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_8": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  },
+  "kobolds:kobold_randx": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 1.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 30.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.35 }
+    ]
+  }
+}

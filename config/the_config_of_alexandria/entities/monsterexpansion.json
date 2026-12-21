@@ -1,0 +1,192 @@
+{
+  "monsterexpansion:arborix": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 100.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "monsterexpansion:ignathos": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 6.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 500.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "monsterexpansion:ignathos_part": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 }
+    ]
+  },
+  "monsterexpansion:kobeko": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 50.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 },
+      { "attribute": "minecraft:horse.jump_strength", "base": 0.5 }
+    ]
+  },
+  "monsterexpansion:leivekilth": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 20.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 1000.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "monsterexpansion:leivekilth_part": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 }
+    ]
+  },
+  "monsterexpansion:rakoth": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 15.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 750.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.3 }
+    ]
+  },
+  "monsterexpansion:rakoth_part": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 }
+    ]
+  },
+  "monsterexpansion:rhyza": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 500.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 },
+      { "attribute": "minecraft:horse.jump_strength", "base": 0.85 }
+    ]
+  },
+  "monsterexpansion:rhyza_part": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 }
+    ]
+  },
+  "monsterexpansion:skrythe": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 5.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 15.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 5.0 },
+      { "attribute": "minecraft:generic.flying_speed", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 100.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.95 },
+      { "attribute": "minecraft:generic.max_health", "base": 750.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.4 }
+    ]
+  },
+  "monsterexpansion:skrythe_part": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 1.0 }
+    ]
+  }
+}

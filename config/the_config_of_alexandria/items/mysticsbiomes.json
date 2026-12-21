@@ -1,0 +1,1538 @@
+{
+  "mysticsbiomes:aster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "mysticsbiomes:beach_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:black_cherry_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:black_cherry_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:black_cherry_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:black_cherry_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:black_cherry_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:black_cherry_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:black_cherry_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:black_cherry_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mysticsbiomes:black_cherry_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:black_cherry_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:black_cherry_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:black_cherry_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:black_cherry_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:black_cherry_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:black_cherry_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:black_cherry_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mysticsbiomes:black_cherry_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:butterfly_nest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:butterfly_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:caterpillar_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:cherries": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops"]
+  },
+  "mysticsbiomes:cherry_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:chiseled_lush_sandstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:chocolate_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:chocolate_cow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:chocolate_milk_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:chrysalis": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:cut_lush_sandstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:cut_lush_sandstone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "mysticsbiomes:cyan_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:cyan_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:desert_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:desert_lily": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:tall_flowers"]
+  },
+  "mysticsbiomes:glass_jar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:glass_jar_caterpillar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:glass_jar_luna_moth": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:glass_jar_monarch_butterfly": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:glass_jar_morpho_butterfly": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:grassy_lush_sand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:dirt"]
+  },
+  "mysticsbiomes:hydrangea_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:hydrangea_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:lavender": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "mysticsbiomes:lavender_blossom_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:lavender_blossoms": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:lavender_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:lavender_buds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:lavender_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:lavender_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:lavender_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:lavender_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:lavender_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:lavender_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:lavender_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "mysticsbiomes:lavender_logs", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:lavender_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:lavender_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:lavender_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:lavender_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:lavender_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:lavender_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:lavender_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "mysticsbiomes:lavender_logs", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:lime_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:lime_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:lush_sand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:hourglass_sands", "minecraft:sand"]
+  },
+  "mysticsbiomes:lush_sandstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:lush_sandstone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "mysticsbiomes:lush_sandstone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "mysticsbiomes:lush_sandstone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "mysticsbiomes:maple_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:maple_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:maple_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:maple_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:maple_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:maple_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:maple_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:maple_leaf_litter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:maple_leaf_pile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:maple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:maple_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:maple_logs"]
+  },
+  "mysticsbiomes:maple_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:maple_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:maple_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:maple_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:maple_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:maple_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:maple_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:maple_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:maple_logs"]
+  },
+  "mysticsbiomes:milkweed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:tall_flowers"]
+  },
+  "mysticsbiomes:orange_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:orange_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:orange_maple_leaf_litter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:orange_maple_leaf_pile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:orange_maple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:orange_maple_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:peach": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops"]
+  },
+  "mysticsbiomes:peach_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:peach_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:peach_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:peach_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:peach_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:peach_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:peach_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:peach_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:peach_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:peach_logs"]
+  },
+  "mysticsbiomes:peach_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:peach_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:peach_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:peach_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:peach_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:peach_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:peach_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:peach_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:peach_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:peach_logs"]
+  },
+  "mysticsbiomes:peony_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:peony_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:pink_cherry_blossom_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:pink_cherry_blossoms": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:pink_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:pink_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:purple_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:purple_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:rainbow_chicken_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:red_panda_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:saguaro_blossom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "mysticsbiomes:saguaro_cactus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:sea_foam_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:sea_foam_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:sea_foam_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:sea_foam_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:sea_foam_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:sea_foam_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:sea_foam_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:sea_foam_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:sea_foam_logs"]
+  },
+  "mysticsbiomes:sea_foam_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:sea_foam_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:sea_foam_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:sea_foam_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:sea_foam_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:sea_foam_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:sea_foam_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:sea_foam_logs"]
+  },
+  "mysticsbiomes:sea_oats": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:sea_otter_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:sea_shrub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:sea_shrub_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:sea_thrift": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "mysticsbiomes:smooth_lush_sandstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:smooth_lush_sandstone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "mysticsbiomes:smooth_lush_sandstone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "mysticsbiomes:spring_bamboo": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:spring_bamboo_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:spring_logs"]
+  },
+  "mysticsbiomes:spring_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:spring_chest_raft": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:spring_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:spring_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:spring_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:spring_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:spring_mosaic": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:spring_mosaic_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "mysticsbiomes:spring_mosaic_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "mysticsbiomes:spring_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:spring_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:spring_raft": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:spring_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:spring_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:spring_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:spring_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:strawberry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops"]
+  },
+  "mysticsbiomes:strawberry_blossom_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:strawberry_blossoms": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:strawberry_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:strawberry_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:strawberry_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:strawberry_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:strawberry_cow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:strawberry_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:strawberry_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:strawberry_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:strawberry_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:strawberry_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:strawberry_logs"]
+  },
+  "mysticsbiomes:strawberry_milk_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:strawberry_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:strawberry_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:strawberry_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:strawberry_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:strawberry_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:strawberry_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:strawberry_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:strawberry_logs"]
+  },
+  "mysticsbiomes:stripped_black_cherry_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mysticsbiomes:black_cherry_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:stripped_black_cherry_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["mysticsbiomes:black_cherry_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:stripped_lavender_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "mysticsbiomes:lavender_logs", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:stripped_lavender_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "mysticsbiomes:lavender_logs", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "mysticsbiomes:stripped_maple_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:maple_logs"]
+  },
+  "mysticsbiomes:stripped_maple_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:maple_logs"]
+  },
+  "mysticsbiomes:stripped_peach_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:peach_logs"]
+  },
+  "mysticsbiomes:stripped_peach_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:peach_logs"]
+  },
+  "mysticsbiomes:stripped_sea_foam_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:sea_foam_logs"]
+  },
+  "mysticsbiomes:stripped_sea_foam_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:sea_foam_logs"]
+  },
+  "mysticsbiomes:stripped_spring_bamboo_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:spring_logs"]
+  },
+  "mysticsbiomes:stripped_strawberry_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:strawberry_logs"]
+  },
+  "mysticsbiomes:stripped_strawberry_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:strawberry_logs"]
+  },
+  "mysticsbiomes:stripped_tropical_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:tropical_logs"]
+  },
+  "mysticsbiomes:stripped_tropical_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:tropical_logs"]
+  },
+  "mysticsbiomes:stripped_vanilla_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:vanilla_logs"]
+  },
+  "mysticsbiomes:stripped_vanilla_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:vanilla_logs"]
+  },
+  "mysticsbiomes:sweet_strawberry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:tall_beach_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:tall_desert_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:tall_lavender": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:tall_flowers"]
+  },
+  "mysticsbiomes:tropical_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:tropical_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:tropical_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:tropical_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:tropical_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:tropical_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:tropical_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:tropical_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:tropical_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:tropical_logs"]
+  },
+  "mysticsbiomes:tropical_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:tropical_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:tropical_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:tropical_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:tropical_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:tropical_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:tropical_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:tropical_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:tropical_logs"]
+  },
+  "mysticsbiomes:vanilla_beans": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops"]
+  },
+  "mysticsbiomes:vanilla_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats"]
+  },
+  "mysticsbiomes:vanilla_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "mysticsbiomes:vanilla_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:vanilla_chest_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:boats", "forge:chest_boats", "minecraft:chest_boats"]
+  },
+  "mysticsbiomes:vanilla_cow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:vanilla_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "mysticsbiomes:vanilla_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "mysticsbiomes:vanilla_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "mysticsbiomes:vanilla_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "mysticsbiomes:vanilla_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:vanilla_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:vanilla_logs"]
+  },
+  "mysticsbiomes:vanilla_milk_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:vanilla_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "mysticsbiomes:vanilla_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "mysticsbiomes:vanilla_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:vanilla_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "mysticsbiomes:vanilla_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "mysticsbiomes:vanilla_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "mysticsbiomes:vanilla_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "mysticsbiomes:vanilla_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn", "mysticsbiomes:vanilla_logs"]
+  },
+  "mysticsbiomes:white_cherry_blossom_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "mysticsbiomes:white_cherry_blossoms": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:leaves"]
+  },
+  "mysticsbiomes:white_maple_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:white_maple_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:wildflower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers"]
+  },
+  "mysticsbiomes:yellow_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "mysticsbiomes:yellow_frosted_cake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:yellow_maple_leaf_litter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:yellow_maple_leaf_pile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "mysticsbiomes:yellow_maple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "mysticsbiomes:yellow_maple_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  }
+}

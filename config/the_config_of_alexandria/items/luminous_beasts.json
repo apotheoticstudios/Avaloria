@@ -1,0 +1,776 @@
+{
+  "luminous_beasts:albino_moth_cocoon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:albino_moth_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:albino_moth_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:antitoxin_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:arid_yeti_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:arid_yeti_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:avalanche_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:baby_phoenix_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:baby_wind_phoenix_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:basalt_executioner_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:basalt_executioner_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:beast_pit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:beast_pit_off": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:bogged_bone_stalker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:bogged_bone_stalker_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:bogged_shadow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:bone_rattle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:bone_stalker_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:bone_stalker_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:cherry_tree_ent_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:cherry_tree_ent_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:coral_sea_viper_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:coral_sea_viper_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:crimson_mushlin_king_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:crimson_mushlin_king_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:crimson_shot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "luminous_beasts:dirt_ball": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "luminous_beasts:ember_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:eternal_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:executioner_cowl_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "luminous_beasts:executioner_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:flash_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:frigid_gator_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:frigid_gator_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:furnace_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:gator_tooth": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:gilded_ent_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:gilded_ent_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:golden_hermit_king_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:golden_hermit_king_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:hatch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:hermit_king_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:hermit_king_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:hex_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:horseless_headsman_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:horseless_headsman_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:infect_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:jungle_pendant": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:legendary_scrap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:luminous_antennae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:luminous_moth_cocoon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:luminous_moth_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:luminous_moth_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:molten_coal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:molten_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:moth_shot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "luminous_beasts:mummy_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:mummy_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:mummy_wraps_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.1, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "luminous_beasts:music_disc_a_day_in_the_nether": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_aerie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_amethyst": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_blizzard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_creaking_woods": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_firebugs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_fizz": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_left_to_bloom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_medieval_sands": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_os_piano": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_ritual": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_submerged": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_sunrise": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:music_disc_sunset_at_glengorm": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "luminous_beasts:phoenix_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:phoenix_feather": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:phoenix_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:phoenix_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:piglin_executioner_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:pumpkin_helmet_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "luminous_beasts:pumpkin_minion_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:rampage_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:rare_viper_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:recovery_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:red_mummy_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:red_mummy_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:rooted_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:sand_crab_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:scarecrow_minion_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:scarecrow_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:sea_viper_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:sea_viper_fang": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:sea_viper_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:sea_viper_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:shadow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:shellmet_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.2, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "luminous_beasts:sneaky_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:soul_ember_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:soul_furnace_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:soul_furnace_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:spectral_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:spore_bundle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:tamed_shadow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:the_furnace_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:the_scarecrow_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:torrent_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:toxic_smithing_augment": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:tree_ent_root": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:tree_ent_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:tree_ent_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:ultimate_bestiary": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:vile_gator_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:vile_gator_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:warped_mushlin_king_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:warped_mushlin_king_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:warped_shot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "luminous_beasts:wind_item": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["c:hidden_from_recipe_viewers"]
+  },
+  "luminous_beasts:wind_phoenix_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:wind_phoenix_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:wind_phoenix_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:witch_doctor_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:witch_doctor_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:woodland_witch_doctor_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:woodland_witch_doctor_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  },
+  "luminous_beasts:yeti_horn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:legendary_items"]
+  },
+  "luminous_beasts:yeti_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "luminous_beasts:yeti_trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["luminous_beasts:beast_trophies"]
+  }
+}

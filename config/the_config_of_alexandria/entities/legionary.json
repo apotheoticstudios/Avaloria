@@ -1,0 +1,19 @@
+{
+  "legionary:unbreakable": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 14.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 9.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 1.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 48.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 0.9 },
+      { "attribute": "minecraft:generic.max_health", "base": 400.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  }
+}

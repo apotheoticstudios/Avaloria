@@ -1,0 +1,362 @@
+{
+  "serene_shrubbery:blanketflower_1_flower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:blanketflower_double": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:blanketflower_quad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:blanketflower_triple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:bloom_basket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_blue_orchids": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_frost_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_halloween_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_orange_crown_cacti": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_orange_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_panola_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_pink_crown_cacti": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_pink_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_purple_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_red_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_sunrise_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_twinflowers": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_white_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:bloom_basket_yellow_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "serene_shrubbery:blue_frost_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:blue_liverwort": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:butterfly_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:candy_mountain_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:fireweed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:golden_lupine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:green_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:halloween_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:halloween_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:halloween_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:indigo_butterfly_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:lavender_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:lupine_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:lupine_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:manhattan_lights_lupine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:orange_crown_cactus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:orange_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:panola_pink_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:peach_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:pink_butterfly_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:pink_crown_cactus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:pink_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:pink_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:purple_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:purple_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:purple_liverwort": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:purple_lupine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:purple_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:red_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:red_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:sky_blue_lupine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:sunrise_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:sunset_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:twinflower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:white_butterfly_bush": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:white_foxglove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:white_hydrangea": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:white_liverwort": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:white_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "serene_shrubbery:yellow_pansies": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["serene_shrubbery:every_flower", "supplementaries:flower_box_plantable", "minecraft:flowers"]
+  }
+}

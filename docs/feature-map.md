@@ -46,6 +46,7 @@ Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both lo
 | resource-packs | `RP/*.zip`, `RP/[No Glow Version] More Armor Trim Materials/` | Third-party resource packs: fetched into `RP/` and loaded from there by packfinder. |
 | packfinder | `config/packfinder/resourcepack_order.json` | Resource pack priority and exclusions. |
 | mod-configs | `config/`, `defaultconfigs/` | Mod settings. |
+| item-stats | `config/the_config_of_alexandria/` (`items/`, `entities/`, `settings/dev_team.json`, `.cache/`), `mods/the_config_of_alexandria-1.2.12-1.20.1.jar` (via `mods.json`) | Per-item attribute values (armor, toughness, knockback resistance, weapon damage and speed) with The Config of Alexandria. |
 | main-menu | `config/fancymenu/`, `config/drippyloadingscreen/` | Title screen and loading screen. _todo_ doc. |
 | shaderpacks | `shaderpacks/` | Shader packs and their settings. _todo_ doc. |
 | curseforge-export | `user-prefs.json` | The CurseForge app's export file selection, used to build releases. |

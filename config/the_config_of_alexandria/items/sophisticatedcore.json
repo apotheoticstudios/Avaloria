@@ -1,0 +1,14 @@
+{
+  "sophisticatedcore:ender_linker": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedcore:xp_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

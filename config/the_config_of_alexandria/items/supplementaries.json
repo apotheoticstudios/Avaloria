@@ -1,0 +1,1596 @@
+{
+  "supplementaries:altimeter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:altimeters"]
+  },
+  "supplementaries:antique_ink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:ash": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:ash", "forge:dusts", "forge:dusts/ash", "supplementaries:hourglass_dusts"]
+  },
+  "supplementaries:ash_brick": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:ingots", "forge:ingots", "forge:ingots/brick", "supplementaries:throwable_bricks"]
+  },
+  "supplementaries:ash_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:ash_bricks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:ash_bricks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "supplementaries:ash_bricks_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "supplementaries:awning": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_brown": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_light_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_light_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_lime": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_magenta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_purple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:awning_yellow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:awnings"]
+  },
+  "supplementaries:bamboo_spikes": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bamboo_spikes_tipped": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bellows": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:blackboard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:blackstone_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:blackstone_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:blackstone_tile_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:blackstone_tile_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "supplementaries:blackstone_tile_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "supplementaries:bloomingnature/sign_post_aspen": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_baobab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_chestnut": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_ebony": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_fan_palm": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_fir": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_larch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_swamp_cypress": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bloomingnature/sign_post_swamp_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bomb_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bomb_blue_projectile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bomb_projectile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bomb_spiky": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bomb_spiky_projectile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bubble_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bubble_blower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:bunting": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:cage": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:candle_holder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_brown": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_light_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_light_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_lime": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_magenta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_purple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candle_holder_yellow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "supplementaries:candle_holders", "create:movable_empty_collider"]
+  },
+  "supplementaries:candy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:cookies"]
+  },
+  "supplementaries:cannon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:cannonball": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:checker_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:checker_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:clock_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:piglin_loved"]
+  },
+  "supplementaries:cog_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:confetti_popper": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:crank": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:crystal_display": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:daub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:daub_brace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:wattle_and_daub"]
+  },
+  "supplementaries:daub_cross_brace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:wattle_and_daub"]
+  },
+  "supplementaries:daub_frame": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:wattle_and_daub"]
+  },
+  "supplementaries:dawnoftimebuilder/sign_post_charred_spruce": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:dawnoftimebuilder/sign_post_waxed_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:deepslate_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:dispenser_minecart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:doormat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:dragon_banner_pattern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:end_stone_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:enderman_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["amendments:non_stackable_heads", "minecraft:noteblock_top_instruments"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_acacia": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_birch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_dark_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_jungle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:fantasy_trees/sign_post_fantasy_spruce": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:faucet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:feather_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks"]
+  },
+  "supplementaries:fine_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:fine_wood_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:fine_wood_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "supplementaries:fire_pit": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:flag_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_brown": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_light_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_light_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_lime": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_magenta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_purple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flag_yellow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flags"]
+  },
+  "supplementaries:flax": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops", "forge:crops/flax", "forge:fiber", "forge:fiber/flax", "sereneseasons:spring_crops", "supplementaries:straw"]
+  },
+  "supplementaries:flax_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks"]
+  },
+  "supplementaries:flax_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "forge:seeds", "forge:seeds/flax", "sereneseasons:spring_crops", "minecraft:villager_plantable_seeds"]
+  },
+  "supplementaries:flint_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks"]
+  },
+  "supplementaries:flower_box": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:flute": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:fodder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:foolish/sign_post_ashen": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_aspen": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_carmine": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_cascade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_darkleaf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_daybright": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_flickerwood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_melancholic_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_murken": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_radiant": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_ribtree": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_surge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:foolish/sign_post_timewood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:globe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:globe_sepia": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:goblet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:gold_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:piglin_loved"]
+  },
+  "supplementaries:gold_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:piglin_loved"]
+  },
+  "supplementaries:gold_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:piglin_loved", "minecraft:trapdoors"]
+  },
+  "supplementaries:gravel_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:hat_stand": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:hourglass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:piglin_loved"]
+  },
+  "supplementaries:iron_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:item_shelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:jar": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:jar_boat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:key": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["curios:belt", "supplementaries:keys", "trinkets:legs/key", "minecraft:piglin_loved"]
+  },
+  "supplementaries:lapis_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:lapis_bricks_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:lapis_bricks_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "supplementaries:lapis_bricks_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "supplementaries:lock_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:luminous_nether/sign_post_mushroom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:luminous_nether/sign_post_withered": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:lumisene_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:lumisene_bucket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:lunch_basket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:lunch_basket_blacklist"]
+  },
+  "supplementaries:music_disc_heave_ho": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_black_cherry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_lavender": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_maple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_peach": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_sea_foam": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_strawberry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_tropical": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:mysticsbiomes/sign_post_vanilla": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:netherdescent/sign_post_arisian": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:netherdescent/sign_post_embur": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:netherdescent/sign_post_sythian": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:netherdescent/sign_post_wailing": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:netherite_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors"]
+  },
+  "supplementaries:netherite_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors"]
+  },
+  "supplementaries:notice_board": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:pancake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "supplementaries:pedestal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:planter": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:present": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_brown": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_light_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_light_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_lime": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_magenta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_purple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:present_yellow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:presents"]
+  },
+  "supplementaries:pulley_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:quiver": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["curios:belt", "farmersdelight:flat_on_cutting_board", "trinkets:legs/quiver"]
+  },
+  "supplementaries:raked_gravel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:redstone_illuminator": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:relayer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:rope": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:ropes", "supplementaries:ropes"]
+  },
+  "supplementaries:rope_arrow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:arrows"]
+  },
+  "supplementaries:sack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:overencumbering", "supplementaries:sacks", "supplementaries:shulker_blacklist"]
+  },
+  "supplementaries:safe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:shulker_blacklist"]
+  },
+  "supplementaries:sconce": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "create:movable_empty_collider", "supplementaries:sconces", "amendments:sets_on_fire"]
+  },
+  "supplementaries:sconce_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "create:movable_empty_collider", "supplementaries:sconces", "amendments:sets_on_fire"]
+  },
+  "supplementaries:sconce_lever": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:sconce_soul": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:brittle", "create:movable_empty_collider", "minecraft:piglin_repellents", "supplementaries:sconces", "amendments:sets_on_fire"]
+  },
+  "supplementaries:sign_post_acacia": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_bamboo": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_birch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_cherry": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_crimson": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_dark_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_jungle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_mangrove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_oak": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_spruce": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:sign_post_warped": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:sign_posts"]
+  },
+  "supplementaries:slice_map": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:slidy_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:slingshot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:soap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:soap_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks"]
+  },
+  "supplementaries:speaker_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:spring_launcher": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:statue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:stone_lamp": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:stone_tile": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:stone_tile_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "supplementaries:stone_tile_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "supplementaries:stone_tile_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "supplementaries:sugar_cube": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks"]
+  },
+  "supplementaries:suspicious_gravel_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:timber_brace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:timber_cross_brace": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:timber_frame": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:trapped_present": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_black": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_brown": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_cyan": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_green": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_light_blue": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_light_gray": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_lime": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_magenta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_orange": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_pink": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_purple": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_red": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_white": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:trapped_present_yellow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:trapped_presents"]
+  },
+  "supplementaries:turn_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:urn": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:wicker_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:wild_flax": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "supplementaries:wind_vane": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "supplementaries:wrench": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["amendments:goes_in_tripwire_hook", "supplementaries:statue_tools", "forge:tools/wrench"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  }
+}

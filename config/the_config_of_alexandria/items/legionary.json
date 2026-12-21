@@ -1,0 +1,67 @@
+{
+  "legionary:cudgel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.6, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "legionary:sprinting_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "legionary:forgotten_bone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:piglin_loved"]
+  },
+  "legionary:forgotten_bone_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "legionary:gold_shards": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "legionary:golden_chain": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "legionary:golden_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "legionary:golden_soul_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "legionary:thermal_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["caverns_and_chasms:additional_toolbox_tools"]
+  },
+  "legionary:unbreakable_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:noteblock_top_instruments"]
+  },
+  "legionary:unbreakable_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

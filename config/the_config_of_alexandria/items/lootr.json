@@ -1,0 +1,38 @@
+{
+  "lootr:lootr_barrel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["lootr:barrels", "lootr:containers"]
+  },
+  "lootr:lootr_chest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["lootr:chests", "lootr:containers"]
+  },
+  "lootr:lootr_inventory": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["lootr:chests", "lootr:containers"]
+  },
+  "lootr:lootr_shulker": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["lootr:containers", "lootr:shulkers"]
+  },
+  "lootr:lootr_trapped_chest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["lootr:containers", "lootr:trapped_chests"]
+  },
+  "lootr:trophy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

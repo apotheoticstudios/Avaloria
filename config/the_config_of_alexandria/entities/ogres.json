@@ -1,0 +1,51 @@
+{
+  "ogres:ogre_vil_1x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "base": 4.0 },
+      { "attribute": "minecraft:generic.attack_damage", "base": 10.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 4.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 4.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 160.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.23 }
+    ]
+  },
+  "ogres:ogre_vil_2x": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 120.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.32 }
+    ]
+  },
+  "ogres:ogre_vil_ranx": {
+    "display_name": "",
+    "natural_spawning": true,
+    "spawners": true,
+    "spawn_eggs": true,
+    "conversions": true,
+    "babies": true,
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "base": 8.0 },
+      { "attribute": "minecraft:generic.attack_knockback", "base": 2.0 },
+      { "attribute": "minecraft:generic.follow_range", "base": 16.0 },
+      { "attribute": "minecraft:generic.knockback_resistance", "base": 1.0 },
+      { "attribute": "minecraft:generic.max_health", "base": 120.0 },
+      { "attribute": "minecraft:generic.movement_speed", "base": 0.32 }
+    ]
+  }
+}

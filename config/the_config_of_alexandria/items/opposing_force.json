@@ -1,0 +1,1491 @@
+{
+  "opposing_force:angry_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:apple_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "opposing_force:black_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:black_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:blade_of_the_mountain": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 11.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:blue_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:blue_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:bone_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:bone_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/bone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "opposing_force:bone_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "avaloria:scrappable/bone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "opposing_force:bone_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/bone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "opposing_force:bone_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:bone_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/bone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "opposing_force:bone_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:bone_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:bone_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:brown_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:brown_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:captured_whizz": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:chiseled_vile_stone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:classic_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:cooked_tart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:crundly_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:cyan_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:cyan_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:deep_silk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:string", "bookshelf:strings"]
+  },
+  "opposing_force:deep_silk_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:deep_web": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:deepwoven_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "minecraft:freeze_immune_wearables", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "multiply_base", "slot": "feet" },
+      { "attribute": "opposing_force:stealth", "amount": 0.15, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "opposing_force:deepwoven_hat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "minecraft:freeze_immune_wearables", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "multiply_base", "slot": "head" },
+      { "attribute": "opposing_force:stealth", "amount": 0.15, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "opposing_force:deepwoven_pants": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "minecraft:freeze_immune_wearables", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "multiply_base", "slot": "legs" },
+      { "attribute": "opposing_force:stealth", "amount": 0.15, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "opposing_force:deepwoven_tunic": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "minecraft:freeze_immune_wearables", "avaloria:scrappable/leather"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "multiply_base", "slot": "chest" },
+      { "attribute": "opposing_force:stealth", "amount": 0.15, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "opposing_force:dicer_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:dicer_lens": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:dicer_lens_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:dicer_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:donut": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:dwarven_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:electric_alloy": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:electric_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:emerald_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 8.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:emerald_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/diamond"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.25, "operation": "multiply_base", "slot": "feet" }
+    ]
+  },
+  "opposing_force:emerald_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "avaloria:scrappable/diamond"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.25, "operation": "multiply_base", "slot": "chest" }
+    ]
+  },
+  "opposing_force:emerald_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:emerald_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/diamond"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.25, "operation": "multiply_base", "slot": "legs" }
+    ]
+  },
+  "opposing_force:emerald_mask": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/diamond"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.25, "operation": "multiply_base", "slot": "head" }
+    ]
+  },
+  "opposing_force:emerald_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:emerald_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:emerald_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "opposing_force:experience_gain", "amount": 0.5, "operation": "multiply_base", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:evil_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:fire_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:fire_gel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:fire_slime_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:flowering_apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:flowering_infested_apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:fried_terror_leg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:frowzy_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:frowzy_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:fruitful_apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:fruitful_infested_apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:gray_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:gray_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:green_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:green_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:grinning_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:guzzler_scale_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:guzzler_scale_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:guzzler_scale_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:guzzler_scale_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:guzzler_scales": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:guzzler_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:hanging_spider_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:heavy_bone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:imprisoned_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:indomitable_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:inferno_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:inferno_pie_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:inferno_staff": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:infested_amethyst_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:infested_apple_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "opposing_force:kinetic_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:ladybug_husk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:lapis_axe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:axes", "minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:lapis_hoe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:hoes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:lapis_pickaxe": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:pickaxes", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:lapis_shovel": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:shovels", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:lapis_sword": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "minecraft:swords", "forge:tools", "minecraft:tools"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 5.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:laser_core": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:leering_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:light_blue_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:light_blue_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:light_gray_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:light_gray_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:lightning_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:lime_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:lime_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:magenta_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:magenta_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:magmatic_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:moon_shoes": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.15, "operation": "multiply_base", "slot": "feet" },
+      { "attribute": "opposing_force:air_speed", "amount": 0.15, "operation": "multiply_base", "slot": "feet" },
+      { "attribute": "opposing_force:jump_power", "amount": 2.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "forge:step_height_addition", "amount": 0.5, "operation": "addition", "slot": "feet" },
+      { "attribute": "forge:entity_gravity", "amount": -0.3, "operation": "multiply_total", "slot": "feet" }
+    ]
+  },
+  "opposing_force:musical_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:nosy_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:opposing_force": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:orange_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:orange_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:pink_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:pink_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:purple_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:purple_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:rainbow_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:rambler_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:recon_knight_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.1, "operation": "multiply_base", "slot": "feet" }
+    ]
+  },
+  "opposing_force:recon_knight_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "opposing_force:prevent_cape_rendering", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.1, "operation": "multiply_base", "slot": "chest" }
+    ]
+  },
+  "opposing_force:recon_knight_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.1, "operation": "multiply_base", "slot": "head" }
+    ]
+  },
+  "opposing_force:recon_knight_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/gold"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": 0.1, "operation": "multiply_base", "slot": "legs" }
+    ]
+  },
+  "opposing_force:red_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:red_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:sawblade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:skeletal_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:skyvern_claw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:skyvern_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:skyvern_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:skyvern_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:slayser_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "opposing_force:slug_baron_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "opposing_force:summon_damage", "amount": 0.15, "operation": "multiply_base", "slot": "feet" },
+      { "attribute": "opposing_force:summon_duration", "amount": 0.1, "operation": "multiply_base", "slot": "feet" }
+    ]
+  },
+  "opposing_force:slug_baron_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 8.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "opposing_force:summon_damage", "amount": 0.15, "operation": "multiply_base", "slot": "chest" },
+      { "attribute": "opposing_force:summon_duration", "amount": 0.1, "operation": "multiply_base", "slot": "chest" }
+    ]
+  },
+  "opposing_force:slug_baron_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "opposing_force:summon_damage", "amount": 0.15, "operation": "multiply_base", "slot": "head" },
+      { "attribute": "opposing_force:summon_duration", "amount": 0.1, "operation": "multiply_base", "slot": "head" }
+    ]
+  },
+  "opposing_force:slug_baron_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/netherite"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 6.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 1.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "opposing_force:summon_damage", "amount": 0.15, "operation": "multiply_base", "slot": "legs" },
+      { "attribute": "opposing_force:summon_duration", "amount": 0.1, "operation": "multiply_base", "slot": "legs" }
+    ]
+  },
+  "opposing_force:slug_eggs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:eggs", "forge:eggs", "primal:snake_edible_eggs"]
+  },
+  "opposing_force:slug_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:smiling_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:spark_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 6.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.8, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:spicy_terror_leg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:stone_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/stone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "feet" },
+      { "attribute": "forge:entity_gravity", "amount": 0.05, "operation": "multiply_total", "slot": "feet" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": -0.1, "operation": "multiply_base", "slot": "feet" }
+    ]
+  },
+  "opposing_force:stone_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "avaloria:scrappable/stone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 5.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "chest" },
+      { "attribute": "forge:entity_gravity", "amount": 0.05, "operation": "multiply_total", "slot": "chest" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": -0.1, "operation": "multiply_base", "slot": "chest" }
+    ]
+  },
+  "opposing_force:stone_helmet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/stone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "head" },
+      { "attribute": "forge:entity_gravity", "amount": 0.05, "operation": "multiply_total", "slot": "head" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": -0.1, "operation": "multiply_base", "slot": "head" }
+    ]
+  },
+  "opposing_force:stone_leggings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/stone"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 4.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.knockback_resistance", "amount": 0.15, "operation": "addition", "slot": "legs" },
+      { "attribute": "forge:entity_gravity", "amount": 0.05, "operation": "multiply_total", "slot": "legs" },
+      { "attribute": "minecraft:generic.movement_speed", "amount": -0.1, "operation": "multiply_base", "slot": "legs" }
+    ]
+  },
+  "opposing_force:strange_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:strato_bow": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:tart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:tart_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:tart_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:terror_leg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:terror_saw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:terror_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:tesla_cannon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:tomahawk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:trembler_shell": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembler_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_shingle_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_shingle_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_guzzler_scale_shingles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_shingle_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_shingle_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_shingles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:trembling_slammer": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_knockback", "amount": 2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:umber_dagger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:umber_fang": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:umber_spider_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:valiant_rambler_skull": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:rambler_skulls"]
+  },
+  "opposing_force:vile_boulder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.2, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:vile_cobblestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_cobblestone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_cobblestone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_cobblestone_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_staff": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:vile_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:vile_stone_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:volt_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:waltz_of_the_slug_disc": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:music_discs"]
+  },
+  "opposing_force:white_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:white_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "opposing_force:whizz_bomb": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:whizz_head": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:whizz_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "opposing_force:wooden_boots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/boots", "avaloria:scrappable/wood"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "feet" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "feet" }
+    ]
+  },
+  "opposing_force:wooden_chestplate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/chestplates", "avaloria:scrappable/wood"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 3.0, "operation": "addition", "slot": "chest" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "chest" }
+    ]
+  },
+  "opposing_force:wooden_cover": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/leggings", "avaloria:scrappable/wood"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 2.0, "operation": "addition", "slot": "legs" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "legs" }
+    ]
+  },
+  "opposing_force:wooden_mask": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:armors", "forge:armors/helmets", "avaloria:scrappable/wood"],
+    "attributes": [
+      { "attribute": "minecraft:generic.armor", "amount": 1.0, "operation": "addition", "slot": "head" },
+      { "attribute": "minecraft:generic.armor_toughness", "amount": 0.0, "operation": "addition", "slot": "head" }
+    ]
+  },
+  "opposing_force:yellow_blaster": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:blasters"]
+  },
+  "opposing_force:yellow_laser_blade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["opposing_force:laser_blades"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.4, "operation": "addition", "slot": "mainhand" }
+    ]
+  }
+}

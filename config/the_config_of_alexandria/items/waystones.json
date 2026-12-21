@@ -1,0 +1,194 @@
+{
+  "waystones:attuned_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:warp_shards"]
+  },
+  "waystones:black_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:blackstone_waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "waystones:blue_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:bound_scroll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:bound_scrolls"]
+  },
+  "waystones:brown_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:crumbling_attuned_shard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:single_use_warp_shards", "waystones:warp_shards"]
+  },
+  "waystones:cyan_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:deepslate_waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "waystones:end_stone_waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "waystones:gray_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:green_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:light_blue_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:light_gray_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:lime_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:magenta_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:mossy_waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:waystones"]
+  },
+  "waystones:orange_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:pink_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:portstone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "waystones:purple_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:red_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:return_scroll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:return_scrolls"]
+  },
+  "waystones:sandy_waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:waystones"]
+  },
+  "waystones:sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:warp_dust": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:hourglass_dusts"]
+  },
+  "waystones:warp_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "waystones:warp_scroll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:warp_scrolls"]
+  },
+  "waystones:warp_stone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:warp_stones"]
+  },
+  "waystones:waystone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:waystones"]
+  },
+  "waystones:white_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  },
+  "waystones:yellow_sharestone": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["waystones:dyed_sharestone", "waystones:dyed_sharestones", "waystones:sharestone", "waystones:sharestones"]
+  }
+}

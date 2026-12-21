@@ -86,6 +86,9 @@ config/euphoria_patcher/.data.json
 # ---- Config: written by mods, not settings (not all come back on launch) ----
 # config/fancymenu/ui_themes/ and layout_editor/ hold Avaloria's custom menus, so they stay tracked.
 config/fancymenu/user_variables.db
+config/the_config_of_alexandria/README.md
+config/the_config_of_alexandria/ATTRIBUTES.md
+config/the_config_of_alexandria/TAGS.md
 
 # ---- Backups (git history covers these) ----
 backups/

@@ -1,0 +1,26 @@
+{
+  "yyzsbackpack:diamond_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back", "trinkets:chest/back"]
+  },
+  "yyzsbackpack:gold_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back", "trinkets:chest/back"]
+  },
+  "yyzsbackpack:iron_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back", "trinkets:chest/back"]
+  },
+  "yyzsbackpack:netherite_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back", "trinkets:chest/back"]
+  }
+}

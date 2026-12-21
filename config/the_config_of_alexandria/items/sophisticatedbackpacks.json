@@ -1,0 +1,428 @@
+{
+  "sophisticatedbackpacks:advanced_alchemy_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_compacting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_deposit_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_feeding_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_filter_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_jukebox_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_magnet_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_mob_catcher_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_pickup_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_pump_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_refill_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_restock_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_tool_swapper_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:advanced_void_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:alchemy_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:anvil_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:auto_blasting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:auto_smelting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:auto_smoking_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:battery_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:blasting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:compacting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:copper_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:crafting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:deposit_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:diamond_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:everlasting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:feeding_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:filter_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:gold_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:inception_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:infinity_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:iron_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:jukebox_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:magnet_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:mob_catcher_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:netherite_backpack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["accessories:back", "curios:back"]
+  },
+  "sophisticatedbackpacks:pickup_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:pump_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:refill_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:restock_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:smelting_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:smithing_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:smoking_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_downgrade_tier_1": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_downgrade_tier_2": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_downgrade_tier_3": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_omega_tier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_starter_tier": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_1": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_2": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_3": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stack_upgrade_tier_4": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:stonecutter_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:survival_infinity_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:tank_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:tool_swapper_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:upgrade_base": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:void_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "sophisticatedbackpacks:xp_pump_upgrade": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}

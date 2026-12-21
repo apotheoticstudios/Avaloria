@@ -7,6 +7,7 @@ Settings for third-party mods.
 - `config/`: mod settings
 - `defaultconfigs/`: server config defaults copied into new worlds
 - `config/packfinder/`: resource pack order ([packfinder](packfinder.md))
+- `config/the_config_of_alexandria/`: per-item attribute values ([item-stats](item-stats.md))
 
 ## How it works
 

@@ -35,6 +35,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | shaderpacks | _todo_ | `shaderpacks/` |
 | curseforge-export | _todo_ | `user-prefs.json` |
 | mod-publishing | [features/mod-publishing.md](features/mod-publishing.md) | `publish.sh`, `python/publish/`, `*/pack.properties` |
+| item-stats | [features/item-stats.md](features/item-stats.md) | `config/the_config_of_alexandria/items/` |
 | fetch | [features/fetch.md](features/fetch.md) | `fetch.sh`, `mods.json`, `tools/fetch/` |
 | run-pack | [features/run-pack.md](features/run-pack.md) | `run-pack.sh`, `tools/run_pack/`, `mod-src/avaloria/.../remote/` |
 | resource-packs | [features/resource-packs.md](features/resource-packs.md) | `resourcepacks/` |

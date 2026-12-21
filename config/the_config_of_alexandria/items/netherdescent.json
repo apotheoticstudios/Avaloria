@@ -1,0 +1,986 @@
+{
+  "netherdescent:arisian_blossom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "netherdescent:arisian_bookshelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:bookshelves"]
+  },
+  "netherdescent:arisian_branch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "netherdescent:arisian_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_dandelions": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "netherdescent:arisian_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "netherdescent:arisian_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "netherdescent:arisian_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "netherdescent:arisian_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "netherdescent:arisian_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["netherdescent:arisian_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "netherdescent:arisian_moss_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_moss_carpet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "netherdescent:arisian_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "netherdescent:arisian_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "netherdescent:arisian_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "netherdescent:arisian_sprouts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "netherdescent:arisian_tangle_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:arisian_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "netherdescent:arisian_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["netherdescent:arisian_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "netherdescent:bartering_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:blaze_fire_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:blue_nether_brick": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:blue_nether_brick_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/nether_brick"]
+  },
+  "netherdescent:blue_nether_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "netherdescent:blue_nether_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "netherdescent:blue_nether_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "netherdescent:blue_nether_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:blue_nether_gold_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:gold_ores", "balm:ores", "c:ores", "forge:ores", "forge:ores/gold", "minecraft:piglin_loved"]
+  },
+  "netherdescent:blue_nether_quartz_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["balm:ores", "forge:ores", "forge:ores/quartz"]
+  },
+  "netherdescent:blue_netherrack": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:netherrack"]
+  },
+  "netherdescent:chiseled_blue_nether_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:chiseled_pendorite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:cracked_blue_nether_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:crimson_berries": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:crimson_berry_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:crimson_blackstone_nylium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:crimson_carpet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:cut_pendorite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:cut_pendorite_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "netherdescent:cut_pendorite_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "netherdescent:embur_bookshelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:bookshelves"]
+  },
+  "netherdescent:embur_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "netherdescent:embur_cave_moss": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "netherdescent:embur_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "netherdescent:embur_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "netherdescent:embur_gel_ball": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_gel_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_gel_vines": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_hanging_moss": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "netherdescent:embur_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "netherdescent:embur_pedus", "minecraft:logs"]
+  },
+  "netherdescent:embur_lily": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers"]
+  },
+  "netherdescent:embur_moss_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_moss_carpet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_nylium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_pedu": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "netherdescent:embur_pedus", "minecraft:logs"]
+  },
+  "netherdescent:embur_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "netherdescent:embur_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "netherdescent:embur_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "netherdescent:embur_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "netherdescent:embur_sprouts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:embur_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "netherdescent:embur_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "netherdescent:embur_wart": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:fungal_bulbs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:hanging_sythian_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:hornet_nest": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:hornet_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:mossy_blue_nether_brick_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs"]
+  },
+  "netherdescent:mossy_blue_nether_brick_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs"]
+  },
+  "netherdescent:mossy_blue_nether_brick_wall": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:walls"]
+  },
+  "netherdescent:mossy_blue_nether_bricks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_bars": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_blaze_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_campfire": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_chain": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors"]
+  },
+  "netherdescent:pendorite_fire_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:creeper_igniters"]
+  },
+  "netherdescent:pendorite_fire_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_grate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_horse_armor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_ingot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_lantern": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_nugget": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_ore": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_torch": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:pendorite_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors"]
+  },
+  "netherdescent:raw_pendorite": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:raw_pendorite_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:soul_blaze_powder": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:soul_blaze_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:rods", "forge:rods/blaze"]
+  },
+  "netherdescent:soul_blaze_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:soul_fire_charge": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:creeper_igniters"]
+  },
+  "netherdescent:soul_fire_rod": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:soul_ghast_spawn_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:stripped_arisian_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["netherdescent:arisian_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "netherdescent:stripped_arisian_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["netherdescent:arisian_logs", "minecraft:completes_find_tree_tutorial", "minecraft:logs"]
+  },
+  "netherdescent:stripped_embur_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "netherdescent:embur_pedus", "minecraft:logs"]
+  },
+  "netherdescent:stripped_embur_pedu": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "netherdescent:embur_pedus", "minecraft:logs"]
+  },
+  "netherdescent:stripped_sythian_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:sythian_stems"]
+  },
+  "netherdescent:stripped_sythian_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:sythian_stems"]
+  },
+  "netherdescent:stripped_wailing_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:wailing_stems"]
+  },
+  "netherdescent:stripped_wailing_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:wailing_stems"]
+  },
+  "netherdescent:sythian_bookshelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:bookshelves"]
+  },
+  "netherdescent:sythian_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "netherdescent:sythian_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "netherdescent:sythian_farmland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "netherdescent:sythian_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "netherdescent:sythian_fungus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "netherdescent:sythian_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:sythian_stems"]
+  },
+  "netherdescent:sythian_nylium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "netherdescent:sythian_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "netherdescent:sythian_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_scaffolding": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "netherdescent:sythian_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "netherdescent:sythian_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_sprouts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "netherdescent:sythian_stalk": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:sythian_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:sythian_stems"]
+  },
+  "netherdescent:sythian_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "netherdescent:sythian_wart_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:wart_blocks"]
+  },
+  "netherdescent:tall_arisian_dandelions": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:tall_flowers"]
+  },
+  "netherdescent:tall_arisian_sprouts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:tall_crimson_fungi": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:tall_crimson_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:tall_embur_roots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:thorn_sprout": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_bookshelf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:bookshelves"]
+  },
+  "netherdescent:wailing_bulb_blossom": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_button": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:buttons", "minecraft:wooden_buttons"]
+  },
+  "netherdescent:wailing_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "netherdescent:wailing_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "netherdescent:wailing_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates", "minecraft:fence_gates", "forge:fence_gates/wooden"]
+  },
+  "netherdescent:wailing_fungus": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_gills": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_grass": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_hanging_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:hanging_signs"]
+  },
+  "netherdescent:wailing_hyphae": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:wailing_stems"]
+  },
+  "netherdescent:wailing_nylium": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "netherdescent:wailing_pressure_plate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:wooden_pressure_plates"]
+  },
+  "netherdescent:wailing_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:signs"]
+  },
+  "netherdescent:wailing_slab": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:slabs", "minecraft:wooden_slabs"]
+  },
+  "netherdescent:wailing_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "netherdescent:wailing_stem": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "netherdescent:wailing_stems"]
+  },
+  "netherdescent:wailing_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "netherdescent:wailing_vines": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "netherdescent:wailing_wart_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:wart_blocks"]
+  }
+}

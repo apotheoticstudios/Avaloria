@@ -1,0 +1,1137 @@
+{
+  "farmersdelight:acacia_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:apple_cider": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:drinks", "create:upright_on_belt"]
+  },
+  "farmersdelight:apple_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:pies", "create:upright_on_belt"]
+  },
+  "farmersdelight:apple_pie_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:bacon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:raw_bacon", "forge:raw_meat", "forge:raw_pork"]
+  },
+  "farmersdelight:bacon_and_eggs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "origins:meat", "create:upright_on_belt"]
+  },
+  "farmersdelight:bacon_sandwich": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:baked_cod_stew": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:bamboo_basket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:bamboo_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:barbecue_stick": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:beef_patty": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_beef"]
+  },
+  "farmersdelight:beef_stew": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:beetroot_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/beetroot"]
+  },
+  "farmersdelight:birch_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:black_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:black_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:blue_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:blue_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:bone_broth": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:brown_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:brown_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:brown_mushroom_colony": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "farmersdelight:mushroom_colonies", "createaddition:plants"]
+  },
+  "farmersdelight:cabbage": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops", "forge:crops/cabbage", "forge:salad_ingredients", "forge:salad_ingredients/cabbage"]
+  },
+  "farmersdelight:cabbage_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/cabbage"]
+  },
+  "farmersdelight:cabbage_leaf": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops", "forge:crops/cabbage", "forge:salad_ingredients", "forge:salad_ingredients/cabbage"]
+  },
+  "farmersdelight:cabbage_rolls": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:cabbage_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["sereneseasons:autumn_crops", "forge:seeds", "forge:seeds/cabbage", "minecraft:villager_plantable_seeds", "sereneseasons:winter_crops"]
+  },
+  "farmersdelight:cake_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:canvas": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:canvas_rug": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:carrot_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/carrot"]
+  },
+  "farmersdelight:cherry_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:chicken_cuts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:raw_chicken", "forge:raw_meat"]
+  },
+  "farmersdelight:chicken_sandwich": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:chicken_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:chocolate_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:pies", "create:upright_on_belt"]
+  },
+  "farmersdelight:chocolate_pie_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:cod_roll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:cod_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["origins:meat", "forge:raw_fishes", "forge:raw_fishes/cod"]
+  },
+  "farmersdelight:cooked_bacon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_bacon", "forge:cooked_pork"]
+  },
+  "farmersdelight:cooked_chicken_cuts": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_chicken"]
+  },
+  "farmersdelight:cooked_cod_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_fishes", "forge:cooked_fishes/cod", "origins:meat"]
+  },
+  "farmersdelight:cooked_mutton_chops": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_mutton"]
+  },
+  "farmersdelight:cooked_rice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:cooked_salmon_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_fishes", "forge:cooked_fishes/salmon", "origins:meat"]
+  },
+  "farmersdelight:cooking_pot": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:crimson_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:cutting_board": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:cyan_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:cyan_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:dark_oak_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:debug_pumpkin_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:diamond_knife": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "opposing_force:knives", "farmersdelight:straw_harvesters", "forge:tools", "minecraft:tools", "farmersdelight:tools/knives", "forge:tools/knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 3.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:dog_food": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:upright_on_belt"]
+  },
+  "farmersdelight:dumplings": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:egg_sandwich": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:fish_stew": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:flint_knife": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "opposing_force:knives", "farmersdelight:straw_harvesters", "forge:tools", "minecraft:tools", "farmersdelight:tools/knives", "forge:tools/knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 1.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:fried_egg": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:cooked_eggs", "origins:meat"]
+  },
+  "farmersdelight:fried_rice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:fruit_salad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets", "create:upright_on_belt"]
+  },
+  "farmersdelight:full_tatami_mat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:gleaming_salad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:gleaming_salad_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:glow_berry_custard": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:golden_knife": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "opposing_force:knives", "minecraft:piglin_loved", "farmersdelight:straw_harvesters", "forge:tools", "minecraft:tools", "farmersdelight:tools/knives", "forge:tools/knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 0.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:gray_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:gray_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:green_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:green_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:grilled_salmon": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:half_tatami_mat": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:ham": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:hamburger": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:honey_cookie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:cookies", "farmersdelight:sweets"]
+  },
+  "farmersdelight:honey_glazed_ham": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:honey_glazed_ham_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:horse_feed": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:hot_cocoa": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:drinks", "create:upright_on_belt"]
+  },
+  "farmersdelight:iron_knife": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "opposing_force:knives", "farmersdelight:straw_harvesters", "forge:tools", "minecraft:tools", "farmersdelight:tools/knives", "forge:tools/knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 2.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:jungle_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:kelp_roll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:kelp_roll_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:light_blue_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:light_blue_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:light_gray_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:light_gray_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:lime_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:lime_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:magenta_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:magenta_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:mangrove_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:melon_juice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:drinks", "create:upright_on_belt"]
+  },
+  "farmersdelight:melon_popsicle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:milk_bottle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:drinks", "forge:milk", "forge:milk/milk_bottle", "create:upright_on_belt"]
+  },
+  "farmersdelight:minced_beef": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:raw_beef", "forge:raw_meat"]
+  },
+  "farmersdelight:mixed_salad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:mushroom_rice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:mutton_chops": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:raw_meat", "forge:raw_mutton"]
+  },
+  "farmersdelight:mutton_wrap": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:nether_salad": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:upright_on_belt"]
+  },
+  "farmersdelight:netherite_knife": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:breaks_decorated_pots", "amendments:goes_in_tripwire_hook", "opposing_force:knives", "farmersdelight:straw_harvesters", "forge:tools", "minecraft:tools", "farmersdelight:tools/knives", "forge:tools/knives"],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 4.5, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -2.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:noodle_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:oak_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:onion": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["sereneseasons:autumn_crops", "forge:crops", "forge:crops/onion", "opposing_force:raw_vegetables", "tconstruct:seeds", "sereneseasons:spring_crops", "forge:vegetables", "forge:vegetables/onion", "minecraft:villager_plantable_seeds"]
+  },
+  "farmersdelight:onion_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/onion"]
+  },
+  "farmersdelight:onion_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:orange_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:orange_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:organic_compost": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:pasta_with_meatballs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:pasta_with_mutton_chop": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:pie_crust": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:upright_on_belt"]
+  },
+  "farmersdelight:pink_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:pink_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:potato_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/potato"]
+  },
+  "farmersdelight:pumpkin_pie_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:pumpkin_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["createaddition:plant_foods"]
+  },
+  "farmersdelight:pumpkin_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:purple_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:purple_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:ratatouille": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:raw_pasta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:pasta", "forge:pasta/raw_pasta"]
+  },
+  "farmersdelight:red_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:red_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:red_mushroom_colony": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "farmersdelight:mushroom_colonies", "createaddition:plants"]
+  },
+  "farmersdelight:rice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["sereneseasons:autumn_crops", "forge:crops", "forge:crops/rice", "forge:grain", "forge:grain/rice", "forge:seeds", "forge:seeds/rice", "sereneseasons:summer_crops"]
+  },
+  "farmersdelight:rice_bag": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/rice"]
+  },
+  "farmersdelight:rice_bale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/rice_panicle"]
+  },
+  "farmersdelight:rice_panicle": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["createaddition:plant_foods"]
+  },
+  "farmersdelight:rice_roll_medley_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:rich_soil": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:rich_soil_farmland": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:roast_chicken": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:roast_chicken_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:roasted_mutton_chops": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:rope": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:ropes"]
+  },
+  "farmersdelight:rope_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences"]
+  },
+  "farmersdelight:rope_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fence_gates"]
+  },
+  "farmersdelight:rotten_tomato": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["createaddition:plant_foods"]
+  },
+  "farmersdelight:safety_net": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:salmon_roll": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:salmon_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["origins:meat", "forge:raw_fishes", "forge:raw_fishes/salmon"]
+  },
+  "farmersdelight:sandy_shrub": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["createaddition:plants"]
+  },
+  "farmersdelight:shepherds_pie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:shepherds_pie_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:skillet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": [],
+    "attributes": [
+      { "attribute": "minecraft:generic.attack_damage", "amount": 7.0, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_speed", "amount": -3.1, "operation": "addition", "slot": "mainhand" },
+      { "attribute": "minecraft:generic.attack_knockback", "amount": 1.0, "operation": "addition", "slot": "mainhand" }
+    ]
+  },
+  "farmersdelight:smoked_ham": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:spruce_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:squid_ink_pasta": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:steak_and_potatoes": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:stove": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:straw": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:straw"]
+  },
+  "farmersdelight:straw_bale": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/straw"]
+  },
+  "farmersdelight:stuffed_potato": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:snacks"]
+  },
+  "farmersdelight:stuffed_pumpkin": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:stuffed_pumpkin_block": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:feasts", "create:upright_on_belt"]
+  },
+  "farmersdelight:sweet_berry_cheesecake": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:pies", "create:upright_on_belt"]
+  },
+  "farmersdelight:sweet_berry_cheesecake_slice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:sweets"]
+  },
+  "farmersdelight:sweet_berry_cookie": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:cookies", "farmersdelight:sweets"]
+  },
+  "farmersdelight:tatami": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:tomato": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:crops", "forge:crops/tomato", "opposing_force:raw_vegetables", "forge:vegetables", "forge:vegetables/tomato"]
+  },
+  "farmersdelight:tomato_crate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:storage_blocks/tomato"]
+  },
+  "farmersdelight:tomato_sauce": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["create:upright_on_belt"]
+  },
+  "farmersdelight:tomato_seeds": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:seeds", "forge:seeds/tomato", "sereneseasons:summer_crops", "minecraft:villager_plantable_seeds"]
+  },
+  "farmersdelight:tree_bark": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:vegetable_noodles": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:vegetable_soup": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:meals", "create:upright_on_belt"]
+  },
+  "farmersdelight:warped_cabinet": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:cabinets", "farmersdelight:cabinets/wooden"]
+  },
+  "farmersdelight:wheat_dough": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:dough", "forge:dough/wheat"]
+  },
+  "farmersdelight:white_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:white_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  },
+  "farmersdelight:wild_beetroots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_cabbages": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_carrots": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_onions": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_potatoes": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_rice": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "minecraft:tall_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wild_tomatoes": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:flowers", "bloomingnature:small_flower", "minecraft:small_flowers", "farmersdelight:wild_crops"]
+  },
+  "farmersdelight:wooden_basket": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "farmersdelight:yellow_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:canvas_signs", "minecraft:signs"]
+  },
+  "farmersdelight:yellow_hanging_canvas_sign": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["farmersdelight:hanging_canvas_signs", "minecraft:hanging_signs"]
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "fantasy_trees:fantasy_acacia_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_acacia_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_acacia_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_acacia_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_acacia_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_acacia_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_acacia_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_acacia_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_acacia_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_acacia_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_acacia_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_birch_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_birch_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_birch_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_birch_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_birch_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_birch_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_birch_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_birch_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_birch_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_birch_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_birch_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_dark_oak_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_dark_oak_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_dark_oak_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_dark_oak_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_dark_oak_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_dark_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_dark_oak_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_dark_oak_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_dark_oak_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_dark_oak_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_dark_oak_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_flower": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_jungle_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_jungle_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_jungle_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_jungle_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_jungle_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_jungle_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_jungle_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_jungle_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_jungle_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_jungle_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_jungle_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_oak_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_oak_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_oak_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_oak_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_oak_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_oak_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_oak_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_oak_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_oak_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_oak_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_spruce_crafting_table": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  },
+  "fantasy_trees:fantasy_spruce_door": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:doors", "minecraft:wooden_doors"]
+  },
+  "fantasy_trees:fantasy_spruce_fence": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["forge:fences", "minecraft:fences", "forge:fences/wooden", "minecraft:wooden_fences"]
+  },
+  "fantasy_trees:fantasy_spruce_fence_gate": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:fence_gates"]
+  },
+  "fantasy_trees:fantasy_spruce_leaves": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:leaves"]
+  },
+  "fantasy_trees:fantasy_spruce_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_spruce_planks": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:planks"]
+  },
+  "fantasy_trees:fantasy_spruce_sapling": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["supplementaries:flower_box_plantable", "minecraft:saplings"]
+  },
+  "fantasy_trees:fantasy_spruce_stairs": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:stairs", "minecraft:wooden_stairs"]
+  },
+  "fantasy_trees:fantasy_spruce_trapdoor": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:trapdoors", "minecraft:wooden_trapdoors"]
+  },
+  "fantasy_trees:fantasy_spruce_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_acacia_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_acacia_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_birch_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_birch_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_dark_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_dark_oak_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_jungle_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_jungle_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_oak_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_oak_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_spruce_log": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:fantasy_stripped_spruce_wood": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": ["minecraft:completes_find_tree_tutorial", "minecraft:logs", "minecraft:logs_that_burn"]
+  },
+  "fantasy_trees:glowing_coal": {
+    "disabled": false,
+    "display_name": "",
+    "apotheosis_tag": "",
+    "tags": []
+  }
+}
