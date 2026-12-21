@@ -65,6 +65,7 @@ A differing file, or one that is no longer listed but matches what the tool reco
 
 ## Changes
 
+- 2026-12-20: `--generate` added two jars the user installed in the CurseForge app: `trade-cycling-forge-1.20.1-1.0.7.jar` ([villager-qol](villager-qol.md)) and `the_config_of_alexandria-1.2.12-1.20.1.jar` (item-stats todo). Both `curseforge`; 237 jars now.
 - 2026-12-20: `--generate` after the [packfinder migration](packfinder.md#changes) added two Modrinth packs that the CurseForge app doesn't track: `Os' Colorful Grasses (Short).zip` and `§6Immersive§8_§6Interfaces§8.zip` (Immersive Interfaces 0.8.2). 32 resource packs now. `config/paxi/` no longer holds packs.
 - 2026-11-28: Created from the modpack template. `--generate` ran on this instance: 235 jars (216 CurseForge, 15 Modrinth, 2 manual, 2 repo) and 30 resource packs. The 233 fetched jars and 30 zips were untracked (they stay on disk). `Life Steal Enchant 1.0.0 - 1.20.1.jar` has no public download and stays in git as `repo` ([THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md)). Not yet tested: a full fetch into an empty `mods/`.
 
