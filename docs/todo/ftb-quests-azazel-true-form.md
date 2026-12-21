@@ -6,11 +6,16 @@ Add The True Azazel (`netherman:azazel_human`) to the questline.
 - **Added:** 2026-11-28
 - **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Required or optional.** Recommended: required, between the Azazel quest `1E1E6B87BFCF546F` and the Eyes of Ender quest `56685780E084C557`. Alternative: an optional side quest.
-- **The cult choice.** After the dialogue the player can join him instead of fighting. He is then removed, and returns only after the cult's final quota. Recommended: the quest text warns the player to refuse, and the quota fight also counts. Alternative: block the join option in the core mod.
-- **Lost mask or empty throne.** Recommended: tell players the mod's other routes (another temple, craft `netherman:nether_spawner`) after checking each one works.
+Settled on 2026-12-20. Change them here if the plan changes. Research facts for implementing: `four-todos-brief` in the orchestrator scratchpad (summarised in Notes where needed).
+
+| Topic | Decision |
+| --- | --- |
+| Required or optional | Required, between the Azazel quest `1E1E6B87BFCF546F` and the Eyes of Ender quest `56685780E084C557`, as an advancement task on `avaloria:beat_azazel_human`. Every maze has its own True Azazel and mask, so beating him early also counts. |
+| The cult choice | The quest text warns the player to refuse. If they join, the fight after the cult quota (same death scene) also counts. No mixin; the free armor set from joining stays. |
+| Credit hook | Inferred: on `EntityLeaveLevelEvent` for `netherman:azazel_human` with removal reason `DISCARDED` and NBT `BossState` 100 or 101, call `BossCredit.creditDamagers` (everyone who damaged him; the join path discards in state 3 and is excluded). Replaces the plan's "nearby players". |
+| Lost mask or empty throne | Inferred: the quest text points to other mazes (each has a mask) and the craftable `netherman:nether_spawner` route (first Azazel's barrel has a mask), and warns that a worn mask breaks after saving the player 3 times. |
 
 ## Steps
 
@@ -35,3 +40,5 @@ Add The True Azazel (`netherman:azazel_human`) to the questline.
   - At 0 health he is held at 1, plays a death scene, leaves a barrel (`netherman:chests/azazel_human_barrel`, includes `netherman:azazel_spear` and armor) and is discarded.
 - 2026-11-28: The advancement `netherman:kill_azazel`, used by the current quest, triggers on picking up the manipulator stick.
 - 2026-11-28: His dodge and invulnerable states are covered by [boss-balance-rebalance](boss-balance-rebalance.md).
+- 2026-12-20: Cult choice: chose a warning plus counting the quota fight over blocking the join with a mixin on the mod's network handler and over removing the free armor from the join barrel.
+- 2026-12-20: `maze_lpart2.nbt` holds the boss and a barrel with the mask; `netherman:enter_maze` (location trigger) can be the "find the throne" task. Its note names the wrong item ID (`azazel_mask`).
