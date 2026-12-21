@@ -36,6 +36,7 @@ Edits apply on F3+T (resource packs) or `/reload` (datapacks).
 ## Changes
 
 - 2026-11-28: Source copied from the modpack template. Jar not installed: Paxi stays the loader for now.
+- 2026-12-20: Build against Forge 47.4.15 (was 47.4.10), matching the instance and the other mods. Build file only: the jar in `mods/` was not rebuilt and no load test was run.
 
 ## Gotchas
 
