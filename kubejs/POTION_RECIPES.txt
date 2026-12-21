@@ -69,15 +69,13 @@ potion's type and tier and makes it usable.
 -----------------------------
 
 Non-instant potions:
-  Place a fermented potion in your offhand to receive its effect continuously.
-  The potion is not consumed. Its stored duration grows while it remains in the
-  offhand. After 5 continuous minutes, its duration is doubled; it continues
-  growing at the same rate after that. Removing the potion from the offhand
-  resets the growth timer.
+  Holding a fermented potion in your offhand gives no effect, but its stored
+  duration grows. After 5 minutes in the offhand the duration is doubled,
+  and it stops there. Each potion stack keeps its own progress: swapping in
+  another potion starts from that potion's progress.
 
 Instant potions:
-  Healing, Saturation, and Harming are used normally and do not provide a
-  continuous offhand effect.
+  Healing, Saturation, and Harming are used normally and do not grow.
 
 The durations below are the starting durations before offhand growth.
 

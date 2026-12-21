@@ -17,6 +17,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- potions: holding a fermented potion in your offhand no longer gives its effect. Its stored duration still grows, up to double after 5 minutes, then stops; each potion keeps its own growth. Potions grown past double are cut back to double.
 - potions: Strong upgrades take a Gold Ingot and Mighty upgrades a Diamond (were a Diamond and Netherite Scrap); the Paralysis, Harming, Decay and Creeping Shadow recipes take a Diamond instead of Netherite Scrap.
 - potions: fermenting moved to the crafting table: a stack of raw potions (up to 16) plus one Nether Wart or Brown Mushroom ferments the whole stack (was 2 Nether Wart per potion at a smithing table), so you can ferment before reaching the Nether.
 - ftb-quests: The True Azazel is now part of Act V, between Azazel and the Eyes of Ender: find the maze under the Overworld, then defeat him. An optional quest explains his mask and where to find another. Beating him before the quest unlocks counts. The Azazel quest now completes for everyone who damaged him (it used to need the Staff of Manipulation picked up) and warns against sparing him.

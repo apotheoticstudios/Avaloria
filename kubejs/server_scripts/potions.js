@@ -252,68 +252,61 @@ ServerEvents.recipes(event => {
     });
 });
 
-// --- DENY USE UNLESS FERMENTED ---
+// --- DENY USE UNLESS FERMENTED; CLAMP OVER-GROWN DURATIONS ---
 ItemEvents.rightClicked(event => {
     let item = event.item;
-    if (item.id === 'minecraft:potion' || item.id === 'minecraft:splash_potion' || item.id === 'minecraft:lingering_potion') {
-        let nbt = item.nbt;
-        if (nbt && nbt.CustomPotionEffectStrId && !nbt.IsFermenting) {
-            event.cancel();
-            if (!event.level.isClientSide()) {
-                event.player.statusMessage = Text.of("This potion is raw! Ferment it first: craft the stack with one Nether Wart or Brown Mushroom.").gold();
-            }
+    if (!isPotionItem(item.id)) return;
+    let nbt = item.nbt;
+    if (!nbt || !nbt.CustomPotionEffectStrId) return;
+
+    if (!nbt.IsFermenting) {
+        event.cancel();
+        if (!event.level.isClientSide()) {
+            event.player.statusMessage = Text.of("This potion is raw! Ferment it first: craft the stack with one Nether Wart or Brown Mushroom.").gold();
         }
+        return;
+    }
+
+    // Stacks grown before the x2 cap can hold up to 13x. Clamp before drinking or throwing.
+    let effectStrId = nbt.CustomPotionEffectStrId.toString();
+    if (!event.level.isClientSide() && nbtNum(nbt.IsInstantPotion) != 1 && POTION_CONFIG[effectStrId] && isOverCap(nbt)) {
+        applyOffhandGrowth(nbt, effectStrId, OFFHAND_GROWTH_TICKS);
     }
 });
 
-// --- OFFHAND TICK LOGIC ---
+// --- OFFHAND GROWTH (no effect while held) ---
+// Each second a fermented non-instant potion is in the offhand, its stack's
+// OffhandTicks rises by 20, up to OFFHAND_GROWTH_TICKS (x2 duration). The
+// player gets no effect from holding it. Progress lives on the stack, so a
+// different potion swapped in starts from its own progress (fresh = x1).
 PlayerEvents.tick(event => {
     let player = event.player;
-    if (player.age % 20 !== 0) return; 
+    if (player.age % 20 !== 0) return;
+    growOffhandPotion(player, 20);
+});
+
+// One growth step for the potion in the player's offhand (ticks = time since the last step).
+function growOffhandPotion(player, ticks) {
+    // The pre-cap timer was per player; remove the leftover key.
+    if (player.persistentData.contains('potionOffhandTicks')) {
+        player.persistentData.remove('potionOffhandTicks');
+    }
 
     let offhandItem = player.getOffhandItem();
-    
-    if (offhandItem.id === 'minecraft:potion' || offhandItem.id === 'minecraft:splash_potion' || offhandItem.id === 'minecraft:lingering_potion') {
-        let nbt = offhandItem.nbt;
-        if (!nbt || !nbt.CustomPotionEffectStrId || !nbt.IsFermenting || nbt.IsInstantPotion === 1) return;
+    if (!isPotionItem(offhandItem.id)) return;
 
-        let effectStrId = nbt.CustomPotionEffectStrId.toString(); 
-        let tier = nbt.PotionTier ? nbt.PotionTier.valueOf() : 1; 
+    let nbt = offhandItem.nbt;
+    if (!nbt || !nbt.CustomPotionEffectStrId || !nbt.IsFermenting || nbtNum(nbt.IsInstantPotion) == 1) return;
 
-        if (POTION_CONFIG[effectStrId]) {
-            let pData = player.persistentData;
-            if (!pData.potionOffhandTicks) {
-                pData.potionOffhandTicks = 0;
-            }
-            
-            pData.potionOffhandTicks += 20; 
-            let ticksHeld = pData.potionOffhandTicks;
+    let effectStrId = nbt.CustomPotionEffectStrId.toString();
+    if (!POTION_CONFIG[effectStrId]) return;
 
-            let multiplier = 1.0 + (ticksHeld / BASE_GROWTH_TICKS);
-            let baseDuration = nbt.BaseDuration ? nbt.BaseDuration.valueOf() : 3600; 
+    let held = nbtNum(nbt.OffhandTicks);
+    // Capped and in range: stop rewriting the stack (avoids a resync every second).
+    if (held >= OFFHAND_GROWTH_TICKS && !isOverCap(nbt)) return;
 
-            let finalDuration = Math.floor(baseDuration * multiplier);
-            let amplifier = Math.max(0, tier - 1); 
-
-            nbt.CurrentDuration = finalDuration;
-            // CurrentDuration is pack metadata; vanilla drinking reads this list.
-            // Rebuild it so both newly crafted and older fermented potions use the
-            // duration shown in their lore when consumed.
-            nbt.CustomPotionEffects = [{
-                Id: getNumericalId(effectStrId),
-                Amplifier: amplifier,
-                Duration: finalDuration
-            }];
-            updatePotionLore(nbt, finalDuration, false);
-
-            player.potionEffects.add(effectStrId, finalDuration, amplifier, false, false);
-        }
-    } else {
-        if (player.persistentData.potionOffhandTicks) {
-            player.persistentData.potionOffhandTicks = 0;
-        }
-    }
-});
+    applyOffhandGrowth(nbt, effectStrId, held + ticks);
+}
 
 BlockEvents.rightClicked('minecraft:brewing_stand', event => {
   event.cancel()

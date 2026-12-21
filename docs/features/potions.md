@@ -44,7 +44,14 @@ Every pack potion carries:
 | `CustomPotionEffects`, `CustomPotionColor`, `display` | Vanilla effect list (raw: 20-tick placeholder), colour, name and lore. |
 | `IsFermenting` | Set on fermented potions. `1b` (byte) from 2026-12-20; older ones hold another numeric type. The script only tests truthiness; the Act I ferment quest matches `{IsFermenting:1b}`. |
 | `IsInstantPotion` | 1 for Healing, Saturation and Harming. |
+| `OffhandTicks` | Ticks held in the offhand, 0–6000 (see Offhand growth). |
 | `BaseDuration`, `CurrentDuration` | Ticks: `baseDuration` × 20 × tier multiplier (1, 1.333, 2); current = stored duration after offhand growth. |
+
+### Offhand growth
+
+`PlayerEvents.tick` calls `growOffhandPotion(player, 20)` once a second. If the offhand holds a fermented, non-instant pack potion, its `OffhandTicks` rises by 20, capped at `OFFHAND_GROWTH_TICKS`, and `applyOffhandGrowth` rewrites `CurrentDuration`, `CustomPotionEffects` (what vanilla applies on drinking or throwing) and the lore to `BaseDuration × min(2, 1 + OffhandTicks / 6000)`. Once a stack is at the cap it isn't rewritten again (no re-equip bob). Holding a potion gives no effect.
+
+Progress is stored per stack, so swapping potions can't carry growth over and a grown potion keeps its growth. Stacks grown before the cap (up to ×13, from the old per-player timer) are clamped to ×2: when held, or on right-click (`ItemEvents.rightClicked` runs before `Item.use`). The old per-player key `potionOffhandTicks` in persistent data is removed on the next tick.
 
 Numbers written from JS land as doubles (`PotionTier:1.0d`); vanilla reads them with `getInt`, and the script reads them with `nbtNum`.
 
@@ -54,11 +61,15 @@ Numbers written from JS land as doubles (`PotionTier:1.0d`); vanilla reads them 
 | --- | --- | --- | --- |
 | `POTION_CONFIG.<effect>.tier` / `.tuning` | `kubejs/server_scripts/potions.js` | per effect | Raw recipe catalyst and tuning item |
 | `POTION_CONFIG.<effect>.baseDuration` | `kubejs/server_scripts/potions.js` | 180 s | Tier I duration in seconds |
+| `OFFHAND_GROWTH_TICKS` | `kubejs/server_scripts/potions.js` | 6000 | Offhand ticks to reach the cap |
+| `OFFHAND_MAX_MULTIPLIER` | `kubejs/server_scripts/potions.js` | 2.0 | Duration cap as a multiple of `BaseDuration` |
 | `avaloria:potion_ferments` | `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json` | wart, brown mushroom | Items that ferment a stack |
 
 ## Changes
 
 - 2026-12-20 — Cheaper potions ([potions-cheaper](../todo/potions-cheaper.md)): Strong takes a gold ingot (was a diamond), Mighty a diamond (was netherite scrap), and the Paralysis, Harming, Decay and Creeping Shadow catalysts are diamonds (were netherite scrap). Fermenting moved from the smithing table (2 wart per potion) to a shapeless crafting recipe: a stack + 1 Nether Wart or Brown Mushroom ferments the whole stack. Fermented potions now store `IsFermenting:1b`. Tested headless (`./run-pack.sh --headless --world "New World" --keep-running`, joined after 86 s): `Loaded 9/9 KubeJS server scripts ... with 0 errors`, `Added 936 recipes, removed 224 recipes ... 0 failed recipes`; `/recipe give Developer avaloria:potions/ferment/splash_potion/minecraft/speed/2` unlocked it. A temporary probe command drove `avaloria:potions/ferment/potion/minecraft/speed/1` on a `TransientCraftingContainer` (16 raw Speed + 5 brown mushroom): `matches=true`, result `16x` with `IsFermenting:1b` (tag type 1), `getRemainingItems` empty, after the per-slot `removeItem` the potion slot was empty and the mushroom stack 4; a stack of 5 gave 5; a fermented potion + mushroom didn't match. Crafting through the GUI is not tested.
+
+- 2026-12-20 — Offhand: holding a fermented potion no longer gives its effect (it did, for splash and lingering potions too), and growth stops at ×2 after 5 minutes (it was uncapped, ×13 after an hour). Progress moved from a per-player timer to `OffhandTicks` on each stack; over-grown stacks are clamped when held or used. The tick body is `growOffhandPotion` so it can be driven directly. Tested headless: the hidden client doesn't tick the player (`player.age` stayed 1, so `PlayerEvents.tick` never fires there); a temporary probe command called `growOffhandPotion` on a fermented Speed potion in the offhand: 1 step → `OffhandTicks` 20, duration 3612; 401 steps → 6000 and 7200 (lore 6:00), no active effects; a stack set to 13× was clamped to 7200. In-game holding is not tested.
 
 ## Gotchas
 
