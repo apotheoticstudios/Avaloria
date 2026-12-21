@@ -18,6 +18,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Changed:
 
+- potions: the potion quest moved from Act II to an optional Act I branch after the Ink Titan: Raw Potions, Splash and Lingering, Stronger Potions and Fermentation, each showing how to craft that stage.
 - potions: holding a fermented potion in your offhand no longer gives its effect. Its stored duration still grows, up to double after 5 minutes, then stops; each potion keeps its own growth. Potions grown past double are cut back to double.
 - potions: Strong upgrades take a Gold Ingot and Mighty upgrades a Diamond (were a Diamond and Netherite Scrap); the Paralysis, Harming, Decay and Creeping Shadow recipes take a Diamond instead of Netherite Scrap.
 - potions: fermenting moved to the crafting table: a stack of raw potions (up to 16) plus one Nether Wart or Brown Mushroom ferments the whole stack (was 2 Nether Wart per potion at a smithing table), so you can ferment before reaching the Nether.

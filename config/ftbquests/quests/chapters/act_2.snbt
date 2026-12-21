@@ -394,35 +394,6 @@
 			x: 5.5d
 			y: 4.0d
 		}
-		{
-			dependencies: ["432874174B22DA10"]
-			description: ["Once you start the &cfermentation&r process, put the stack of potions in your &noffhand&r to slowly increase the &aduration!&r"]
-			entity_vis_size: 1.0f
-			id: "431C8B0D36ED21B0"
-			subtitle: "Potions have been reworked!"
-			tasks: [
-				{
-					count: 16L
-					id: "4702DAD956C88EC9"
-					item: { Count: 16, id: "minecraft:nether_wart" }
-					type: "item"
-				}
-				{
-					count: 6L
-					id: "60FE908995614E9C"
-					item: {
-						Count: 6
-						id: "minecraft:potion"
-						tag: {
-							Potion: "minecraft:water"
-						}
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: -2.5d
-		}
 	]
 	title: "Act II"
 }

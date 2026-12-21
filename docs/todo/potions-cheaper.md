@@ -4,7 +4,7 @@ Make potions cheaper and explain how to make them earlier in the quest book.
 
 - **Feature:** `potions` (new; create `docs/features/potions.md`)
 - **Added:** 2026-11-28
-- **Progress:** 3/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 6/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -25,16 +25,19 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 
 - [x] Apply the new costs.
 - [x] Add JEI information pages that explain raw, upgrade, splash, lingering and ferment.
-- [ ] Move the potion quest `431C8B0D36ED21B0` from Act II to Act I or the prologue, and split it into short steps with the crafting layout.
+- [x] Move the potion quest `431C8B0D36ED21B0` from Act II to Act I or the prologue, and split it into short steps with the crafting layout.
 - [x] Update `kubejs/POTION_RECIPES.txt` to match.
-- [ ] `/reload`, craft one potion of each stage in game; headless smoke test.
-- [ ] Update feature doc, feature map, docs index and CHANGELOG.md.
+- [x] Headless smoke test: `/reload`, recipes, ferment probe, offhand probe, JEI log line, quest load and ferment task.
+- [ ] In game: craft one potion of each stage through the GUI (whole-stack ferment in a crafting table and the 2×2 grid, shift-click, full inventory), hold a fermented potion in the offhand (no effect, lore grows to ×2 and stops, swap keeps per-stack growth), look at the JEI pages (U/R on a raw potion, a fermented one, nether wart), and check that crafting a raw potion completes Raw Potions while water bottles don't.
+- [x] Update feature doc, feature map, docs index and CHANGELOG.md.
 
 ## Files
 
 - `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`
 - `config/ftbquests/quests/chapters/act_2.snbt`, `act_1.snbt`, `prologue.snbt`
-- `docs/features/potions.md`, `docs/features/kubejs.md`
+- `docs/features/potions.md`, `docs/features/kubejs.md`, `docs/features/jei-compat.md`, `docs/features/ftb-quests.md`
+- `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json`
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/PotionInfoJei.java`, `mod-src/avaloria/src/main/resources/assets/avaloria/lang/en_us.json`
 
 ## Notes
 
@@ -47,3 +50,4 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - 2026-12-20: Fermenting before the Nether: chose brown mushroom as a second ferment ingredient over a one-off quest reward of wart and soul sand, and over keeping fermenting Nether-only.
 - 2026-12-20: Offhand: found that the growth was uncapped (13× after an hour), saved onto the stack, and that the free effect applied to splash and lingering potions too.
 - 2026-12-20: Recommended answers accepted by the user.
+- 2026-12-20: Implemented in `potions.js`, `PotionInfoJei` and the Act I quests ([potions](../features/potions.md)). The hidden headless client doesn't tick the player, so `PlayerEvents.tick` never fires headlessly; the offhand logic was driven through `growOffhandPotion` from a temporary probe command instead. Only the in-game step is left.

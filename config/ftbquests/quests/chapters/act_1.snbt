@@ -645,6 +645,140 @@
 			x: 9.5d
 			y: 0.5d
 		}
+		{
+			dependencies: ["47E8009EB42D5D94"]
+			description: [
+				"Potions are &ecrafted&r, not brewed: brewing stands are disabled."
+				"Fill a crafting table like this:"
+				""
+				"&bW&r   &6C&r   &bW&r"
+				"&bW&r   &8-&r   &bW&r"
+				"&bW&r   &dT&r   &bW&r"
+				""
+				"&bW&r Water Bottle, &6C&r effect catalyst, &dT&r tuning ingredient, &8-&r empty."
+				"One craft gives &a6 raw potions&r. In JEI, press &eU&r on a catalyst (e.g. an Iron Ingot) to see what it makes."
+				""
+				"Raw potions can't be drunk yet: upgrade and convert them first, then ferment them."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					CustomPotionColor: 3407871
+				}
+			}
+			id: "704640B253291AF3"
+			optional: true
+			subtitle: "Brewing stands don't work here."
+			tasks: [{
+				id: "1FE52AD01FDBE9BD"
+				item: "minecraft:potion"
+				match_nbt: false
+				only_from_crafting: true
+				title: "Craft a raw potion"
+				type: "item"
+			}]
+			title: "Raw Potions"
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["704640B253291AF3"]
+			description: [
+				"Cook a &eraw&r potion to change how it's used:"
+				""
+				"&6Blast Furnace&r: raw potion → raw &aSplash&r potion"
+				"&6Smoker&r: raw Splash potion → raw &aLingering&r potion"
+				""
+				"Only raw potions convert, and the tier carries over. Convert before you ferment."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:splash_potion"
+				tag: {
+					CustomPotionColor: 3407871
+				}
+			}
+			id: "4CFD5C715836CF74"
+			optional: true
+			subtitle: "Throw it instead."
+			tasks: [{
+				id: "446E048313BF40C2"
+				item: "minecraft:splash_potion"
+				match_nbt: false
+				title: "Make a raw splash potion"
+				type: "item"
+			}]
+			title: "Splash and Lingering"
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4CFD5C715836CF74"]
+			description: [
+				"At a &6Smithing Table&r, combine two identical &eraw&r potions:"
+				""
+				"Potion + &6Gold Ingot&r + Potion → &cStrong&r (level II, lasts 1.33x)"
+				"Strong + &bDiamond&r + Strong → &6Mighty&r (level III, lasts 2x)"
+				""
+				"Splash and lingering potions upgrade the same way. Upgrade before you ferment."
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					CustomPotionColor: 16711680
+				}
+			}
+			id: "6923261A0CB5D3E1"
+			optional: true
+			subtitle: "Two become one."
+			tasks: [{
+				id: "761BF161DB533F08"
+				title: "Got it"
+				type: "checkmark"
+			}]
+			title: "Stronger Potions"
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6923261A0CB5D3E1"]
+			description: [
+				"Raw potions can't be used until fermented. At a crafting table, put a &estack of raw potions&r (up to 16) and &aone&r Nether Wart or Brown Mushroom anywhere in the grid:"
+				""
+				"16 raw potions + 1 Brown Mushroom → &d16 fermented potions&r"
+				""
+				"The whole stack ferments for one item. Fermenting locks the potion: no more upgrades or conversions."
+				""
+				"Hold a fermented potion in your &noffhand&r and its duration slowly grows, up to &adouble&r after 5 minutes. It gives no effect until you drink or throw it."
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:brown_mushroom"
+			id: "21FA2468DF3CA101"
+			optional: true
+			subtitle: "One mushroom, one stack."
+			tasks: [{
+				id: "64E766B27060B650"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						IsFermenting: 1b
+					}
+				}
+				match_nbt: true
+				title: "Ferment a potion"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Fermentation"
+			x: -2.0d
+			y: 8.5d
+		}
 	]
 	title: "Act I"
 }

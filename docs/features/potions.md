@@ -10,6 +10,7 @@ Potions are crafted, not brewed. A KubeJS script generates the recipes for every
 - `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json` — `avaloria:potion_ferments` (Nether Wart, Brown Mushroom)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/PotionInfoJei.java` — JEI information pages ([jei-compat](jei-compat.md) module)
 - `mod-src/avaloria/src/main/resources/assets/avaloria/lang/en_us.json` — page text, `jei.avaloria.potion.<page>.<n>`
+- `config/ftbquests/quests/chapters/act_1.snbt` — optional potion quest branch under the Ink Titan ([ftb-quests](ftb-quests.md#potion-branch-act-i))
 
 ## How it works
 
@@ -47,6 +48,10 @@ A fermented potion doesn't match any ferment recipe (the raw ingredient is `stro
 | FERMENT | fermented potions (only this page) and the items in `#avaloria:potion_ferments` |
 
 Each page is a list of `Component.translatable("jei.avaloria.potion.<page>.<n>")`, one per paragraph. It logs `[Potions] JEI: info pages on <n> potion stacks (...)`. A fermented potion whose duration grew in the offhand has a different JEI key and shows no page.
+
+### Quests
+
+An optional Act I branch after the Ink Titan walks through raw potions, splash and lingering, upgrades and fermenting, with the crafting layouts. Details and IDs in [ftb-quests](ftb-quests.md#potion-branch-act-i).
 
 ### NBT keys
 
@@ -86,6 +91,7 @@ Numbers written from JS land as doubles (`PotionTier:1.0d`); vanilla reads them 
 
 - 2026-12-20 — Offhand: holding a fermented potion no longer gives its effect (it did, for splash and lingering potions too), and growth stops at ×2 after 5 minutes (it was uncapped, ×13 after an hour). Progress moved from a per-player timer to `OffhandTicks` on each stack; over-grown stacks are clamped when held or used. The tick body is `growOffhandPotion` so it can be driven directly. Tested headless: the hidden client doesn't tick the player (`player.age` stayed 1, so `PlayerEvents.tick` never fires there); a temporary probe command called `growOffhandPotion` on a fermented Speed potion in the offhand: 1 step → `OffhandTicks` 20, duration 3612; 401 steps → 6000 and 7200 (lore 6:00), no active effects; a stack set to 13× was clamped to 7200. In-game holding is not tested.
 - 2026-12-20 — JEI information pages for raw, upgrade, splash, lingering and ferment (`PotionInfoJei`). `./gradlew build` (JDK 17) passed. Tested headless (`./run-pack.sh --headless --world "New World" --keep-running`, joined after 76 s): `avaloria:jei: 3 module(s): [FoundryTransfer, ScrappingJei, PotionInfoJei]` and `[Potions] JEI: info pages on 576 potion stacks ([RAW=32, UPGRADE=192, SPLASH=96, LINGERING=96, FERMENT=290])`, no errors from the module. The pages themselves were not looked at (needs a visible client).
+- 2026-12-20 — Quests: the Act II quest `431C8B0D36ED21B0` (wart and water bottles, offhand text) became an optional four-quest Act I branch after the Ink Titan; the Fermentation task matches `{IsFermenting:1b}`, verified headless (see [ftb-quests](ftb-quests.md) Changes).
 
 ## Gotchas
 
