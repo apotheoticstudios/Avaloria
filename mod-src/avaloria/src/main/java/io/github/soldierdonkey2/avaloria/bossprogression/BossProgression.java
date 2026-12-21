@@ -22,6 +22,16 @@ public final class BossProgression {
         bus.addListener(SpawnFilter::onFinalizeSpawn);
         bus.addListener(SpawnFilter::onJoinLevel);
         bus.addListener(KillRecords::onLivingDeath);
+        bus.addListener(BossBars::onJoinLevel);
+        bus.addListener(BossBars::onLivingDeath);
+        bus.addListener(BossBars::onServerTick);
+        bus.addListener(BossBars::onServerStarted);
+        bus.addListener(BossBars::onServerStopped);
+        bus.addListener(TickScheduler::onServerTick);
+        bus.addListener(TickScheduler::onServerStopped);
+        bus.addListener(AmbushManager::onServerTick);
+        bus.addListener(AmbushManager::onRightClickItem);
+        bus.addListener(BossCommands::onRegisterCommands);
         bus.addListener(KubeJsRecordMigration::onServerStarted);
         bus.addListener(KubeJsRecordMigration::onPlayerLoggedIn);
     }

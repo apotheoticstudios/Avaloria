@@ -25,8 +25,8 @@ Paths are repo-relative. `DP/` = `datapacks/`, `RP/` = `resourcepacks/` (both lo
 | compat | `RP/avaloria_compat/` | Client asset fixes, and a `pack.mcmeta` filter that hides broken models. |
 | kubejs | `kubejs/startup_scripts/`, `kubejs/server_scripts/`, `kubejs/client_scripts/` | Potion stacking, scrap items, armor tiers, potion and misc recipes, durability, boss progression (`boss_progression/`), JEI hiding. |
 | kubejs | `kubejs/data/`, `kubejs/assets/` | Biome modifiers, spawn and structure biome tags, placed features, structure sets, `stellarity` functions, Curios slots; leather armor textures. |
-| boss-progression | `mod-src/avaloria/.../bossprogression/` (Java, in the core mod), `DP/avaloria_core/` (pack files `pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`; data in `data/avaloria/`) | Boss spawn filter, managed spawner, kill record advancements, data loaders. Being moved from the scripts below. |
-| boss-progression | `kubejs/server_scripts/boss_progression/boss_filter.js`, `beast_summoning.js` | Bad Omen ambushes, Ink Membrane, beast pit summons, Ignivorus ritual, `/checkbiometags`, `global.spawnCustomBoss`. Being moved to the core mod. |
+| boss-progression | `mod-src/avaloria/.../bossprogression/` (Java, in the core mod), `DP/avaloria_core/` (pack files `pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`; data in `data/avaloria/`) | Boss spawn filter, managed spawner, kill record advancements, Bad Omen ambushes, boss bars, Ink Membrane, `/avaloria ambush`, data loaders. |
+| boss-progression | `kubejs/server_scripts/boss_progression/beast_summoning.js` | Beast pit summons, Ignivorus ritual, `/checkbiometags`, `global.spawnCustomBoss`. Being moved to the core mod. |
 | structure-biome-compat | `python/worldgen/generate_structure_biome_compat.py`, `kubejs/structure_biome_compat_manifest.json` | Generates biome tags and structure overrides in `kubejs/data/` so structures follow Biome Replacer's swaps. |
 | ftb-quests | `config/ftbquests/quests/`, `defaultconfigs/ftbquests/`, `defaultconfigs/ftblibrary/`, `defaultconfigs/ftbxmodcompat/` | Quest book. _todo_ doc. |
 

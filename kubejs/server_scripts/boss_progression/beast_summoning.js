@@ -1,3 +1,46 @@
+// Kept here until the beast pit moves to the core mod (docs/features/boss-progression.md);
+// the core mod's ManagedSpawner does the same for ambushes.
+const BossMob = Java.loadClass('net.minecraft.world.entity.Mob');
+const BossSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType');
+
+/**
+ * Custom function to spawn a restricted boss safely.
+ */
+global.spawnCustomBoss = (level, entityId, x, y, z) => {
+    console.log(`[BossSystem] Spawning custom managed boss: ${entityId} at [${Math.floor(x)}, ${Math.floor(y)}, ${Math.floor(z)}]`);
+    let entity = level.createEntity(entityId);
+    if (entity) {
+        entity.setPosition(x, y, z);
+        entity.persistentData.putBoolean('allow_boss_spawn', true);
+
+        // Modded mobs such as Skyvern build their body segments and combat data here.
+        // createEntity().spawn() skips this initialization entirely.
+        if (entity instanceof BossMob) {
+            try {
+                entity.finalizeSpawn(
+                    level,
+                    level.getCurrentDifficultyAt(entity.blockPosition()),
+                    BossSpawnType.EVENT,
+                    null,
+                    null
+                );
+            } catch (error) {
+                console.error(`[BossSystem] Failed to initialize ${entityId}: ${error}`);
+                return null;
+            }
+        }
+
+        if (level.addFreshEntity(entity)) {
+            return entity;
+        }
+
+        console.error(`[BossSystem] Failed to add initialized entity to the level: ${entityId}`);
+        return null;
+    }
+    console.error(`[BossSystem] Failed to create entity object for: ${entityId}`);
+    return null;
+};
+
 // --- CONFIGURATION ARRAY SCAFFOLD ---
 const BEAST_SUMMONS = [
     {

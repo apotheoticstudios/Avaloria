@@ -4,7 +4,7 @@ Move `boss_filter.js` and `beast_summoning.js` into the core mod and delete both
 
 - **Feature:** `boss-progression` (new; create `docs/features/boss-progression.md`)
 - **Added:** 2026-11-29
-- **Progress:** 3/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 4/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -36,7 +36,7 @@ Settled on 2026-11-29. Change them here if the plan changes.
 - [x] Record what both scripts do in the feature doc: spawn filter, banned and ritual-only bosses, Luminous unlock check, ambush selection, countdown and boss bars, Ink Membrane, beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
 - [x] Core mod: define the datapack JSON under `datapacks/avaloria_core/data/avaloria/`: `ambushes/`, `beast_summons/`, `boss_restrictions.json` and `ambush_settings.json`.
 - [x] Core mod: port the spawn filter and custom boss spawning (today `global.spawnCustomBoss`). Block every natural spawn of rare Luminous variants, and always allow their spawn eggs and `/summon`.
-- [ ] Core mod: store ambush and beast kill records as hidden advancements, and port selection, countdown, boss bars and the Ink Membrane.
+- [x] Core mod: store ambush and beast kill records as hidden advancements, and port selection, countdown, boss bars and the Ink Membrane.
 - [ ] Core mod: port beast pit summoning, the Ignivorus ritual and `/checkbiometags`.
 - [ ] Keep existing worlds working: on join, turn `grid_prereq_killed_*` and `beasts_killed` from the server's KubeJS data into advancements (not Ignathos), and keep bosses already summoned working.
 - [ ] Delete both scripts and check that `ending.js` and `boss_crafting.js` still work.

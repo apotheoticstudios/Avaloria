@@ -10,16 +10,19 @@ Controls how bosses enter the world: blocks their natural spawns, starts Bad Ome
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KillRecords.java`: kill credit and record lookups.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/SpawnFilter.java`: the spawn filter.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/ManagedSpawner.java`: spawns a boss past the filter (was `global.spawnCustomBoss`).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/AmbushManager.java`: ambush check, countdown and spawn; Ink Membrane.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossBars.java`: boss health bars.
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/TickScheduler.java`: delayed tasks (countdowns).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/BossCommands.java`: `/avaloria ambush <player> [now]`.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossprogression/KubeJsRecordMigration.java`: imports the old KubeJS kill records.
 - `datapacks/avaloria_core/data/avaloria/ambushes/*.json`, `beast_summons/*.json`, `boss_restrictions.json`, `ambush_settings.json`: the lists and numbers below.
 - `datapacks/avaloria_core/data/avaloria/advancements/beat_*.json`: hidden kill record advancements.
 - `datapacks/avaloria_core/pack.mcmeta`, `pack.properties`, `README.md`, `CHANGELOG.md`: the pack.
-- `kubejs/server_scripts/boss_progression/boss_filter.js`: spawn filter, managed spawner (`global.spawnCustomBoss`), kill records, ambushes, ambush boss bars, Ink Membrane.
-- `kubejs/server_scripts/boss_progression/beast_summoning.js`: beast pit summons, the Ignivorus ritual, beast boss bars and kill records, `/checkbiometags`.
+- `kubejs/server_scripts/boss_progression/beast_summoning.js`: `global.spawnCustomBoss` (moved here from the deleted `boss_filter.js`), beast pit summons, the Ignivorus ritual, beast boss bars and kill records, `/checkbiometags`.
 
 ## How it works
 
-The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records, the migration and the spawn filter (core mod). Ambushes and the beast pit still run in the scripts.
+The sections below describe the behaviour as the scripts implement it; message strings are exact. The port keeps it unchanged except where a section says otherwise. Ported so far: data, kill records, the migration, the spawn filter, ambushes and the Ink Membrane (core mod). The beast pit still runs in `beast_summoning.js`.
 
 ### Data (core mod)
 
@@ -83,17 +86,19 @@ Stored in the server's KubeJS persistent data (`<world>/kubejs_persistent_data.n
 
 ### Ambushes
 
+Core mod: `AmbushManager`, same steps and messages, with the numbers from `ambush_settings.json` and the prerequisites as advancement IDs (`requires`). "Hasn't killed" means no kill record for the boss's entity type. The countdown runs on `TickScheduler`. `/avaloria ambush <player>` (permission 2) runs the check for one player at once and says why nothing happened; `now` skips the countdown. Script behaviour:
+
 1. Every 2400 server ticks, each player who is alive, not a spectator and has `minecraft:bad_omen` is checked.
 2. A boss qualifies when the player has every prerequisite kill and the biome at the player matches (exact ID, or a tag when the rule starts with `#`).
 3. Candidates are the qualifying bosses the player hasn't killed, or all qualifying bosses when there are none. The highest stage among them is chosen; with chance 0.10 the lower stages are chosen instead (if any). Then one boss is picked at random.
 4. Placement: the player's block centre at the player's Y. Skyvern: `y = min(maxBuildHeight - 8, max(canopy + 12, playerY + 24))`, canopy from the `MOTION_BLOCKING` heightmap. If `y < canopy + 4` (only when the ceiling cuts it off), yellow chat `Skyvern needs room above the canopy. Move to a lower clearing and try again.` and Bad Omen is kept.
 5. Countdown: a boss bar `INCOMING: <PATH IN CAPS, _ as spaces>` in the boss's colour, full at 5, shown to that player only, and red chat `Something ancient stirs in the area... Spawning in 5 seconds!`. Every 20 ticks it aborts silently (bar removed) if the player is offline, dead, a spectator, lost Bad Omen, changed dimension, or is more than 64 blocks away horizontally from the target. Otherwise the bar counts down with yellow chat `Spawning in N...`.
 6. At 0 the boss is spawned by the managed spawner. On success: Bad Omen removed, visual-only lightning, `entity.wither.spawn` (hostile, volume 1, pitch 1) to players within 64, ForgeData `IsGridAmbushBoss`, `GridBossBarId` (`grid_bar_<uuid with _>`), `GridBossBarColor`, `GridBossBarName`, and a health bar (boss colour, progress style). On failure: yellow `The ambush failed to start. Bad Omen is still active.`
-7. Bar upkeep: every 10 level ticks, each tagged boss's bar shows its health and is shown to players within 64 blocks (3D). The bar is removed when the boss dies or is removed. Bars are vanilla `/bossbar` custom bars, saved in `level.dat`.
+7. Core mod: bars are `ServerBossEvent`s kept by `BossBars`, keyed by entity UUID and not saved. A boss loaded from disk with `IsGridAmbushBoss` gets its bar back from `GridBossBarName` and `GridBossBarColor`; a bar is dropped when its boss dies, is removed or unloads. Every 10 server ticks each bar shows `ceil(health) / ceil(max health)` to players in the same dimension within `boss_bar_range`. At server start the old `/bossbar` bars `grid_bar_*` and `ambush_warn_*` are deleted. Script: bar upkeep every 10 level ticks, each tagged boss's bar shows its health and is shown to players within 64 blocks (3D). The bar is removed when the boss dies or is removed. Bars are vanilla `/bossbar` custom bars, saved in `level.dat`.
 
 ### Ink Membrane
 
-Right-clicking `theinkarena:ink_membrane`: with Bad Omen already active, yellow `Bad Omen is already active. Save this membrane for the next ambush.` Otherwise Bad Omen for 7200 ticks (amplifier 0, visible), one membrane used up (not in creative), `entity.evoker.prepare_wololo` (volume 1, pitch 0.6, played through `Player.playSound`, so other players hear it), dark red `The membrane dissolves... A terrible curse settles over you.` The click always succeeds.
+Core mod: `AmbushManager.onRightClickItem` (`PlayerInteractEvent.RightClickItem`, server side), unchanged, Bad Omen length from `bad_omen_ticks`. Right-clicking `theinkarena:ink_membrane`: with Bad Omen already active, yellow `Bad Omen is already active. Save this membrane for the next ambush.` Otherwise Bad Omen for 7200 ticks (amplifier 0, visible), one membrane used up (not in creative), `entity.evoker.prepare_wololo` (volume 1, pitch 0.6, played through `Player.playSound`, so other players hear it), dark red `The membrane dissolves... A terrible curse settles over you.` The click always succeeds.
 
 ### Beast pit
 
@@ -148,6 +153,7 @@ The scripts still use their own constants until their part is ported.
 
 ## Changes
 
+- 2026-12-20: Core mod: ambushes, ambush boss bars and the Ink Membrane; `boss_filter.js` deleted (`global.spawnCustomBoss` moved to `beast_summoning.js` for the beast pit; the script's `grid_prereq_killed_*` writes are gone, the advancements replace them). Tested headless with `--keep-running` and `--send` (the hidden client kept the server ticking): pass, joined after 48 s. With Bad Omen, `beat_ink_titan` and the biome around the player set to `minecraft:swamp` (`/fillbiome`): `/avaloria ambush Developer now` spawned a Guzzler with ForgeData `IsGridAmbushBoss`, `GridBossBarId`, `GridBossBarColor: "green"`, `GridBossBarName: "GUZZLER"` and removed Bad Omen; `/avaloria ambush Developer` spawned one after the 5 s countdown; the timed 2400-tick check spawned a third without a command. Before that, the command reported no Bad Omen, then no matching biome. Killing one with `/damage ... by Developer` granted `beat_guzzler`. 805 ERROR lines after 3 minutes running, the extra ones `Hanging entity at invalid position` from chunk generation. Not tested headless: the Ink Membrane (needs a right-click), how the bars and chat look, and the countdown abort.
 - 2026-12-20: Core mod: spawn filter and managed spawner; removed from `boss_filter.js` (the script keeps `global.spawnCustomBoss` for its ambushes and the beast pit). Rare Luminous variants no longer spawn naturally; their eggs and `/summon` always work. Tested headless: pass, joined after 58 s. `/summon` counted with `execute if entity`: `luminous_beasts:yeti` with `{}` and without NBT blocked, allowed after `/advancement grant ... avaloria:beat_arid_yeti`; `opposing_force:guzzler` blocked with `{}`, allowed without; `luminous_beasts:arid_yeti` blocked with `{}`, allowed without (`Allowed luminous_beasts:arid_yeti from COMMAND`). Natural spawns need ticking and weren't tested. 764 ERROR lines.
 - 2026-12-20: Core mod: datapack `datapacks/avaloria_core/` (9 ambushes, 14 beast summons, restrictions, settings, 26 kill record advancements), loaders, criterion `avaloria:boss_killed`, kill credit and the migration of old KubeJS records. The scripts still run everything else and keep writing their own records. Tested headless (`./run-pack.sh --headless --world "New World"`): pass, joined after 160 s, log shows `Loaded 9 ambushes`, `Loaded 14 beast_summons` and both single files; with a fake `kubejs_persistent_data.nbt` (Guzzler and Ignathos grid records, a scarecrow `beasts_killed` entry) the player got `avaloria:beat_guzzler` and `avaloria:beat_the_scarecrow` but not `beat_ignathos`; `/summon` a Skyvern plus `/damage ... by Developer` granted `avaloria:beat_skyvern`. 764 ERROR lines, none from the change.
 - 2026-12-20: Recorded what `boss_filter.js` and `beast_summoning.js` do, before porting them to the core mod. Read from code; not run.
