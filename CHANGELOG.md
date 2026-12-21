@@ -10,6 +10,7 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Fixes:
 
+- kubejs: the Axolotl, Gatesentry, Plague Doctor and Swampland Folks armor recipes now ask for Axolotl Iron and Treated Leather; a typo had left those slots empty, so the pieces were far too cheap (the Axolotl helmet took one Flowering Azalea).
 - boss-progression: `/checkbiometags id <biome>` accepts IDs like `minecraft:swamp` and lists their tags; it used to fail or report no tags.
 
 ### Changed:

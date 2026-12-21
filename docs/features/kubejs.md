@@ -27,6 +27,7 @@ The tunables are constants at the top of the scripts (`SYSTEM_CONFIG` in `armor.
 
 ## Changes
 
+- 2026-12-20: `armor.js` used two item IDs that don't exist, `lowlands_clothing:axolotl_iron` (real: `axolotliron`) and `lowlands_clothing:treated_leather` (real: `treatedleather`). KubeJS turned them into empty ingredients, so the axolotl, gatesentry, plague doctor and swampland folks recipes needed fewer items (the axolotl helmet just one flowering azalea). Fixed the IDs. Found by the scrapping break-even check ([scrapping](scrapping.md)), which flagged the axolotl and gatesentry helmets; after the fix it flags nothing. Checked all 91 item IDs in `armor.js` against the live registry (`/clear @p <id> 0` through run-pack `--send`): only `philipsruins:broken_bone` (bone chestplate gem, mod not installed) is still unknown, left as is. Tested with `/reload` in a headless game (`./run-pack.sh --headless --world "New World" --keep-running`): no KubeJS errors.
 - 2026-11-28: Documented when the repo moved to the modpack template layout. No files changed.
 
 ## Gotchas
