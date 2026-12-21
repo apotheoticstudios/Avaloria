@@ -4,7 +4,7 @@ Stop Foolish boss structures generating in the overworld, and remove the empty d
 
 - **Feature:** `structure-limits` (new; create `docs/features/structure-limits.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/7 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 1/7 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -15,9 +15,11 @@ Settled on 2026-12-20. Change them here if the plan changes.
 | Which Foolish structures | Only the eight quest-boss structures, allowed only in `foolish:stellar_hollow`: `foolish:scarlant_colony`, `plateau_garden`, `sacilite_palace`, `archaic_library`, `thunder_tower`, `ashen_temple`, `kappa_kolosseum`, `abandoned_bunker`. No other structure holds those bosses; minor ones (`sacilic_den`, `rattling_arena`, ...) stay. Never list overworld-native ones (`wendigo_ritual`, `explorers_house`, `stellar_portal_structure`, ...). |
 | Dragon nests | Set `ignivorusSpawningEnabled` and `varasuchusSpawningEnabled` to `false` (removes both roosts everywhere, Stellar Hollow included). Delete `kubejs/data/saintsdragons/tags/worldgen/biome/has_igni_roost.json` and the two roost entries in `config/structurify.json`. Keep `ivy_house` and `draconian_nucleus`. The ambush and ritual still spawn their dragons through `ManagedSpawner`. |
 | Hook | Inferred: filter `ChunkGeneratorStructureState.possibleStructureSets` per dimension from a `ServerLevel.<init>` mixin, using an allowlist in `datapacks/avaloria_core/data/avaloria/structure_limits.json` (`only_in`). `/locate` and Explorer's Compass then report not found. Changes need a restart (mirrors saintsdragons' `ChunkGeneratorStructureStateMixin`). |
+| Reading the list | Inferred: read `avaloria:structure_limits.json` from `server.getResourceManager()` when each level is built, not through a reload listener, so `/reload` can't suggest it applied (mirrors `BossData.SingleFileLoader`: top pack wins, missing or broken = no limits). |
+| Hook point | Inferred: `@Redirect` of the `ensureStructuresGenerated()` call in `ServerLevel.<init>` instead of `@Inject`, because Forge's Mixin 0.8.5 refuses non-RETURN injects in constructors (found in the headless test). |
 ## Steps
 
-- [ ] Core mod: block listed structures in listed dimensions, from a JSON list in `datapacks/avaloria_core/`.
+- [x] Core mod: block listed structures in listed dimensions, from a JSON list in `datapacks/avaloria_core/`.
 - [ ] Remove the `foolish:ashen_temple` and `foolish:kappa_kolosseum` biome overrides from `config/structurify.json`.
 - [ ] Set `ignivorusSpawningEnabled` and `varasuchusSpawningEnabled` to `false` in `config/saintsdragons/server/spawning.toml`. Confirm the Varasuchus ambush and the Ignivorus ritual still spawn their dragons.
 - [ ] Check that no recipe or quest needs loot or blocks found only in a removed nest.

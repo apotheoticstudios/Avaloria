@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.soldierdonkey2.avaloria.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "avaloria.refmap.json",
+  "mixins": [
+    "ChunkGeneratorStructureStateAccessor",
+    "ServerLevelMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

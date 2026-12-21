@@ -1,0 +1,28 @@
+{
+  "only_in": {
+    "foolish:abandoned_bunker": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:archaic_library": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:ashen_temple": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:kappa_kolosseum": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:plateau_garden": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:sacilite_palace": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:scarlant_colony": [
+      "foolish:stellar_hollow"
+    ],
+    "foolish:thunder_tower": [
+      "foolish:stellar_hollow"
+    ]
+  }
+}
