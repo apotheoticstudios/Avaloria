@@ -4,7 +4,7 @@ Rebalance item stats with The Config of Alexandria, our own item and mob config 
 
 - **Feature:** `item-stats` (new; create `docs/features/item-stats.md`)
 - **Added:** 2026-11-28
-- **Progress:** 3/8 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 4/8 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -30,7 +30,7 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 - [x] Add The Config of Alexandria (CurseForge project `1744424`) in the CurseForge app, latest 1.20.1 file. Run `./fetch.sh --generate` and commit `mods.json`.
 - [x] Generate the files: launch a world, `/reload` (so KubeJS changes are in effect), `/alexandria regenerate`, `/alexandria regenerate tags`.
 - [x] Decide what git tracks under `config/the_config_of_alexandria/`: `items/`, `entities/`, `settings/` and `.cache/` (its README says to ship `.cache/`); ignore `backups/`. Fill in `settings/dev_team.json`.
-- [ ] Write the stat target table in the feature doc.
+- [x] Write the stat target table in the feature doc.
 - [ ] Apply armor stats.
 - [ ] Apply weapon, tool and Curios stats.
 - [ ] `/alexandria reload` and `/alexandria verify`; check tooltips in game; headless smoke test.
