@@ -6,14 +6,18 @@ Make it clear how many minibosses each stage needs, and make the quest book and 
 - **Added:** 2026-11-28
 - **Progress:** 0/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
-## Open questions
+## Decisions
 
-- **Act I beasts.** The book requires one of nine beasts before Volitans; the ambush script requires only Skyvern. Recommended: make the script require any one beast too. Alternative: mark the beasts optional.
-- **Side beasts.** Soul Furnace and Warped Mushlin King unlock nothing. Recommended: keep them and mark them optional.
-- **Act III proof items.** The Starforge accepts one stone or weapon per region, but each quest asks for one specific stone. Recommended: let each quest accept any item the Starforge accepts.
-- **Leivekilth.** It is in the ambush list (after `foolish:end_knight`) with no quest. Recommended: add optional End Knight and Leivekilth quests.
-- **Counts.** Recommended: keep the current counts listed in Notes.
+Settled on 2026-12-20. Change them here if the plan changes. Ambush gates now live in `datapacks/avaloria_core/data/avaloria/ambushes/*.json` (the port removed `boss_filter.js`).
 
+| Topic | Decision |
+| --- | --- |
+| Act I beasts | The Volitans ambush also needs 1 of the 9 Act I Luminous beasts: add an optional `requires_any` (`{"count": 1, "of": [...]}`) to the `Ambush` codec and `AmbushManager`, used in `volitans.json` with the nine `avaloria:beat_<beast>` advancements. Quest `6EA6A2BBB9187EDF` uses `min_required_dependencies: 1`. |
+| Nether gate | Keep 1 of 2 dragons: `ignathos.json` gets `requires_any` over `avaloria:beat_raevyx` and `avaloria:beat_varasuchus` (count 1); the Nether quest `432874174B22DA10` subtitle says "Requires 1 of 2 dragons: Raevyx or Varasuchus." |
+| Side beasts | Soul Furnace `4B8C3A106EF06E5D` and Warped Mushlin King `426100535F0325FF` stay, with `optional: true` and "Optional: unlocks nothing." |
+| Act III proof items | Datapack only: 8 item tags `avaloria:starforge/<region>` listing what the Starforge accepts per slot (`StarforgeItemFilteringProcedure`), 8 hidden advancements (`minecraft:inventory_changed` with the tag), and the 8 item tasks become advancement tasks with the stone as icon. The quest text also says the boss weapons and charms count. |
+| Leivekilth | `leivekilth.json` requires `avaloria:beat_astralis` at stage 6 (End Knight is unreachable because BBV redirects the End). Add an optional Act IV quest after Astralis `1EA046F5540281D0`, with the cold_waters biome list and "Optional: not needed for Azazel." No End Knight quest. |
+| Counts | Keep: Volitans 1 of 9 beasts, Nether 1 of 2 dragons, Ignathos 2 of 2 beasts, Starforge 8 of 8, Azazel 2 of 2. |
 ## Steps
 
 - [ ] Confirm the counts per stage.
@@ -41,3 +45,6 @@ Make it clear how many minibosses each stage needs, and make the quest book and 
 | Optional, not marked | Soul Furnace, Warped Mushlin King | none |
 | Act III, before Astralis | all 8 Stellar Hollow bosses (the Starforge needs one item per region) | n/a |
 | Act IV, before Azazel | Rakoth and Skrythe | both unlock after Astralis |
+- 2026-12-20: Act III proof items: chose datapack tags plus advancement tasks over keeping stone-only tasks with a text note (quest and Starforge still disagree) and installing FTB Filter System (new mod, support unverified). The text also explains that weapons count.
+- 2026-12-20: Leivekilth: chose unlocking after Astralis with an optional quest over optional End Knight and Leivekilth quests (both uncompletable while End Knight is unreachable) and making the vanilla End reachable (out of scope). End Knight being unreachable is inferred from code; confirm in game.
+- 2026-12-20: An OR advancement for "1 of N" was rejected: `KillRecords.hasKilled` indexes every criterion per entity, so it would mark every beast as killed.
