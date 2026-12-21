@@ -4,7 +4,7 @@ Use the core mod to remove surprise damage immunities and damage caps from bosse
 
 - **Feature:** `boss-balance` (new; create `docs/features/boss-balance.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 2/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -60,8 +60,8 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 
 ## Steps
 
-- [ ] Finish the audit below for every boss in the questline and ambush list, including event handlers and rare variants. Record it in the feature doc, with each attack and any attacks that match rules can't tell apart.
-- [ ] Add mixin support to the core mod. An override that returns `false` from `hurt` never reaches Forge's damage events.
+- [x] Finish the audit below for every boss in the questline and ambush list, including event handlers and rare variants. Record it in the feature doc, with each attack and any attacks that match rules can't tell apart.
+- [x] Add mixin support to the core mod. An override that returns `false` from `hurt` never reaches Forge's damage events.
 - [ ] Remove immunities to player-dealt damage types (wild dragons only for `saintsdragons`). Keep terrain protections.
 - [ ] Remove random dodges and the attack invulnerability listed under Timed invulnerability (wild `saintsdragons`, both Azazel forms, Monster Expansion). Keep guards, other visible mechanics with counterplay and the Azazel scenes. Remove the Azazel shield stun heal.
 - [ ] Mixin Monster Expansion's `applyQueuedDamage` so every queued hit applies, and remove its projectile immunity while stuck.
@@ -125,3 +125,6 @@ Draft starting values, not play-tested. Strongest hit is damage before the playe
 - 2026-11-29: The Ink Titan became a miniboss (60 health, 2 armor, hit 6) and the Blot took the stage 1 values (100 health, 2 armor, hit 8).
 - 2026-12-20: Monster Expansion effects: chose harmful effects from any source over only player-sourced harmful effects (needs an `addEffect` hook, unclear cloud sources) and allowing every effect (buffs could help the boss).
 - 2026-12-20: Answers to the implementation planner's questions; the plan itself is in the orchestrator scratchpad (`plans/boss-balance-rebalance.md`), including a self-damage guard (a boss ignores its own damage, sourceless explosions and non-player lightning).
+- 2026-12-21: Step 2 (mixin support) was already done by the core mod for structure-limits (`avaloria.mixins.json`, see `docs/features/core.md` "Mixins"); ticked without further work.
+- 2026-12-21: Inferred: every tuned boss whose entity type is `fireImmune` (Guzzler, both Azazels, the four Monster Expansion bosses, the Luminous Nether executioners and furnaces) loses that flag but keeps lava and hot-floor immunity, and lava doesn't set it alight. Fire a player causes burns it. Mirrors the "Own lava and fire" decision for the Azazels and Ignivorus, which the plan's fire-immunity list left out for the Monster Expansion and Luminous Nether bosses.
+- 2026-12-21: Inferred: Volitans's ultimate (24, hardcoded) scales by the ordinary-melee ratio (0.8 → 19.2), like the other Volitans attacks; only burrow (12) and Raevyx's dive impact (at most 14) get their own values, as decided.

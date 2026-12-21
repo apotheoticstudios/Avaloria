@@ -22,6 +22,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | potions | [features/potions.md](features/potions.md) | `kubejs/server_scripts/potions.js`, `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json` |
 | boss-progression | [features/boss-progression.md](features/boss-progression.md) | `mod-src/avaloria/.../bossprogression/`, `datapacks/avaloria_core/` |
 | boss-credit | [features/boss-credit.md](features/boss-credit.md) | `mod-src/avaloria/.../bossprogression/BossCredit.java`, `datapacks/avaloria_core/data/avaloria/boss_credit.json` |
+| boss-balance | [features/boss-balance.md](features/boss-balance.md) | `mod-src/avaloria/.../bossbalance/`, `datapacks/avaloria_core/data/avaloria/boss_tuning/` |
 | dimension-locks | [features/dimension-locks.md](features/dimension-locks.md) | `mod-src/avaloria/.../dimensionlocks/`, `datapacks/avaloria_core/data/avaloria/dimension_locks/` |
 | boss-guidance | [features/boss-guidance.md](features/boss-guidance.md) | `mod-src/avaloria/.../bossguidance/`, `datapacks/avaloria_core/data/avaloria/boss_guidance/` |
 | nether-gate | [features/nether-gate.md](features/nether-gate.md) | `datapacks/avaloria_core/data/avaloria/dimension_locks/the_nether.json` |
