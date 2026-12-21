@@ -2333,16 +2333,6 @@
   ],
   "resourcepacks": [
     {
-      "file": "6Immersive8_6Interfaces8.zip",
-      "source": "modrinth",
-      "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0",
-      "size": 1184294,
-      "url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/O3yjKBEp/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
-      "page": "https://modrinth.com/mod/3sV1gvyJ/version/O3yjKBEp",
-      "projectId": 1087342,
-      "fileId": 9816808
-    },
-    {
       "file": "6Immersive_Interfaces_Modded.zip",
       "source": "manual",
       "sha1": "1c149c0f614749ab964ecb36fcbf2b1a863ea201",
@@ -2622,7 +2612,9 @@
       "sha1": "176aa5cf21d2c6b6a24d11cf0e74aed4c4ca9621",
       "size": 1197001,
       "url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/rhXvPOmr/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
-      "page": "https://modrinth.com/mod/3sV1gvyJ/version/rhXvPOmr"
+      "page": "https://modrinth.com/mod/3sV1gvyJ/version/rhXvPOmr",
+      "projectId": 1087342,
+      "fileId": 7937133
     },
     {
       "file": "§bEnchanting§8-§bReimagined§0_§8[v1.4]§0.zip",

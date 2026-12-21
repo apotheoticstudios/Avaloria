@@ -34,8 +34,5 @@
     "§eEatingAnimationsMoreCompat*.zip",
     "avaloria_compat"
   ],
-  "exclude": [
-    "6Immersive8_6Interfaces8.zip"
-  ],
   "logOrder": true
 }
