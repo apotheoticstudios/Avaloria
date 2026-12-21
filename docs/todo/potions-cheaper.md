@@ -4,7 +4,7 @@ Make potions cheaper and explain how to make them earlier in the quest book.
 
 - **Feature:** `potions` (new; create `docs/features/potions.md`)
 - **Added:** 2026-11-28
-- **Progress:** 2/6 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 3/6 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -24,7 +24,7 @@ Settled on 2026-12-20. Change them here if the plan changes. Research facts for 
 ## Steps
 
 - [x] Apply the new costs.
-- [ ] Add JEI information pages that explain raw, upgrade, splash, lingering and ferment.
+- [x] Add JEI information pages that explain raw, upgrade, splash, lingering and ferment.
 - [ ] Move the potion quest `431C8B0D36ED21B0` from Act II to Act I or the prologue, and split it into short steps with the crafting layout.
 - [x] Update `kubejs/POTION_RECIPES.txt` to match.
 - [ ] `/reload`, craft one potion of each stage in game; headless smoke test.

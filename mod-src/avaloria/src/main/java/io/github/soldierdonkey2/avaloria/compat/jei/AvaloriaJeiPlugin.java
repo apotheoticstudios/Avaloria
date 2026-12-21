@@ -29,7 +29,8 @@ public class AvaloriaJeiPlugin implements IModPlugin {
      */
     private static final List<ModuleEntry> MODULES = List.of(
             new ModuleEntry("monsterexpansion", () -> new FoundryTransfer()),
-            new ModuleEntry(null, () -> new ScrappingJei()));
+            new ModuleEntry(null, () -> new ScrappingJei()),
+            new ModuleEntry(null, () -> new PotionInfoJei()));
 
     private final List<JeiModule> modules = new ArrayList<>();
 

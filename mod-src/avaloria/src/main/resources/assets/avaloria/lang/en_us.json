@@ -5,5 +5,20 @@
   "tooltip.avaloria.scrap_bundle.empty": "Empty",
   "tooltip.avaloria.scrap_bundle.unpack": "Opens when it enters your inventory",
   "chat.avaloria.scrapping.ambiguous": "[Avaloria] %s armor piece(s) have several recipes and can't be scrapped: %s. See logs/latest.log ([Scrapping]).",
-  "tooltip.avaloria.scrap_uses_left": "Scrap uses left: %s/%s"
+  "tooltip.avaloria.scrap_uses_left": "Scrap uses left: %s/%s",
+  "jei.avaloria.potion.raw.1": "Potions are crafted, not brewed: brewing stands are disabled.",
+  "jei.avaloria.potion.raw.2": "At a crafting table, put Water Bottles in the left and right columns (6), the effect catalyst in the top middle and the tuning ingredient in the bottom middle. Leave the center empty. One craft gives 6 raw potions.",
+  "jei.avaloria.potion.raw.3": "Raw potions can't be drunk or thrown. Upgrade and convert them first, then ferment them.",
+  "jei.avaloria.potion.upgrade.1": "Upgrade raw potions at a smithing table: a raw potion, the upgrade item, then a second identical raw potion. Two potions make one.",
+  "jei.avaloria.potion.upgrade.2": "Strong (level II): 2 raw potions + 1 Gold Ingot. Lasts 1.33x as long.",
+  "jei.avaloria.potion.upgrade.3": "Mighty (level III): 2 raw Strong potions + 1 Diamond. Lasts 2x as long.",
+  "jei.avaloria.potion.upgrade.4": "Splash and lingering potions upgrade the same way. Fermented potions can't be upgraded.",
+  "jei.avaloria.potion.splash.1": "Smelt a raw potion in a Blast Furnace to make a raw Splash potion (5 seconds). The tier carries over.",
+  "jei.avaloria.potion.splash.2": "Only raw potions convert. Ferment the splash potion before throwing it.",
+  "jei.avaloria.potion.lingering.1": "Smoke a raw Splash potion in a Smoker to make a raw Lingering potion (5 seconds). The tier carries over.",
+  "jei.avaloria.potion.lingering.2": "Only raw potions convert. Ferment the lingering potion before throwing it.",
+  "jei.avaloria.potion.ferment.1": "Fermenting makes a potion usable and locks it: it can't be upgraded or converted afterwards.",
+  "jei.avaloria.potion.ferment.2": "At a crafting table, put a stack of identical raw potions (up to 16) and one Nether Wart or Brown Mushroom anywhere in the grid. The whole stack ferments for that one item.",
+  "jei.avaloria.potion.ferment.3": "Holding a fermented potion in your offhand slowly lengthens its stored duration, up to double after 5 minutes. It gives no effect until you drink or throw it. Healing, Saturation and Harming don't grow.",
+  "jei.avaloria.potion.ferment.4": "Each potion keeps its own growth: one you swap in starts from where it left off."
 }

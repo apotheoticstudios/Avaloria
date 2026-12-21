@@ -8,17 +8,19 @@ Potions are crafted, not brewed. A KubeJS script generates the recipes for every
 - `kubejs/startup_scripts/potion_stacking.js` — makes potions stack to 16
 - `kubejs/POTION_RECIPES.txt` — reference list of every recipe (keep in step with the script)
 - `datapacks/avaloria_core/data/avaloria/tags/items/potion_ferments.json` — `avaloria:potion_ferments` (Nether Wart, Brown Mushroom)
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/PotionInfoJei.java` — JEI information pages ([jei-compat](jei-compat.md) module)
+- `mod-src/avaloria/src/main/resources/assets/avaloria/lang/en_us.json` — page text, `jei.avaloria.potion.<page>.<n>`
 
 ## How it works
 
 ### Recipe pipeline
 
-For each effect in `POTION_CONFIG` (31 effects), `ServerEvents.recipes` adds:
+For each effect in `POTION_CONFIG` (32 effects), `ServerEvents.recipes` adds:
 
 1. **Raw Tier I** (shaped): 6 water bottles (`W`), the effect catalyst `tier` (`C`, top middle) and the tuning item `tuning` (`T`, bottom middle) → 6 raw potions.
 2. **Splash / lingering** (blasting / smoking, 100 ticks, 0.1 xp): raw potion → raw splash, raw splash → raw lingering, per tier.
 3. **Upgrades** (smithing, per item type): 2 identical raw Tier I + `minecraft:gold_ingot` → Strong (Tier II); 2 identical raw Strong + `minecraft:diamond` → Mighty (Tier III). The template and addition are the same raw potion, matched with `strongNBT()`.
-4. **Ferment** (shapeless crafting, per item type and tier, 279 recipes, ids `avaloria:potions/ferment/<item>/<effect ns>/<effect path>/<tier>`): a stack of one raw potion (1–16) + 1 item from `#avaloria:potion_ferments` → the whole stack fermented.
+4. **Ferment** (shapeless crafting, per item type and tier, 288 recipes, ids `avaloria:potions/ferment/<item>/<effect ns>/<effect path>/<tier>`): a stack of one raw potion (1–16) + 1 item from `#avaloria:potion_ferments` → the whole stack fermented.
 
 Brewing stands can't be crafted (`event.remove({ output: 'minecraft:brewing_stand' })`) and right-clicking one is cancelled.
 
@@ -32,6 +34,19 @@ Crafting normally consumes one item per slot. The ferment recipe uses two KubeJS
 The action is registered with `Ingredient.registerCustomIngredientAction` **inside** `ServerEvents.recipes`: KubeJS runs the server scripts, then clears its action map, then posts the recipe event, so a top-level registration would be wiped on every load.
 
 A fermented potion doesn't match any ferment recipe (the raw ingredient is `strongNBT`), and upgrades and conversions accept only raw potions, so fermenting locks the potion.
+
+### JEI information pages
+
+`PotionInfoJei` (a module of the core mod's JEI plugin) adds JEI info pages. JEI tells potions apart by their effect list (`PotionSubtypeInterpreter`: potion name plus each `MobEffectInstance`, duration and amplifier included), so each raw tier, fermented tier and item type is its own JEI ingredient and plain `new ItemStack(Items.POTION)` would match none. The module therefore reads the outputs of every crafting, smithing, blasting and smoking recipe from the client recipe manager, keeps the ones with `CustomPotionEffectStrId` (deduplicated by item and NBT), and attaches:
+
+| Page | Stacks |
+| --- | --- |
+| RAW | raw Tier I `minecraft:potion` |
+| UPGRADE | raw Tier II and III |
+| SPLASH / LINGERING | raw splash / lingering potions |
+| FERMENT | fermented potions (only this page) and the items in `#avaloria:potion_ferments` |
+
+Each page is a list of `Component.translatable("jei.avaloria.potion.<page>.<n>")`, one per paragraph. It logs `[Potions] JEI: info pages on <n> potion stacks (...)`. A fermented potion whose duration grew in the offhand has a different JEI key and shows no page.
 
 ### NBT keys
 
@@ -70,6 +85,7 @@ Numbers written from JS land as doubles (`PotionTier:1.0d`); vanilla reads them 
 - 2026-12-20 — Cheaper potions ([potions-cheaper](../todo/potions-cheaper.md)): Strong takes a gold ingot (was a diamond), Mighty a diamond (was netherite scrap), and the Paralysis, Harming, Decay and Creeping Shadow catalysts are diamonds (were netherite scrap). Fermenting moved from the smithing table (2 wart per potion) to a shapeless crafting recipe: a stack + 1 Nether Wart or Brown Mushroom ferments the whole stack. Fermented potions now store `IsFermenting:1b`. Tested headless (`./run-pack.sh --headless --world "New World" --keep-running`, joined after 86 s): `Loaded 9/9 KubeJS server scripts ... with 0 errors`, `Added 936 recipes, removed 224 recipes ... 0 failed recipes`; `/recipe give Developer avaloria:potions/ferment/splash_potion/minecraft/speed/2` unlocked it. A temporary probe command drove `avaloria:potions/ferment/potion/minecraft/speed/1` on a `TransientCraftingContainer` (16 raw Speed + 5 brown mushroom): `matches=true`, result `16x` with `IsFermenting:1b` (tag type 1), `getRemainingItems` empty, after the per-slot `removeItem` the potion slot was empty and the mushroom stack 4; a stack of 5 gave 5; a fermented potion + mushroom didn't match. Crafting through the GUI is not tested.
 
 - 2026-12-20 — Offhand: holding a fermented potion no longer gives its effect (it did, for splash and lingering potions too), and growth stops at ×2 after 5 minutes (it was uncapped, ×13 after an hour). Progress moved from a per-player timer to `OffhandTicks` on each stack; over-grown stacks are clamped when held or used. The tick body is `growOffhandPotion` so it can be driven directly. Tested headless: the hidden client doesn't tick the player (`player.age` stayed 1, so `PlayerEvents.tick` never fires there); a temporary probe command called `growOffhandPotion` on a fermented Speed potion in the offhand: 1 step → `OffhandTicks` 20, duration 3612; 401 steps → 6000 and 7200 (lore 6:00), no active effects; a stack set to 13× was clamped to 7200. In-game holding is not tested.
+- 2026-12-20 — JEI information pages for raw, upgrade, splash, lingering and ferment (`PotionInfoJei`). `./gradlew build` (JDK 17) passed. Tested headless (`./run-pack.sh --headless --world "New World" --keep-running`, joined after 76 s): `avaloria:jei: 3 module(s): [FoundryTransfer, ScrappingJei, PotionInfoJei]` and `[Potions] JEI: info pages on 576 potion stacks ([RAW=32, UPGRADE=192, SPLASH=96, LINGERING=96, FERMENT=290])`, no errors from the module. The pages themselves were not looked at (needs a visible client).
 
 ## Gotchas
 

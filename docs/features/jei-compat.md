@@ -8,6 +8,7 @@ The core mod's JEI plugin (`avaloria:jei`) and its feature modules. The first mo
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/JeiModule.java`: interface for one feature's JEI part, with no-op defaults for each hook.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/FoundryTransfer.java`: Foundry transfer handler and catalyst. The only class that touches Monster Expansion.
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/ScrappingJei.java`: scrapping recipes in the crafting category, needs no other mod; see [scrapping](scrapping.md#scrapping).
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/PotionInfoJei.java`: JEI information pages on the pack's crafted potions and ferment items, needs no other mod; see [potions](potions.md#jei-information-pages).
 - `mod-src/avaloria/build.gradle`, `mod-src/avaloria/gradle.properties`: `compileOnly` JEI API (`mezz.jei:jei-1.20.1-common-api` and `-forge-api`, `jei_version`, from `https://maven.blamejared.com`) and Monster Expansion (`blank:monsterexpansion-1.20.1:v0.7.6` from a `flatDir` on `../../mods`, through `fg.deobf` because the jar is SRG-named).
 - `mod-src/avaloria/src/main/resources/META-INF/mods.toml`: optional (`mandatory=false`) dependencies on `jei` and `monsterexpansion`.
 - `mods/avaloria-1.0.0.jar`: built jar.
@@ -31,12 +32,17 @@ This covers stock Foundry recipes and the KubeJS ones (`avaloria:from_foundry_*`
 
 Adds one display-only shapeless recipe per scrappable armor piece to `RecipeTypes.CRAFTING`. Details in [scrapping](scrapping.md#scrapping).
 
+### Potion info module (`PotionInfoJei`, no mod needed)
+
+Adds JEI information pages (`addItemStackInfo`) to the exact raw and fermented potion stacks the potion recipes produce, and to the ferment items. Details in [potions](potions.md#jei-information-pages).
+
 ## Config / tunables
 
 None.
 
 ## Changes
 
+- 2026-12-20: Added the `PotionInfoJei` module ([potions](potions.md)). Headless: `avaloria:jei: 3 module(s): [FoundryTransfer, ScrappingJei, PotionInfoJei]`, `[Potions] JEI: info pages on 576 potion stacks`.
 - 2026-12-20: Created the plugin and the Foundry module ([todo](../todo/jei-compat-foundry-transfer.md)). `./gradlew build` (JDK 17) passed. Headless test with `./run-pack.sh --headless --world "New World"`: pass, joined after 128 s; log has `avaloria:jei: 1 module(s): [FoundryTransfer]` and `Starting JEI took 1.218 seconds`, no errors from `avaloria`, JEI or the plugin; 764 ERROR lines, the same as before the change. The "+" button itself was not clicked (needs a running client).
 
 - 2026-12-20: Added the scrapping module ([scrapping](scrapping.md)); the log now reads `avaloria:jei: 2 module(s): [FoundryTransfer, ScrappingJei]`.
