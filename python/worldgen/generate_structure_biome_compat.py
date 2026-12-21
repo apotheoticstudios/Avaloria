@@ -35,6 +35,12 @@ TAG_PATTERN = re.compile(
 STRUCTURE_PATTERN = re.compile(
     r"^data/([^/]+)/worldgen/structure/(.+)\.json$"
 )
+# Structures the pack turns off, so extending their biomes is pointless: saintsdragons' roosts
+# (ignivorusSpawningEnabled / varasuchusSpawningEnabled = false, see docs/features/structure-limits.md).
+SKIPPED_STRUCTURES = {
+    "saintsdragons:ignivorus_roost",
+    "saintsdragons:varasuchus_roost",
+}
 
 
 def strip_line_comments(text: str) -> str:
@@ -305,6 +311,8 @@ def generate(root: Path) -> dict:
     impacted_structures: dict[str, set[str]] = defaultdict(set)
 
     for structure_id, structure in sorted(structures.items()):
+        if structure_id in SKIPPED_STRUCTURES:
+            continue
         holder = structure.get("biomes")
         if holder is None:
             continue

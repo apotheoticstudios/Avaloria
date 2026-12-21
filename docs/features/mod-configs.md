@@ -20,6 +20,7 @@ One row per setting changed from the mod's default.
 
 | Key | File | Default | Effect |
 | --- | --- | --- | --- |
+| `ignivorusSpawningEnabled`, `varasuchusSpawningEnabled` = `false` | `config/saintsdragons/server/spawning.toml` | `true` | No Ignivorus or Varasuchus roosts ([structure-limits](structure-limits.md)) |
 
 ## Changes
 

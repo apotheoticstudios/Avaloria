@@ -67,9 +67,9 @@
 	#Cindervane spawn settings
 	cindervaneSpawningEnabled = true
 	#Ignivorus structure spawn settings
-	ignivorusSpawningEnabled = true
+	ignivorusSpawningEnabled = false
 	#Varasuchus structure spawn settings
-	varasuchusSpawningEnabled = true
+	varasuchusSpawningEnabled = false
 	#Atroxiia spawn settings
 	atroxiiaSpawningEnabled = true
 	#Volitans spawn settings (custom underwater spawner for ocean/wetland habitats)

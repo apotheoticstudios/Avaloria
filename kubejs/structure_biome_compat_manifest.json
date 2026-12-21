@@ -67,8 +67,8 @@
   ],
   "structure_definitions_scanned": 320,
   "biome_tags_scanned": 417,
-  "structures_extended": 114,
-  "tags_extended": 51,
+  "structures_extended": 113,
+  "tags_extended": 50,
   "direct_structure_overrides": 0,
   "eligibility_audit": "passed",
   "generated_files": [
@@ -121,7 +121,6 @@
     "kubejs/data/philipsruins/tags/worldgen/biome/has_structure/lost_soul_city_biomes.json",
     "kubejs/data/philipsruins/tags/worldgen/biome/has_structure/pumpkin_ruins_biomes.json",
     "kubejs/data/philipsruins/tags/worldgen/biome/has_structure/rare_ruin_biomes.json",
-    "kubejs/data/saintsdragons/tags/worldgen/biome/has_igni_roost.json",
     "kubejs/data/saintsdragons/tags/worldgen/biome/has_ivy_house.json"
   ],
   "tag_additions": {
@@ -348,10 +347,6 @@
     ],
     "philipsruins:has_structure/rare_ruin_biomes": [
       "fantasy_trees:fantasy_jungle"
-    ],
-    "saintsdragons:has_igni_roost": [
-      "foolish:sands_of_time",
-      "foolish:storm_jungle"
     ],
     "saintsdragons:has_ivy_house": [
       "fantasy_trees:fantasy_dark_forest",
@@ -816,10 +811,6 @@
     "philipsruins:start_nether_ruin": [
       "fantasy_trees:fantasy_dark_forest",
       "fantasy_trees:fantasy_jungle"
-    ],
-    "saintsdragons:ignivorus_roost": [
-      "foolish:sands_of_time",
-      "foolish:storm_jungle"
     ],
     "saintsdragons:ivy_house": [
       "fantasy_trees:fantasy_dark_forest",

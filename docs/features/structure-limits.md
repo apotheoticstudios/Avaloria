@@ -1,6 +1,6 @@
 # structure-limits
 
-Keeps the eight Foolish boss structures in the Stellar Hollow only. The structures are removed from a dimension's structure sets when its level is built, so they neither generate there nor show up in `/locate` or Explorer's Compass.
+Keeps the eight Foolish boss structures in the Stellar Hollow only, and turns off saintsdragons' Ignivorus and Varasuchus roosts everywhere. The structures are removed from a dimension's structure sets when its level is built, so they neither generate there nor show up in `/locate` or Explorer's Compass.
 
 ## Files
 
@@ -10,6 +10,10 @@ Keeps the eight Foolish boss structures in the Stellar Hollow only. The structur
 - `mod-src/avaloria/src/main/resources/avaloria.mixins.json`: lists both mixins (the core mod's Mixin setup is in [core](core.md#mixins)).
 - `mods/avaloria-1.0.0.jar`: built jar.
 - `datapacks/avaloria_core/data/avaloria/structure_limits.json`: the allowlist.
+- `config/saintsdragons/server/spawning.toml`: `ignivorusSpawningEnabled` and `varasuchusSpawningEnabled`.
+- `config/structurify.json`: no longer whitelists extra biomes for `foolish:ashen_temple` and `foolish:kappa_kolosseum`, and no longer has spacing entries for the two roost sets.
+- `python/worldgen/generate_structure_biome_compat.py`: `SKIPPED_STRUCTURES` skips the two roosts ([structure-biome-compat](structure-biome-compat.md)).
+- `kubejs/structure_biome_compat_manifest.json`: no longer lists `kubejs/data/saintsdragons/tags/worldgen/biome/has_igni_roost.json` (deleted).
 
 ## How it works
 
@@ -33,17 +37,22 @@ Worldgen (`ChunkGenerator.createStructures`), `/locate` and Explorer's Compass a
 
 **When it applies.** Datapacks are loaded before the server builds its levels (on world load and on world creation), so the file is in place when the overworld is built. It is read only then: changing it needs a restart (single player: leave and rejoin the world), not `/reload`, and only affects chunks generated afterwards. Structures already generated stay.
 
-**Logging.** When the overworld is built: `[StructureLimits] Loaded 8 structure limits from avaloria:structure_limits.json`, plus a warning naming any listed structure ID the registry doesn't have. Per dimension that loses something: `[StructureLimits] minecraft:overworld: removed 5 structure sets [...]`. Sets with no biome in a dimension are already left out by vanilla, so they don't appear.
+**Logging.** When the overworld is built: `[StructureLimits] Loaded 8 structure limits from avaloria:structure_limits.json`, plus a warning naming any listed structure ID the registry doesn't have. Per dimension that loses something: `[StructureLimits] minecraft:overworld: removed 5 structure sets [...]`. Only five appear for the overworld because vanilla already leaves out sets with no biome there (`foolish:abandoned_bunker`, and `foolish:ashen_temple` / `foolish:kappa_kolosseum` now that Structurify no longer whitelists overworld biomes for them).
+
+**Dragon roosts.** saintsdragons' own toggles `ignivorusSpawningEnabled = false` and `varasuchusSpawningEnabled = false` remove `saintsdragons:igni_roost_set` and `saintsdragons:varasuchus_roost` from every dimension (its `ChunkGeneratorStructureStateMixin`) and stop the dragons placed with them. The roosts used to stand empty, because the [boss-progression](boss-progression.md) spawn filter cancels dragons the pack didn't spawn. The ambush (`AmbushManager`) and the Ignivorus ritual (`BeastPit.cinematicSpawn`) spawn through `ManagedSpawner` (`EntityType.create`, `finalizeSpawn`, `addFreshEntity`), which the toggles don't touch. `saintsdragons:ivy_house` and `draconian_nucleus` stay. The roosts held no containers; their only block items are `saintsdragons:ignivorus_incubator_block`, which is craftable, and nothing in quests or recipes needs them.
 
 ## Config / tunables
 
 | Key | File | Default | Effect |
 | --- | --- | --- | --- |
 | `only_in` | `datapacks/avaloria_core/data/avaloria/structure_limits.json` | eight `foolish:` boss structures → `foolish:stellar_hollow` | Structure ID → dimensions it may generate in; all others drop it. Restart to apply. |
+| `ignivorusSpawningEnabled` | `config/saintsdragons/server/spawning.toml` | `false` (mod default `true`) | Ignivorus roosts and their dragons. Restart to apply. |
+| `varasuchusSpawningEnabled` | `config/saintsdragons/server/spawning.toml` | `false` (mod default `true`) | Varasuchus roosts and their dragons. Restart to apply. |
 
 ## Changes
 
-- 2026-12-20: Created: the eight Foolish boss structures are limited to `foolish:stellar_hollow` (the core mod's first mixins). Headless test in `saves/New World` (an existing world; `/locate` predicts positions from placements, so it reflects what new chunks get): pass, joined after 35 s. Log: `Loaded 8 structure limits`, `minecraft:overworld: removed 5 structure sets [foolish:archaic_library, foolish:plateau_garden, foolish:sacilite_palace, foolish:scarlant_colony, foolish:thunder_tower]`, no errors from `avaloria`. `/locate structure` for each of the eight: not found in the overworld, found in `foolish:stellar_hollow` (via `execute in`). Still found in the overworld: `foolish:wendigo_ritual`, `foolish:explorers_house`, `foolish:stellar_portal_structure`, `foolish:sacilic_den`, `saintsdragons:ivy_house`. A first try with `@Inject` at the `INVOKE` failed the launch (Forge's Mixin 0.8.5 refuses non-RETURN injects in constructors), hence the redirect. Explorer's Compass was not tested in game.
+- 2026-12-20: Ignivorus and Varasuchus roosts turned off (`ignivorusSpawningEnabled`, `varasuchusSpawningEnabled` = `false`); the Structurify biome overrides for `foolish:ashen_temple` and `foolish:kappa_kolosseum` and the two roost spacing entries removed; `has_igni_roost.json` deleted and the structure-biome-compat generator skips the roosts. Same headless run: `saintsdragons:ignivorus_roost` and `saintsdragons:varasuchus_roost` not found in the overworld or the Hollow; `foolish:ashen_temple` and `foolish:kappa_kolosseum` still found in the Hollow. With the toggle off, `/avaloria ambush Developer now` in `minecraft:flower_forest` (with `avaloria:beat_volitans` and `avaloria:beat_raevyx` granted, revoked afterwards) spawned a Varasuchus (200 health, still there after 4 s). The Ignivorus ritual uses the same `ManagedSpawner` path (checked by code reading, not run). Checked that the roosts hold nothing a quest or recipe needs (their structure files contain only roost blocks, the dragon and the craftable `saintsdragons:ignivorus_incubator_block`; `saintsdragons:ignivorus_heart` comes from the ritual dragon's loot).
+- 2026-12-20: Created: the eight Foolish boss structures are limited to `foolish:stellar_hollow` (the core mod's first mixins). Headless test in `saves/New World` (an existing world; `/locate` predicts positions from placements, so it reflects what new chunks get): pass, joined after 35 s. Log: `Loaded 8 structure limits`, `minecraft:overworld: removed 5 structure sets [foolish:archaic_library, foolish:plateau_garden, foolish:sacilite_palace, foolish:scarlant_colony, foolish:thunder_tower]`, no errors from `avaloria`. `/locate structure` for each of the eight: not found in the overworld, found in `foolish:stellar_hollow` (via `execute in`). Still found in the overworld: `foolish:wendigo_ritual`, `foolish:explorers_house`, `foolish:stellar_portal_structure`, `foolish:sacilic_den`, `saintsdragons:ivy_house`. A first try with `@Inject` at the `INVOKE` failed the launch (Forge's Mixin 0.8.5 refuses non-RETURN injects in constructors), hence the redirect. Explorer's Compass 1.4.0, checked in its bytecode (not in game): `SearchWorkerManager.createWorkers` makes one worker per placement from `getPlacementsForStructure`, and with none `start()` returns false and the item calls `setNotFound` at once, so it cannot hang.
 
 ## Gotchas
 

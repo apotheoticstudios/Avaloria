@@ -6,24 +6,7 @@
     "global_spacing_and_separation_modifier": 0.7
   },
   "structure_namespaces": [],
-  "structures": [
-    {
-      "name": "foolish:ashen_temple",
-      "whitelisted_biomes": [
-        "#minecraft:is_mountain",
-        "#forge:mountain",
-        "#forge:is_mountain"
-      ]
-    },
-    {
-      "name": "foolish:kappa_kolosseum",
-      "whitelisted_biomes": [
-        "#forge:swamp",
-        "minecraft:swamp",
-        "#forge:is_swamp"
-      ]
-    }
-  ],
+  "structures": [],
   "structure_sets": [
     {
       "name": "ancientstructures:german_buildings",
@@ -682,21 +665,9 @@
       "override_global_spacing_and_separation_modifier": true
     },
     {
-      "name": "saintsdragons:igni_roost_set",
-      "spacing": 55,
-      "separation": 18,
-      "override_global_spacing_and_separation_modifier": true
-    },
-    {
       "name": "saintsdragons:ivy_house",
       "spacing": 37,
       "separation": 18,
-      "override_global_spacing_and_separation_modifier": true
-    },
-    {
-      "name": "saintsdragons:varasuchus_roost",
-      "spacing": 18,
-      "separation": 9,
       "override_global_spacing_and_separation_modifier": true
     },
     {

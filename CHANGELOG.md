@@ -35,5 +35,6 @@ Newest first. One line per player-visible change, starting with the feature name
 
 ### Removed:
 
+- structure-limits: Ignivorus and Varasuchus roosts no longer generate anywhere (they were always empty). The Varasuchus ambush and the Ignivorus ritual still summon their dragons. Roosts already in your world stay.
 - scrapping: armorer villagers are gone. Villagers no longer take blast furnaces as a job site, and any existing armorer (in your world, in a structure, or cured from a zombie) becomes unemployed and loses its trades.
 - packfinder: Paxi (`Paxi-1.20-Forge-4.0.jar`) is no longer part of the pack; packfinder loads all datapacks and resource packs. YUNG's API stays (YUNG's Bridges needs it).
