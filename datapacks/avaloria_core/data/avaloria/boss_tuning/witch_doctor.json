@@ -2,5 +2,7 @@
   "entities": [
     "luminous_beasts:witch_doctor",
     "luminous_beasts:woodland_witch_doctor"
-  ]
+  ],
+  "health": 150,
+  "armor": 4
 }

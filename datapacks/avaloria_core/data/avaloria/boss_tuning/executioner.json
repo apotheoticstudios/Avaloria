@@ -4,5 +4,8 @@
     "luminous_beasts:basalt_executioner",
     "luminous_nether:piglin_executioner",
     "luminous_nether:basalt_executioner"
-  ]
+  ],
+  "health": 250,
+  "armor": 8,
+  "attack_damage": 14
 }

@@ -1,5 +1,7 @@
 {
   "entities": [
     "netherman:azazel_human"
-  ]
+  ],
+  "health": 1200,
+  "armor": 12
 }

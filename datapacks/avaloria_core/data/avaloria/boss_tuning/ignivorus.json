@@ -1,5 +1,7 @@
 {
   "entities": [
     "saintsdragons:ignivorus"
-  ]
+  ],
+  "health": 1500,
+  "armor": 14
 }

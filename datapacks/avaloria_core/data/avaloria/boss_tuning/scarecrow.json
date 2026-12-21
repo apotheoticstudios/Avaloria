@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:horseless_headsman",
     "luminous_beasts:the_scarecrow"
-  ]
+  ],
+  "health": 250,
+  "armor": 8,
+  "attack_damage": 14
 }

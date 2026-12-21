@@ -1,5 +1,7 @@
 {
   "entities": [
     "saintsdragons:raevyx"
-  ]
+  ],
+  "health": 350,
+  "armor": 8
 }

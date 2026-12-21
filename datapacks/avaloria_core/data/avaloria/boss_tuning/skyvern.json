@@ -1,5 +1,8 @@
 {
   "entities": [
     "opposing_force:skyvern"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

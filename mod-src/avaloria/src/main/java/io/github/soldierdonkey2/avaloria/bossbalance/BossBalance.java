@@ -4,13 +4,14 @@ import io.github.soldierdonkey2.avaloria.bossbalance.data.BossTuningData;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.EntityStruckByLightningEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.living.MobEffectEvent;
 
 /**
- * Boss balance: boss_tuning data, removed boss immunities (with the mixins in {@code mixin/bossbalance/}),
+ * Boss balance: boss_tuning data and stats, removed boss immunities (with the mixins in {@code mixin/bossbalance/}),
  * the self-hazard guard, the Resistance IV+ veto, the dev command {@code /bossbalance probe}. See docs/features/boss-balance.md.
  */
 public final class BossBalance {
@@ -19,6 +20,8 @@ public final class BossBalance {
     public static void register() {
         IEventBus bus = MinecraftForge.EVENT_BUS;
         bus.addListener(BossTuningData::onAddReloadListeners);
+        BossTuningData.setAfterReload(StatApplier::reapplyAll);
+        bus.addListener(EventPriority.LOW, false, EntityJoinLevelEvent.class, StatApplier::onJoinLevel);
         bus.addListener(EventPriority.HIGH, false, LivingAttackEvent.class, BossDefences::onLivingAttack);
         bus.addListener(EventPriority.NORMAL, false, EntityStruckByLightningEvent.class, BossDefences::onStruckByLightning);
         bus.addListener(EventPriority.NORMAL, false, MobEffectEvent.Applicable.class, BossDefences::onEffectApplicable);

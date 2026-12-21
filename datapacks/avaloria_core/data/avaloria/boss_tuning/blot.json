@@ -2,5 +2,7 @@
   "entities": [
     "theinkarena:blot"
   ],
+  "health": 100,
+  "armor": 2,
   "allow_full_resistance": true
 }

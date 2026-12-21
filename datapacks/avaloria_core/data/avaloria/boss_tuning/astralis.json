@@ -1,5 +1,7 @@
 {
   "entities": [
     "foolish:astralis"
-  ]
+  ],
+  "health": 800,
+  "armor": 12
 }

@@ -1,5 +1,7 @@
 {
   "entities": [
     "saintsdragons:varasuchus"
-  ]
+  ],
+  "health": 350,
+  "armor": 8
 }

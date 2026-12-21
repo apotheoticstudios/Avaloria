@@ -8,7 +8,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import io.github.soldierdonkey2.avaloria.bossbalance.compat.SaintsDragonsCompat;
 
 /**
  * Boss balance, wild Volitans only: takes magic damage while poisoned, accepts Poison and no longer evades
@@ -38,5 +41,11 @@ public abstract class VolitansMixin {
             target = "Lnet/minecraft/world/effect/MobEffectInstance;m_19544_()Lnet/minecraft/world/effect/MobEffect;"))
     private MobEffect avaloria$poisonImmunity(MobEffectInstance instance) {
         return ((Volitans) (Object) this).isTame() ? instance.getEffect() : null;
+    }
+
+    /** Wild taming stun: the threshold scales by tuned health / configured health. */
+    @Inject(method = "getTamingThreshold", at = @At("RETURN"), cancellable = true, remap = false)
+    private void avaloria$scaleTamingThreshold(CallbackInfoReturnable<Float> cir) {
+        cir.setReturnValue(SaintsDragonsCompat.scaleTamingThreshold((Volitans) (Object) this, cir.getReturnValueF()));
     }
 }

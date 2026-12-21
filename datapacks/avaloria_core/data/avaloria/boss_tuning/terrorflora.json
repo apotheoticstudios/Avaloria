@@ -1,5 +1,8 @@
 {
   "entities": [
     "foolish:terrorflora"
-  ]
+  ],
+  "health": 600,
+  "armor": 10,
+  "attack_damage": 18
 }

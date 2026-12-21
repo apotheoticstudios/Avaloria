@@ -1,5 +1,7 @@
 {
   "entities": [
     "foolish:end_knight"
-  ]
+  ],
+  "health": 400,
+  "armor": 10
 }

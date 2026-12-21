@@ -1,5 +1,8 @@
 {
   "entities": [
     "foolish:sacilic_abomination"
-  ]
+  ],
+  "health": 600,
+  "armor": 10,
+  "attack_damage": 10.8
 }

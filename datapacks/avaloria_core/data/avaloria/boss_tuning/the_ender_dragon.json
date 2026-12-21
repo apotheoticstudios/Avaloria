@@ -1,5 +1,7 @@
 {
   "entities": [
     "bbv:the_ender_dragon"
-  ]
+  ],
+  "health": 1300,
+  "armor": 12
 }

@@ -1,5 +1,8 @@
 {
   "entities": [
     "foolish:thunderbird"
-  ]
+  ],
+  "health": 600,
+  "armor": 10,
+  "attack_damage": 5.1
 }

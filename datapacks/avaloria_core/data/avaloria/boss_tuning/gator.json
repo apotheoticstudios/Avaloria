@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:vile_gator",
     "luminous_beasts:frigid_gator"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

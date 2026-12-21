@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:yeti",
     "luminous_beasts:arid_yeti"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:phoenix",
     "luminous_beasts:wind_phoenix"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

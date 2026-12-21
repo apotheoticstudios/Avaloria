@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:tree_ent",
     "luminous_beasts:cherry_tree_ent"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

@@ -1,5 +1,8 @@
 {
   "entities": [
     "theinkarena:ink_titan"
-  ]
+  ],
+  "health": 60,
+  "armor": 2,
+  "attack_damage": 6
 }

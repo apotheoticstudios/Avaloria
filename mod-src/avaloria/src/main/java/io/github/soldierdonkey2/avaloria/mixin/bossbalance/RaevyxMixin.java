@@ -10,7 +10,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import io.github.soldierdonkey2.avaloria.bossbalance.compat.SaintsDragonsCompat;
 
 /**
  * Boss balance, wild Raevyx only: lightning hurts it, and it is hittable during dodge i-frames and ground
@@ -55,5 +58,11 @@ public abstract class RaevyxMixin {
             target = "Lcom/leon/saintsdragons/server/entity/dragons/raevyx/Raevyx;tryReactiveHitDodge(Lnet/minecraft/world/damagesource/DamageSource;F)Z"))
     private boolean avaloria$reactiveDodge(Raevyx self, DamageSource source, float amount) {
         return !avaloria$wild() && tryReactiveHitDodge(source, amount);
+    }
+
+    /** Wild taming stun: the threshold scales by tuned health / configured health. */
+    @Inject(method = "getTamingThreshold", at = @At("RETURN"), cancellable = true, remap = false)
+    private void avaloria$scaleTamingThreshold(CallbackInfoReturnable<Float> cir) {
+        cir.setReturnValue(SaintsDragonsCompat.scaleTamingThreshold((Raevyx) (Object) this, cir.getReturnValueF()));
     }
 }

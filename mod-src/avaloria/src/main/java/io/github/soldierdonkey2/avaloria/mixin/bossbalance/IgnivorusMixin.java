@@ -9,7 +9,10 @@ import net.minecraft.world.damagesource.DamageTypes;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import io.github.soldierdonkey2.avaloria.bossbalance.compat.SaintsDragonsCompat;
 
 /**
  * Boss balance, wild Ignivorus only: fire (in fire, on fire) hurts it, lava and hot floor stay immune
@@ -30,5 +33,11 @@ public abstract class IgnivorusMixin {
             target = "Lcom/leon/saintsdragons/server/entity/dragons/ignivorus/Ignivorus;isAbilityActive(Lcom/leon/saintsdragons/server/entity/ability/DragonAbilityType;)Z"))
     private boolean avaloria$ultimateInvulnerable(Ignivorus self, DragonAbilityType<?, ?> type) {
         return self.isTame() && self.isAbilityActive(type);
+    }
+
+    /** Wild taming stun: the threshold scales by tuned health / configured health. */
+    @Inject(method = "getTamingThreshold", at = @At("RETURN"), cancellable = true, remap = false)
+    private void avaloria$scaleTamingThreshold(CallbackInfoReturnable<Float> cir) {
+        cir.setReturnValue(SaintsDragonsCompat.scaleTamingThreshold((Ignivorus) (Object) this, cir.getReturnValueF()));
     }
 }

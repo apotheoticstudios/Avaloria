@@ -1,5 +1,8 @@
 {
   "entities": [
     "monsterexpansion:ignathos"
-  ]
+  ],
+  "health": 450,
+  "armor": 8,
+  "attack_damage": 5.33
 }

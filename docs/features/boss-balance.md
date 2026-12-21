@@ -7,6 +7,8 @@ The core mod removes surprise damage immunities, random dodges and dropped hits 
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossBalance.java` — registers the listeners (from `Avaloria`'s constructor)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossDefences.java` — removed damage types, tuned-boss check, self-hazard guard, lava rule
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossProbe.java` — dev command `/bossbalance probe`
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/StatApplier.java` — applies base attributes on join, `/reload` and after mod resets
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/compat/SaintsDragonsCompat.java` — Saints Dragons hooks (stats after config, taming, taming stun)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/BossStates.java` — a boss's current attack state, for rules and the probe
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/bossbalance/data/` — `BossTuning`, `AttackRule` (codecs), `BossTuningData` (loader)
 - `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/mixin/bossbalance/` — boss mixins (listed under How it works)
@@ -23,6 +25,24 @@ The core mod removes surprise damage immunities, random dodges and dropped hits 
 `BossTuningData` loads `data/<ns>/boss_tuning/*.json` on every (re)load and indexes them by entity type. A file lists `entities` (required). An unknown ID from a loaded mod is logged as `[BossBalance] Unknown entity <id> in boss_tuning <file>`; IDs of mods that aren't installed are skipped quietly. The load logs `[BossBalance] Loaded N boss_tuning files for M entities`.
 
 A **tuned boss** (`BossDefences.tuning`) is a living entity whose type has a file, that isn't a baby and isn't tamed (`TamableAnimal.isTame()`). Tamed dragons and tamed Monster Expansion monsters are therefore never tuned and keep the mod's behaviour.
+
+### Stats
+
+`StatApplier.apply` sets the base value of `MAX_HEALTH`, `ARMOR`, `ARMOR_TOUGHNESS` and `ATTACK_DAMAGE` for each field the file has (a field left out keeps the mod's value; modifiers such as Raevyx's supercharge stay on top) and keeps the boss's health percentage:
+- a boss joining a level for the first time (not loaded from disk, never tuned) starts at full health;
+- otherwise the fraction is health / the max we last applied (persistent-data key `avaloria_tuned_max`), so a mod that resets the max on load (Saints Dragons, Azazel's config) doesn't change it;
+- except when the mod has just healed the boss to its own max (Skyvern on every load, Ignathos tempering): then full;
+- Azazel at 5% or less (his death scene) is left alone, because his `setHealth` would restart it.
+
+It runs:
+- on `EntityJoinLevelEvent` (low priority, after [boss-progression](boss-progression.md)'s spawn filter), after spawn setup and after loading: this covers Skyvern's segment reset, Azazel's config reset in `finalizeSpawn` and beast pit summons;
+- on `/reload` for every loaded boss (`Re-applied boss_tuning to N loaded bosses`);
+- after Saints Dragons' `applyConfiguredHealthAndArmor` (`DragonEntityMixin`, TAIL) for a dragon in a level (growing up, breeding) or being loaded after we tuned it;
+- after Ignathos turns tempered (`IgnathosEntityMixin`, TAIL on `onBecomeTempered`, which resets it to 550 / 13).
+
+Taming a dragon (`DragonEntityMixin`, TAIL on `tame`) restores the configured health and armor (`getConfiguredDragonAttributes()`) at the same percentage. A wild dragon's taming stun (`getTamingThreshold`, RETURN in `VolitansMixin`, `RaevyxMixin`, `IgnivorusMixin`) scales by tuned health / configured health, capped at max health: Volitans 60 → 93.75, Raevyx 60 → 116.7, Ignivorus 100 → 111.1.
+
+[boss-progression](boss-progression.md)'s boss bars read `getMaxHealth()` every 10 ticks, so they follow.
 
 ### Removed immunities
 
@@ -169,10 +189,12 @@ None need a mixin:
 | Key | File | Default | Effect |
 | --- | --- | --- | --- |
 | `entities` | `boss_tuning/<boss>.json` | required | Entity IDs the file covers |
+| `health`, `armor`, `armor_toughness`, `attack_damage` | same | mod value | Base attributes, applied on join and `/reload` (health percentage kept). Luminous Beasts and Monster Expansion attacks derive from `attack_damage` |
 | `allow_full_resistance` | same | false | Allows self-applied Resistance IV or more (Blot intro) |
 
 ## Changes
 
+- 2026-12-21 — Health, armor and attack damage from the tuning files, from the Stat targets curve (todo step 6; per-attack values follow in step 7). Headless (`saves/New World`): every file's first or last entity summoned and probed with `/bossbalance probe` shows the file's health (at full), armor and attack damage, e.g. Ink Titan 60/2/6, Skrythe 1000/12/7.33, Azazel 1200/12, Ignivorus 1500/14, bbv dragon 1300/12. `/reload` with Skrythe set to 900 took a 700/1000 Skrythe to 630/900 and back. A tamed Volitans (summoned with `Owner`) stays at 160. After quitting and reloading the world: Azazel 800/1200 and Skrythe 700/1000 kept; a wild Raevyx at 250/350 kept 250 (a first version healed it to full because Saints Dragons clamps health to its configured max while loading; the dragon mixin now re-applies during load). Taming stun and Ignathos tempering need the game: in-game check.
 - 2026-12-21 — Monster Expansion: every queued hit applies, projectiles hit stuck monsters (todo step 5). Headless (joined after 35 s, no mixin errors): an arrow-type `/damage` hurts Skrythe, cactus is still refused. Queued hits need an attacking monster and stuck projectiles a trapped one: in-game check (todo step 8). Queued hits go through `actuallyHurt`, so `LivingDamageEvent` and [boss-credit](boss-credit.md) see each one.
 - 2026-12-21 — Random dodges and attack invulnerability removed (todo step 4). Headless test (joined after 35 s, no mixin errors): 8 of 8 `/damage … 5 minecraft:player_attack by @p` hits landed on a wild Volitans and on a wild Raevyx. `/effect give` Resistance: amplifier 10 and 4 refused on Astralis, 2 applied; 4 applied on the Blot (`allow_full_resistance`). The Azazel shield-stun heal, True Azazel's jump attack, Raevyx's ground rend and the Ignivorus ultimate need the bosses' AI and are left for the in-game check (todo step 8).
 - 2026-12-21 — Immunities to player damage removed (todo step 3). Headless test in `saves/New World` (`--keep-running`/`--send`): joined after 34 s, `Loaded 39 boss_tuning files for 58 entities`, no mixin errors. `/damage <boss> 10 <type> by @p` (after 1.2 s, past the hurt cooldown): explosion and in fire now hurt the Pyre, Astralis, Blot, Soul Furnace (Luminous Nether), bbv dragon, Rakoth, Ignivorus and Guzzler; on fire hurts the Blot; lightning hurts Astralis and Raevyx; magic hurts a poisoned Volitans. Still refused: fall (Pyre, Raevyx), lava (Soul Furnace, Rakoth, Ignivorus, Guzzler), hot floor and everything else on True Azazel (his intro state lasts while `NoAI`, so he could not be tested headless), explosion without `by` on Astralis, lightning without `by` on the Thunderbird. Effects: Poison applies to Rakoth and Volitans, Speed is refused on Rakoth. `/bossbalance probe on` showed that the slow health loss of summoned dragons was `in_wall` (summoned into terrain), not from the change.
@@ -180,6 +202,7 @@ None need a mixin:
 
 ## Gotchas
 
+- Don't `/kill` or teleport away the bbv Ender Dragon while testing: its queued attacks (`Justincase4Procedure`) then look up an entity that is gone and crash the server tick (a bbv bug). In `saves/New World` a dragon left in the void at the old spawn crashes the server whenever that area ticks, so the test player was moved to 3000, 3000 and nothing there may be forceloaded.
 - `/summon` with NBT skips `finalizeSpawn`, so [boss-progression](boss-progression.md)'s spawn filter removes ambush, ritual and rare bosses summoned that way. Add `ForgeData:{allow_boss_spawn:1b}` to the NBT when testing.
 - A boss summoned into terrain loses health to `in_wall` unless its mod blocks it; `/bossbalance probe on` shows such hits.
 - Fire blocks a boss makes itself (Pyre, Ignivorus breath) can burn it: only its own damage, ownerless explosions, unowned lightning, and lava and hot floor for the lava-immune bosses are refused.

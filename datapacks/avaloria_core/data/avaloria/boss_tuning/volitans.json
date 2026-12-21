@@ -1,5 +1,7 @@
 {
   "entities": [
     "saintsdragons:volitans"
-  ]
+  ],
+  "health": 250,
+  "armor": 6
 }

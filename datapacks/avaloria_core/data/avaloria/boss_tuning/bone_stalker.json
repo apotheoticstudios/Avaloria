@@ -2,5 +2,8 @@
   "entities": [
     "luminous_beasts:bone_stalker",
     "luminous_beasts:bogged_bone_stalker"
-  ]
+  ],
+  "health": 150,
+  "armor": 4,
+  "attack_damage": 10
 }

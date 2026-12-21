@@ -1,5 +1,8 @@
 {
   "entities": [
     "monsterexpansion:skrythe"
-  ]
+  ],
+  "health": 1000,
+  "armor": 12,
+  "attack_damage": 7.33
 }
