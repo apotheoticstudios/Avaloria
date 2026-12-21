@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "opposing_force:wooden_mask",
+    "opposing_force:wooden_chestplate",
+    "opposing_force:wooden_cover",
+    "opposing_force:wooden_boots"
+  ]
+}

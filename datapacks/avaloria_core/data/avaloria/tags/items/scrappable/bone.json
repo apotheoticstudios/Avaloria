@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "opposing_force:bone_helmet",
+    "opposing_force:bone_chestplate",
+    "opposing_force:bone_leggings",
+    "opposing_force:bone_boots"
+  ]
+}

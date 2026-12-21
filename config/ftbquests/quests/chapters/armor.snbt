@@ -4251,11 +4251,13 @@
 			description: [
 				"Armor in &eAvaloria&r works slightly different."
 				""
-				"Introducting&4 SCRAPPING!&r"
+				"Introducing&4 SCRAPPING!&r"
 				""
-				"Using scrapping &6hammers&r, you can deconstruct armor back into its constituent parts!"
+				"Put a piece of armor and its scrapping &6hammer&r in a crafting grid to break it down into an &6Equipment Scrap&r bundle. JEI shows which hammer each piece needs."
 				""
-				"The more more full the durability, the more &2materials&r you'll recieve in return."
+				"The bundle's tooltip lists exactly what you'll get back, and it opens by itself in your inventory."
+				""
+				"You get back up to &2three quarters&r of the materials the armor cost, less the more damaged it is. Each material returned costs the hammer one use."
 			]
 			entity_vis_size: 1.0f
 			id: "2329E479C665EC92"

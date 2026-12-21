@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "foolish:stellar_armor_helmet",
+    "foolish:stellar_armor_chestplate",
+    "foolish:stellar_armor_leggings",
+    "foolish:stellar_armor_boots"
+  ]
+}

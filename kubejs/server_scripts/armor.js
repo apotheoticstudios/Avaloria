@@ -1,15 +1,18 @@
 var SYSTEM_CONFIG = {
     debug: false,
+    // Scrapping tiers: setTier() below puts each set in one. Their hammers are in
+    // datapacks/avaloria_core/data/avaloria/recipes/scrapping.json; after changing a set's tier or
+    // adding a set, run python3 python/scrapping/generate_scrappable_tags.py.
     tiers: {
-        LEATHER:      { name: 'leather',         hammer: 'minecraft:wooden_axe',                            },
-        WOOD:         { name: 'wood',            hammer: 'minecraft:wooden_hoe',                            },
-        STONE:        { name: 'stone',           hammer: 'minecraft:stone_pickaxe',                         },
-        BONE:         { name: 'bone',            hammer: 'opposing_force:sawblade',                         },
-        IRON:         { name: 'iron',            hammer: 'lowlands_clothing:blacksmith_hammer',             },
-        GOLD:         { name: 'gold',            hammer: 'minecraft:golden_hoe',                            },
-        DIAMOND:      { name: 'diamond',         hammer: 'farmersdelight:diamond_knife',                    },
-        NETHERITE:    { name: 'netherite',       hammer: 'minecraft:netherite_hoe',                         },
-        STELLAR:      { name: 'stellar',         hammer: 'foolish:meteordrive_hammer',                      },
+        LEATHER:      { name: 'leather', },
+        WOOD:         { name: 'wood', },
+        STONE:        { name: 'stone', },
+        BONE:         { name: 'bone', },
+        IRON:         { name: 'iron', },
+        GOLD:         { name: 'gold', },
+        DIAMOND:      { name: 'diamond', },
+        NETHERITE:    { name: 'netherite', },
+        STELLAR:      { name: 'stellar', },
     }
 };
 

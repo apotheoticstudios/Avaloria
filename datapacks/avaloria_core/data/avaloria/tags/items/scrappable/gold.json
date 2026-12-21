@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:golden_helmet",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings",
+    "minecraft:golden_boots",
+    "armoroftheages:centurion_armor_head",
+    "armoroftheages:centurion_armor_chest",
+    "armoroftheages:centurion_armor_legs",
+    "armoroftheages:centurion_armor_feet",
+    "lowlands_clothing:maskerade_armor_helmet",
+    "lowlands_clothing:maskerade_armor_chestplate",
+    "lowlands_clothing:maskerade_armor_leggings",
+    "lowlands_clothing:maskerade_armor_boots",
+    "lowlands_clothing:bret_clothes_helmet",
+    "lowlands_clothing:bret_clothes_chestplate",
+    "lowlands_clothing:bret_clothes_leggings",
+    "lowlands_clothing:bret_clothes_boots",
+    "lowlands_clothing:depth_scaphander_helmet",
+    "lowlands_clothing:depth_scaphander_chestplate",
+    "lowlands_clothing:depth_scaphander_leggings",
+    "lowlands_clothing:depth_scaphander_boots",
+    "opposing_force:recon_knight_helmet",
+    "opposing_force:recon_knight_chestplate",
+    "opposing_force:recon_knight_leggings",
+    "opposing_force:recon_knight_boots"
+  ]
+}

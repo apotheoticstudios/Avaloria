@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+    "armoroftheages:pharaoh_armor_head",
+    "armoroftheages:pharaoh_armor_chest",
+    "armoroftheages:pharaoh_armor_legs",
+    "armoroftheages:pharaoh_armor_feet",
+    "opposing_force:emerald_mask",
+    "opposing_force:emerald_chestplate",
+    "opposing_force:emerald_leggings",
+    "opposing_force:emerald_boots"
+  ]
+}

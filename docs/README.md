@@ -20,7 +20,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 | packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar`, `config/packfinder/` |
 | kubejs | [features/kubejs.md](features/kubejs.md) | `kubejs/` |
 | boss-progression | [features/boss-progression.md](features/boss-progression.md) | `mod-src/avaloria/.../bossprogression/`, `datapacks/avaloria_core/` |
-| scrapping | [features/scrapping.md](features/scrapping.md) | `mod-src/avaloria/.../scrapping/` |
+| scrapping | [features/scrapping.md](features/scrapping.md) | `mod-src/avaloria/.../scrapping/`, `datapacks/avaloria_core/data/avaloria/recipes/scrapping.json` |
 | jei-compat | [features/jei-compat.md](features/jei-compat.md) | `mod-src/avaloria/.../compat/jei/` |
 | structure-biome-compat | [features/structure-biome-compat.md](features/structure-biome-compat.md) | `python/worldgen/` |
 | ftb-quests | _todo_ | `config/ftbquests/`, `defaultconfigs/ftbquests/` |

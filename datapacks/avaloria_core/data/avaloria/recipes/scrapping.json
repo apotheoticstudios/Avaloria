@@ -1,0 +1,22 @@
+{
+  "type": "avaloria:scrapping",
+  "rate": 0.75,
+  "hammer_uses": 32,
+  "tag_fallbacks": {
+    "minecraft:logs_that_burn": "minecraft:oak_log",
+    "minecraft:stone_tool_materials": "minecraft:cobblestone",
+    "bloomingnature:small_flower": "minecraft:dandelion",
+    "minecraft:saplings": "minecraft:oak_sapling"
+  },
+  "tiers": [
+    { "items": "avaloria:scrappable/leather", "hammer": "minecraft:wooden_axe" },
+    { "items": "avaloria:scrappable/wood", "hammer": "minecraft:wooden_hoe" },
+    { "items": "avaloria:scrappable/stone", "hammer": "minecraft:stone_pickaxe" },
+    { "items": "avaloria:scrappable/bone", "hammer": "opposing_force:sawblade" },
+    { "items": "avaloria:scrappable/iron", "hammer": "lowlands_clothing:blacksmith_hammer" },
+    { "items": "avaloria:scrappable/gold", "hammer": "minecraft:golden_hoe" },
+    { "items": "avaloria:scrappable/diamond", "hammer": "farmersdelight:diamond_knife" },
+    { "items": "avaloria:scrappable/netherite", "hammer": "minecraft:netherite_hoe" },
+    { "items": "avaloria:scrappable/stellar", "hammer": "foolish:meteordrive_hammer" }
+  ]
+}

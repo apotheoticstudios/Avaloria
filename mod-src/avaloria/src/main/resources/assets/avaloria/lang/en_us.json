@@ -1,1 +1,9 @@
-{}
+{
+  "item.avaloria.scrap_bundle": "Equipment Scrap",
+  "tooltip.avaloria.scrap_bundle.source": "Scrapped from %s",
+  "tooltip.avaloria.scrap_bundle.entry": "%s × %s",
+  "tooltip.avaloria.scrap_bundle.empty": "Empty",
+  "tooltip.avaloria.scrap_bundle.unpack": "Opens when it enters your inventory",
+  "chat.avaloria.scrapping.ambiguous": "[Avaloria] %s armor piece(s) have several recipes and can't be scrapped: %s. See logs/latest.log ([Scrapping]).",
+  "tooltip.avaloria.scrap_uses_left": "Scrap uses left: %s/%s"
+}

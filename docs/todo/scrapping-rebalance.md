@@ -4,7 +4,7 @@ Move armor scrapping from KubeJS into the core mod and make it always return les
 
 - **Feature:** `scrapping` (new; create `docs/features/scrapping.md`)
 - **Added:** 2026-11-28
-- **Progress:** 0/9 (keep in sync with the row in [../TODO.md](../TODO.md))
+- **Progress:** 7/9 (keep in sync with the row in [../TODO.md](../TODO.md))
 
 ## Decisions
 
@@ -27,23 +27,34 @@ Settled on 2026-11-28. Change them here if the plan changes.
 | No recipe | A listed item with no loaded recipe is not scrappable. Logged only. |
 | Anvil repair block | Removed, not ported: anvil material repair is allowed again. |
 | Old scrap boxes | Unopened `kubejs:custom_scrap_box` items are left to vanish. No conversion code. |
+| Hammers that can't take damage | User decision (2026-12-20): count uses in the hammer's NBT (`avaloria:scrap_uses`), capped at the tier's `hammer_uses`; the hammer is consumed when they run out. The hammer's tooltip shows "Scrap uses left: N/M" whenever it is a tier hammer that can't take damage. Today this is the STELLAR hammer `foolish:meteordrive_hammer`. |
+| Per-tier hammer uses | Inferred: each tier may set its own `hammer_uses`, overriding the top-level default (mirrors the optional per-entry fields in `datapacks/avaloria_core/data/avaloria/ambushes/*.json`). |
+| Sapling fallback | Inferred: `#minecraft:saplings` returns `minecraft:oak_sapling` (mirrors the other `scrapRewardOverrides` in the old `armor_helper.js`, which each return the plainest vanilla member of the tag). |
+| Tier lists | Inferred: each tier's armor is an item tag `avaloria:scrappable/<tier>`, written by `python/scrapping/generate_scrappable_tags.py` from `armor_sets`/`setTier` in `kubejs/server_scripts/armor.js`; rerun it when a set changes. The hammers moved out of `SYSTEM_CONFIG.tiers` into `scrapping.json` (mirrors `python/worldgen/generate_structure_biome_compat.py`, a committed generator whose output is committed data). |
+| Unpacking | Inferred: the bundle unpacks in `Item#inventoryTick` on the server (mirrors the old `PlayerEvents.inventoryChanged` listener: whenever it is in the inventory). |
+| Unbreaking | Inferred: hammer wear uses `setDamageValue`, so Unbreaking doesn't reduce it (mirrors the decision that a hammer has exactly `hammer_uses` uses). |
+| Other routes | Inferred: only crafting and `monsterexpansion:foundry` recipes are read; armor made another way is out of scope (mirrors the Material costs decision). |
 
 ## Steps
 
-- [ ] Create the datapack `datapacks/avaloria_core/` (if no earlier todo has) with the scrapping tuning: rate (`0.75`), total uses per hammer (default `32`), and item to hammer mapping (today `SYSTEM_CONFIG.tiers` and `armor_sets` in `kubejs/server_scripts/armor.js`).
-- [ ] Core mod: one-shot scrapping recipe and bundle item (`avaloria:` IDs). It consumes the armor and returns `cost × remaining durability fraction × rate` of each material, rounded to nearest with halves down. Each material returned costs 1 hammer use (`max durability / total uses` durability, with the fraction stored on the hammer). The bundle tooltip lists the exact return, and the bundle unpacks automatically in the inventory. A hammer with too few uses left still gives the full return and breaks. No result if nothing would be returned.
-- [ ] Core mod: derive material costs from loaded recipes with `Recipe#getIngredients()`, with a datapack fallback item for each tag ingredient (today `scrapRewardOverrides`), including `#minecraft:saplings`. Items with more than one recipe are not scrappable; log them and send operators a chat message on reload and when they join. Items with no recipe are not scrappable and only logged.
+- [x] Create the datapack `datapacks/avaloria_core/` (if no earlier todo has) with the scrapping tuning: rate (`0.75`), total uses per hammer (default `32`), and item to hammer mapping (today `SYSTEM_CONFIG.tiers` and `armor_sets` in `kubejs/server_scripts/armor.js`).
+- [x] Core mod: one-shot scrapping recipe and bundle item (`avaloria:` IDs). It consumes the armor and returns `cost × remaining durability fraction × rate` of each material, rounded to nearest with halves down. Each material returned costs 1 hammer use (`max durability / total uses` durability, with the fraction stored on the hammer). The bundle tooltip lists the exact return, and the bundle unpacks automatically in the inventory. A hammer with too few uses left still gives the full return and breaks. No result if nothing would be returned.
+- [x] Core mod: derive material costs from loaded recipes with `Recipe#getIngredients()`, with a datapack fallback item for each tag ingredient (today `scrapRewardOverrides`), including `#minecraft:saplings`. Items with more than one recipe are not scrappable; log them and send operators a chat message on reload and when they join. Items with no recipe are not scrappable and only logged.
 - [ ] Remove the anvil material-repair block in `kubejs/startup_scripts/scrapping.js` without porting it, and confirm anvil material repair works.
-- [ ] Delete `scrapping.js`, `registerScrapRecipes` and the `PlayerEvents.inventoryChanged` unpack listener in `armor_helper.js`.
+  - Removed with the whole file (2026-12-20). Left: confirm in game that an anvil repairs, e.g., iron armor with iron ingots.
+- [x] Delete `scrapping.js`, `registerScrapRecipes` and the `PlayerEvents.inventoryChanged` unpack listener in `armor_helper.js`.
 - [ ] Add a check that logs any scrappable item whose maximum return is not below its cost, and confirm it logs nothing. Test craft, damage, repair and scrap in game.
-- [ ] Show scrapping in JEI (same plugin as [jei-compat-foundry-transfer](jei-compat-foundry-transfer.md)).
-- [ ] Reword the scrapping quest text in `config/ftbquests/quests/chapters/armor.snbt`.
-- [ ] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
+  - Check added; it logs nothing (222 of 222 items costed). The recipe logic was run headlessly through a temporary probe command (see `docs/features/scrapping.md` Changes).
+  - Left, in game: craft armor + hammer in a crafting table, read the bundle tooltip in the result slot, take it and watch it unpack, check hammer wear on the durability bar, damage and repair a piece and scrap it, run a hammer down until it breaks, see the meteordrive hammer's "Scrap uses left" line, and check JEI's scrapping recipes.
+- [x] Show scrapping in JEI (same plugin as [jei-compat-foundry-transfer](jei-compat-foundry-transfer.md)).
+- [x] Reword the scrapping quest text in `config/ftbquests/quests/chapters/armor.snbt`.
+- [x] Headless smoke test; update feature doc, feature map, docs index and CHANGELOG.md.
 
 ## Files
 
-- `mod-src/avaloria/`, `mods/avaloria-1.0.0.jar`
-- `datapacks/avaloria_core/`
+- `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/scrapping/`, `mod-src/avaloria/src/main/java/io/github/soldierdonkey2/avaloria/compat/jei/ScrappingJei.java`, `mod-src/avaloria/src/main/resources/assets/avaloria/`, `mods/avaloria-1.0.0.jar`
+- `datapacks/avaloria_core/data/avaloria/recipes/scrapping.json`, `datapacks/avaloria_core/data/avaloria/tags/items/scrappable/`
+- `python/scrapping/generate_scrappable_tags.py`
 - `kubejs/startup_scripts/scrapping.js`, `kubejs/server_scripts/armor_helper.js`, `kubejs/server_scripts/armor.js`
 - `config/ftbquests/quests/chapters/armor.snbt`
 - `docs/features/scrapping.md`, `docs/features/kubejs.md`
@@ -64,3 +75,5 @@ Settled on 2026-11-28. Change them here if the plan changes.
 - 2026-11-28: Looted armor: chose one rate for all listed armor over crafted-only or a lower looted rate, which both need crafted pieces to be marked. The armorer trade route is handled by removing armorers.
 - 2026-11-28: Hammer uses: chose a shared durability bar over a separate scrap counter (two limits on one item) and changing maximum durability (also changes tool life and needs a mixin). It gives exact, configurable uses with one bar.
 - 2026-11-28: Rounding changed from round down to nearest, so single gems and totems can be recovered. Halves round down because rounding 1.5 up would return the whole cost of 32 boots recipes (2 + 2 materials) at full durability. A script over the 222 pieces in `armor.js` found that, with halves down, each returns less than it cost.
+- 2026-12-20: Built. Costs are read with `Ingredient#getItems()` and matched to `tag_fallbacks` by tag membership rather than `toJson`, because on a client synced ingredients are item lists. The `kobeko_*` double recipes in Monster Expansion don't matter: none of those items is in a tier tag. The check found two break-even helmets caused by bad item IDs in `armor.js` (`axolotl_iron`, `treated_leather`), fixed in a separate `kubejs:` commit.
+- 2026-12-20: The user chose to count the meteordrive hammer's uses in NBT and consume it when they run out, with a "Scrap uses left: N/M" tooltip line (see Decisions). Options were unlimited uses or a damageable STELLAR hammer.

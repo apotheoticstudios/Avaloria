@@ -28,7 +28,8 @@ public class AvaloriaJeiPlugin implements IModPlugin {
      * mod's classes is created only when that mod is loaded, so its class never loads otherwise.
      */
     private static final List<ModuleEntry> MODULES = List.of(
-            new ModuleEntry("monsterexpansion", () -> new FoundryTransfer()));
+            new ModuleEntry("monsterexpansion", () -> new FoundryTransfer()),
+            new ModuleEntry(null, () -> new ScrappingJei()));
 
     private final List<JeiModule> modules = new ArrayList<>();
 

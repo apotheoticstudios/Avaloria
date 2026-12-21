@@ -5,8 +5,7 @@ KubeJS scripts and data that predate the template layout: recipes, armor and pot
 ## Files
 
 - `kubejs/startup_scripts/potion_stacking.js`: makes potions stackable.
-- `kubejs/startup_scripts/scrapping.js`: registers `kubejs:custom_scrap_box` and the scrap items.
-- `kubejs/server_scripts/armor.js`, `kubejs/server_scripts/armor_helper.js`: armor tier system (`SYSTEM_CONFIG`).
+- `kubejs/server_scripts/armor.js`, `kubejs/server_scripts/armor_helper.js`: armor recipes (`armor_sets`, crafting and Foundry) and each set's scrapping tier (`SYSTEM_CONFIG.tiers`, read by `python/scrapping/generate_scrappable_tags.py`). Scrapping itself is in the core mod ([scrapping](scrapping.md)).
 - `kubejs/server_scripts/potions.js`, `kubejs/POTION_RECIPES.txt`: potion recipes (`POTION_CONFIG`) and their list.
 - `kubejs/server_scripts/misc_recipes.js`, `kubejs/server_scripts/MultiMachineRecipe.js`: recipe additions and changes.
 - `kubejs/server_scripts/durability_fix.js`: durability handling on entity death.
@@ -27,6 +26,7 @@ The tunables are constants at the top of the scripts (`SYSTEM_CONFIG` in `armor.
 
 ## Changes
 
+- 2026-12-20: Scrapping moved to the core mod ([scrapping](scrapping.md)): deleted `startup_scripts/scrapping.js` (scrap box item, anvil repair block), and `registerScrapRecipes`, the `materialCosts` bookkeeping and the unpack listener from `armor_helper.js`; the tier `hammer` fields left `armor.js` (now in `datapacks/avaloria_core/data/avaloria/recipes/scrapping.json`).
 - 2026-12-20: `armor.js` used two item IDs that don't exist, `lowlands_clothing:axolotl_iron` (real: `axolotliron`) and `lowlands_clothing:treated_leather` (real: `treatedleather`). KubeJS turned them into empty ingredients, so the axolotl, gatesentry, plague doctor and swampland folks recipes needed fewer items (the axolotl helmet just one flowering azalea). Fixed the IDs. Found by the scrapping break-even check ([scrapping](scrapping.md)), which flagged the axolotl and gatesentry helmets; after the fix it flags nothing. Checked all 91 item IDs in `armor.js` against the live registry (`/clear @p <id> 0` through run-pack `--send`): only `philipsruins:broken_bone` (bone chestplate gem, mod not installed) is still unknown, left as is. Tested with `/reload` in a headless game (`./run-pack.sh --headless --world "New World" --keep-running`): no KubeJS errors.
 - 2026-11-28: Documented when the repo moved to the modpack template layout. No files changed.
 
