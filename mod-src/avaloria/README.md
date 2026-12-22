@@ -1,21 +1,11 @@
-# Avaloria
+# Avaloria Core
 
-**An add-on for the Avaloria modpack.** TODO: one-paragraph summary.
-
-Forge 1.20.1 mod by soldierdonkey2.
-
-## What it does
-
-TODO
+Avaloria Core provides shared code and compatibility fixes for the Avaloria modpack. It fixes Beyond Bosses 2 player ticks on dedicated servers and provides a local command listener for development launches started with `run-pack.sh`.
 
 ## Requirements
 
 - Minecraft **1.20.1**
 - Forge **47.x** or newer 1.20.1 builds
-
-## Configuration
-
-TODO: list the JSON files under `data/avaloria/avaloria/` (or remove this section). Edit, then `/reload`.
 
 ## For developers
 

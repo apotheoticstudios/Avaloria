@@ -14,7 +14,7 @@ One row per feature. Name = doc filename = CHANGELOG/commit prefix. Paths and de
 
 | Feature | Doc | Main path |
 | --- | --- | --- |
-| core | [features/core.md](features/core.md) | `mod-src/avaloria/` |
+| core | [features/core.md](features/core.md) | `mod-src/avaloria/` (includes Beyond Bosses 2 server compatibility) |
 | mod-template | [features/mod-template.md](features/mod-template.md) | `mod-src/_template/` |
 | compat | [features/compat.md](features/compat.md) | `datapacks/avaloria_compat/`, `resourcepacks/avaloria_compat/` |
 | packfinder | [features/packfinder.md](features/packfinder.md) | `mod-src/packfinder/`, `mods/packfinder-1.4.0.jar`, `config/packfinder/` |
